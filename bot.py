@@ -1,0 +1,284 @@
+"""Cliente de Telegram: obtiene únicamente los mensajes nuevos del grupo
+configurado desde la última ejecución, usando python-telegram-bot.
+
+Nota importante sobre el API de bots de Telegram:
+- Un bot solo puede leer los mensajes de un grupo si el "privacy mode" está
+  desactivado (BotFather -> /setprivacy -> Disable) o si el bot es
+  administrador del grupo.
+- `get_updates` solo devuelve mensajes que Telegram tiene en cola para el
+  bot (normalmente hasta 24h). No es posible recuperar el historial
+  completo del grupo desde antes de que el bot empezara a recibir updates.
+- Para no reprocesar mensajes ya vistos, se guarda el último `update_id`
+  procesado en un fichero de estado (ver `StateStore`) y en cada
+  ejecución se pide a Telegram solo los updates posteriores a ese id.
+"""
+from __future__ import annotations
+
+import json
+import logging
+import re
+import time
+from dataclasses import dataclass
+from datetime import datetime
+from pathlib import Path
+from typing import Optional
+
+import requests
+from telegram import Bot
+
+logger = logging.getLogger(__name__)
+
+
+@dataclass
+class TelegramMessage:
+    message_id: int
+    date: datetime
+    text: str
+    photo_file_id: Optional[str] = None
+    media_group_id: Optional[str] = None
+    preview_url: Optional[str] = None
+
+
+def _normalize_group_identifier(raw: int | str) -> str:
+    """Normaliza `telegram_group_id` para poder compararlo con el chat del
+    mensaje. Acepta un ID numérico (p.ej. -1001234567890), un @usuario
+    (p.ej. @superchollazosysorteos) o un enlace público
+    (p.ej. https://t.me/superchollazosysorteos)."""
+    text = str(raw).strip()
+    if text.lstrip("-").isdigit():
+        return text
+    for prefix in ("https://t.me/", "http://t.me/", "t.me/"):
+        if text.lower().startswith(prefix):
+            text = text[len(prefix):]
+            break
+    return f"@{text.lstrip('@').lower()}"
+
+
+def _message_matches_group(msg, group_id: int | str) -> bool:
+    target = _normalize_group_identifier(group_id)
+    if target.lstrip("-").isdigit():
+        return str(msg.chat_id) == target
+    username = getattr(msg.chat, "username", None)
+    return bool(username) and f"@{username.lower()}" == target
+
+
+class StateStore:
+    """Persiste el último update_id de Telegram procesado entre ejecuciones."""
+
+    def __init__(self, path: Path):
+        self.path = Path(path)
+
+    def load(self) -> dict:
+        if self.path.exists():
+            return json.loads(self.path.read_text(encoding="utf-8"))
+        return {"last_update_id": 0}
+
+    def save(self, state: dict) -> None:
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+async def fetch_new_messages(
+    bot_token: str, group_id: int | str, state_store: StateStore
+) -> list[TelegramMessage]:
+    """Descarga solo los mensajes nuevos del grupo desde la última ejecución.
+
+    `group_id` acepta un ID numérico, un @usuario o un enlace público
+    (https://t.me/usuario) — ver `_normalize_group_identifier`.
+    """
+    state = state_store.load()
+    last_update_id = state.get("last_update_id", 0)
+    offset = last_update_id + 1 if last_update_id else None
+
+    messages: list[TelegramMessage] = []
+    max_update_id = last_update_id
+
+    bot = Bot(token=bot_token)
+    async with bot:
+        updates = await bot.get_updates(
+            offset=offset,
+            timeout=10,
+            allowed_updates=["message", "channel_post", "edited_message", "edited_channel_post"],
+        )
+        for update in updates:
+            max_update_id = max(max_update_id, update.update_id)
+
+            msg = update.message or update.channel_post or update.edited_message or update.edited_channel_post
+            update_kind = (
+                "message" if update.message else
+                "channel_post" if update.channel_post else
+                "edited_message" if update.edited_message else
+                "edited_channel_post" if update.edited_channel_post else
+                "unknown"
+            )
+            if msg is None:
+                continue
+            if not _message_matches_group(msg, group_id):
+                continue
+
+            text = msg.text or msg.caption or ""
+
+            # La imagen normalmente llega como "foto" comprimida de Telegram,
+            # pero algunos bots de automatización (los que generan el
+            # gráfico con precio superpuesto) la envían como "documento" de
+            # imagen para no perder calidad. Se comprueban ambos casos.
+            if msg.photo:
+                photo_file_id = msg.photo[-1].file_id
+            elif msg.document and (msg.document.mime_type or "").startswith("image/"):
+                photo_file_id = msg.document.file_id
+            else:
+                photo_file_id = None
+
+            # Si no hay foto/documento subido, puede que el bot que publica
+            # la oferta esté fijando una vista previa de enlace personalizada
+            # (link_preview_options.url), que no tiene por qué coincidir con
+            # ningún enlace visible en el propio texto del mensaje.
+            preview_options = getattr(msg, "link_preview_options", None)
+            preview_url = None
+            if preview_options and not getattr(preview_options, "is_disabled", False):
+                preview_url = getattr(preview_options, "url", None)
+
+            logger.info(
+                "Mensaje %s (%s, media_group_id=%s): foto=%s (photo=%s, document=%s), "
+                "preview_url=%s, texto=%r",
+                msg.message_id,
+                update_kind,
+                msg.media_group_id,
+                bool(photo_file_id),
+                bool(msg.photo),
+                bool(msg.document),
+                preview_url,
+                text[:60],
+            )
+
+            messages.append(
+                TelegramMessage(
+                    message_id=msg.message_id,
+                    date=msg.date,
+                    text=text,
+                    photo_file_id=photo_file_id,
+                    media_group_id=msg.media_group_id,
+                    preview_url=preview_url,
+                )
+            )
+
+    state["last_update_id"] = max_update_id
+    state_store.save(state)
+    return messages
+
+
+async def download_photo(bot_token: str, file_id: str, dest_path: Path) -> Path:
+    """Descarga la foto adjunta a un mensaje (si la tiene) a `dest_path`."""
+    dest_path = Path(dest_path)
+    bot = Bot(token=bot_token)
+    async with bot:
+        file = await bot.get_file(file_id)
+        dest_path.parent.mkdir(parents=True, exist_ok=True)
+        await file.download_to_drive(custom_path=str(dest_path))
+    return dest_path
+
+
+async def send_photo(bot_token: str, chat_id: int | str, image_path: Path, caption: str = "") -> None:
+    """Envía una imagen generada al chat indicado (p.ej. tu chat privado
+    con el bot), como documento para no perder calidad por la compresión
+    que Telegram aplica a las fotos normales."""
+    bot = Bot(token=bot_token)
+    async with bot:
+        with open(image_path, "rb") as f:
+            await bot.send_document(chat_id=chat_id, document=f, filename=Path(image_path).name, caption=caption[:1024])
+
+
+_OG_IMAGE_PATTERN = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']',
+    re.IGNORECASE,
+)
+# Las URL de imagen de Amazon incluyen modificadores dinámicos que componen
+# overlays (estrellas de valoración, carteles de oferta...) sobre la foto
+# original, con un ID base tipo ".../images/I/<ID>._AC_SX679_...jpg" o
+# ".../images/I/<ID>.jpg_BO30,...jpg". El ID puede incluir "+" (variantes de
+# color). Quitando esos modificadores y quedándonos solo con el ID base se
+# obtiene la foto de fábrica, sin overlays.
+_AMAZON_IMAGE_BASE_PATTERN = re.compile(
+    r"(https?://[a-zA-Z0-9.-]*media-amazon\.com/images/I/[A-Za-z0-9+\-]+)", re.IGNORECASE
+)
+# Muchas páginas de producto de Amazon NO incluyen etiqueta og:image (o su
+# valor no sirve), pero siempre incrustan la foto de alta resolución sin
+# overlays en el atributo "data-old-hires" / campo JSON "hiRes" de la galería
+# de imágenes. Se prueba esto ANTES que og:image por ser más fiable en Amazon.
+_AMAZON_HIRES_PATTERN = re.compile(r'(?:data-old-hires="|"hiRes":")(https?://[^"]+\.(?:jpg|jpeg|png))"')
+
+
+def _clean_amazon_image_url(image_url: str) -> str:
+    match = _AMAZON_IMAGE_BASE_PATTERN.match(image_url)
+    return f"{match.group(1)}.jpg" if match else image_url
+_BROWSER_HEADERS = {
+    # Muchas tiendas (Amazon incluido) solo incluyen las etiquetas
+    # og:image/twitter:image cuando detectan un user-agent de "bot" de
+    # vista previa (el mismo que usa Telegram); con un user-agent de
+    # navegador normal no las incluyen. Se imita ese user-agent a propósito.
+    "User-Agent": "TelegramBot (like TwitterBot)"
+}
+
+
+def fetch_link_preview_photo(url: str, dest_path: Path) -> Optional[Path]:
+    """Descarga la imagen de vista previa (og:image) de un enlace externo.
+
+    Algunos canales no suben la foto del producto como foto/documento de
+    Telegram: lo que se ve en la app es la vista previa automática del
+    enlace de afiliado, que Telegram genera a partir de la etiqueta
+    `og:image` de la página de destino. Un bot no puede descargar esa
+    vista previa vía la API de Telegram, así que se visita el enlace
+    directamente por HTTP para extraer la misma imagen.
+
+    Nota: esto hace una petición HTTP real al enlace (p.ej. un acortador
+    de afiliado), lo que podría contabilizarse como una visita/clic según
+    cómo funcione ese servicio.
+
+    Reintenta una vez tras un breve respiro si la página de destino falla
+    con un error de servidor (5xx): Amazon a veces devuelve un 500
+    puntual cuando se le piden varias páginas seguidas en poco tiempo.
+    """
+    dest_path = Path(dest_path)
+    last_error: Optional[Exception] = None
+    for attempt in range(2):
+        try:
+            resp = requests.get(url, headers=_BROWSER_HEADERS, timeout=10, allow_redirects=True)
+            resp.raise_for_status()
+
+            content_type = resp.headers.get("content-type", "")
+            if content_type.startswith("image/"):
+                # La URL ya es directamente una imagen (no una página HTML).
+                image_bytes = resp.content
+            else:
+                hires_match = _AMAZON_HIRES_PATTERN.search(resp.text)
+                og_match = _OG_IMAGE_PATTERN.search(resp.text)
+                if hires_match:
+                    # Foto de fábrica en alta resolución, sin overlays: más
+                    # fiable que og:image en Amazon (muchas fichas de
+                    # producto ni siquiera incluyen esa etiqueta).
+                    image_url = hires_match.group(1)
+                elif og_match:
+                    image_url = _clean_amazon_image_url(og_match.group(1))
+                else:
+                    logger.info("Sin imagen de producto en la vista previa de %s", url)
+                    return None
+                image_resp = requests.get(image_url, headers=_BROWSER_HEADERS, timeout=15)
+                image_resp.raise_for_status()
+                image_bytes = image_resp.content
+
+            dest_path.parent.mkdir(parents=True, exist_ok=True)
+            dest_path.write_bytes(image_bytes)
+            return dest_path
+        except requests.HTTPError as exc:
+            last_error = exc
+            status = exc.response.status_code if exc.response is not None else None
+            if status is not None and 500 <= status < 600 and attempt == 0:
+                time.sleep(2)
+                continue
+            break
+        except Exception as exc:
+            last_error = exc
+            break
+
+    logger.warning("No se pudo obtener la vista previa del enlace %s: %s", url, last_error)
+    return None

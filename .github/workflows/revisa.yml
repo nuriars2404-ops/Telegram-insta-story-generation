@@ -1,0 +1,51 @@
+name: Revisa ofertas
+
+# Corre cada 20 minutos (GitHub Actions no garantiza el minuto exacto,
+# puede haber unos minutos de margen) y también se puede lanzar a mano
+# desde la pestaña Actions del repo ("Run workflow").
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch: {}
+
+# Necesario para que el job pueda hacer commit+push de state.json y
+# output/enlaces.txt al terminar (persisten entre ejecuciones efímeras).
+permissions:
+  contents: write
+
+# Evita que dos ejecuciones se pisen si una tarda más de 20 minutos
+# (p.ej. un hueco grande con muchas ofertas que generar).
+concurrency:
+  group: revisa-ofertas
+  cancel-in-progress: false
+
+jobs:
+  revisa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Generar config.yaml desde secrets
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_GROUP_ID: ${{ secrets.TELEGRAM_GROUP_ID }}
+          TELEGRAM_DELIVERY_CHAT_ID: ${{ secrets.TELEGRAM_DELIVERY_CHAT_ID }}
+        run: python gen_config.py
+
+      - name: Revisar y enviar ofertas nuevas
+        run: python ci_check.py
+
+      - name: Guardar estado (state.json + enlaces.txt)
+        run: |
+          git config user.name "revisa-ofertas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state.json output/enlaces.txt
+          git diff --staged --quiet || git commit -m "Actualiza estado tras revisión automática"
+          git push

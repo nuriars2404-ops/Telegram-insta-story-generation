@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Contiene el token real del bot: en local vive aquí sin trackear; en
+# GitHub Actions se genera en tiempo de ejecución desde config.yaml.example
+# + secrets (ver .github/workflows/revisa.yml).
+config.yaml
+
+# Imágenes generadas: se entregan por Telegram en el momento, no hace
+# falta versionarlas (y 1080x1920 PNG a cientos pesa mucho).
+output/*.png
+output/tmp_photos/

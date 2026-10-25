@@ -1,0 +1,98 @@
+# =========================================================
+# Configuración de telegram-instagram-story-generator
+#
+# Esta plantilla SÍ se versiona (sin secretos). En local, copia este
+# fichero a config.yaml y rellena los valores reales (config.yaml está
+# en .gitignore, nunca se sube). En GitHub Actions, el workflow genera
+# config.yaml a partir de esta plantilla sustituyendo las variables
+# ${...} por los secrets del repo (ver .github/workflows/revisa.yml).
+# =========================================================
+
+# --- Credenciales de Telegram -----------------------------
+# Token del bot obtenido de @BotFather en Telegram.
+telegram_bot_token: "${TELEGRAM_BOT_TOKEN}"
+
+# Grupo de Telegram a monitorizar. Acepta cualquiera de estos formatos:
+#   - ID numérico:      -1001234567890
+#   - @usuario público:  "@superchollazosysorteos"
+#   - Enlace público:    "https://t.me/superchollazosysorteos"
+# El bot debe ser miembro del grupo (y tener el modo privacidad
+# desactivado, o ser admin) para poder leer sus mensajes.
+telegram_group_id: "${TELEGRAM_GROUP_ID}"
+
+# Chat privado (contigo) al que el bot envía cada imagen generada, además
+# de guardarla en output/. Para obtener este ID: escríbele cualquier
+# mensaje al bot en privado y pide que se consulte con getUpdates.
+# Déjalo vacío ("" o null) para desactivar el envío automático.
+telegram_delivery_chat_id: ${TELEGRAM_DELIVERY_CHAT_ID}
+
+# --- Programación (horarios locales) -----------------------
+# Solo se usa cuando `python scheduler.py` corre de forma continua (p.ej.
+# en tu Mac). En GitHub Actions el cron vive en el workflow, no aquí.
+schedule:
+  timezone: "Europe/Madrid"
+  hours:
+    - "12:00"
+    - "18:00"
+
+# --- Filtro de ofertas --------------------------------------
+filters:
+  # Descuento mínimo (en %) para considerar un mensaje como oferta válida.
+  # Se aplica a Amazon (enlaces link.bytelix.com) y de respaldo a enlaces
+  # de origen desconocido.
+  min_discount_percent: 50
+  # AliExpress (enlaces s.click.aliexpress.com) sin umbral mínimo, a
+  # petición del usuario: se envían todas, cualquiera que sea el
+  # descuento. Amazon sigue filtrando por min_discount_percent de arriba.
+  min_discount_percent_aliexpress: 0
+
+# --- Renderizado de las imágenes -----------------------------
+# Plantilla "Superchollazos & Sorteos": barra superior negra con marca,
+# badge de descuento rojo rotado, precio grande + precio anterior tachado,
+# código de cupón opcional, título con barra roja lateral, foto de
+# producto recortada en tarjeta redondeada, y barra inferior roja.
+render:
+  output_dir: "output"
+  width: 1080
+  height: 1920
+  margin: 55
+  topbar_height: 130
+  bottombar_height: 110
+
+  # Colores exactos de la plantilla.
+  accent_color: "#E2101C"      # rojo de marca (badge, barra lateral, barra inferior)
+  dark_red_color: "#A10C15"    # rojo oscuro (acentos secundarios)
+  text_color: "#0D0D0D"        # negro/tinta (precio, título)
+  muted_color: "#8A8A8A"       # gris (precio anterior)
+  card_bg_color: "#FAFAFA"     # fondo de la tarjeta de la foto de producto
+
+  # Marca mostrada en las barras superior/inferior.
+  brand_initials: "SC"
+  brand_name: "SUPERCHOLLAZOS"
+  brand_name_accent: "& SORTEOS"
+
+  # Fuentes: descarga Outfit (Bold/Regular) desde
+  # https://fonts.google.com/specimen/Outfit y coloca los .ttf en
+  # assets/fonts/. Si no existen, el renderer usa automáticamente una
+  # fuente del sistema como sustituto sin fallar (en GitHub Actions
+  # siempre usa la fuente de sistema, al no haber Avenir Next en Linux).
+  font_bold_path: "assets/fonts/Outfit-Bold.ttf"
+  font_regular_path: "assets/fonts/Outfit-Regular.ttf"
+
+  # Recorte del marco promocional (barras de marca / panel de precio) que
+  # el canal a veces incrusta en la foto. Desactivado por defecto: la
+  # foto de producto se obtiene directamente de Amazon/AliExpress (foto
+  # limpia, sin marco) siguiendo el enlace de la oferta — ver
+  # bot.fetch_link_preview_photo. Solo actívalo si detectas que una foto
+  # concreta viene con ese marco incrustado.
+  photo_crop_top_percent: 0
+  photo_crop_bottom_percent: 0
+  photo_crop_right_percent: 0
+
+# --- Estado interno -------------------------------------------
+state:
+  # Fichero donde se guarda el último update_id procesado de Telegram,
+  # para no reprocesar mensajes ya vistos en ejecuciones anteriores.
+  # Se versiona (no es secreto) para que persista entre ejecuciones
+  # efímeras de GitHub Actions — el workflow lo hace commit al terminar.
+  file: "state.json"
