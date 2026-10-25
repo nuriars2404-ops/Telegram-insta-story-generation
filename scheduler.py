@@ -27,10 +27,13 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import dataclasses
+import json
 import logging
 import re
 from datetime import datetime
 from pathlib import Path
+from typing import Optional
 
 import yaml
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
@@ -46,8 +49,12 @@ from bot import (
     fetch_new_messages,
     send_photo,
 )
-from filter_offers import filter_offers
+from filter_offers import Offer, filter_offers
 from renderer import render_offer
+
+# Cuántos ciclos (uno cada ~20 min en GitHub Actions) se reintenta conseguir
+# la foto de una oferta antes de rendirse y dejarla sin foto para siempre.
+_MAX_PHOTO_RETRY_ATTEMPTS = 3
 
 _OFFER_ID_PATTERN = re.compile(r"offer_(\d+)_")
 
@@ -96,6 +103,98 @@ def append_offer_link(links_path: Path, image_path: Path, offer) -> None:
         f.write(line)
 
 
+def _pending_photos_path(render_config: dict) -> Path:
+    return Path(render_config.get("output_dir", "output")) / "fotos_pendientes.json"
+
+
+def _load_pending_photos(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _save_pending_photos(path: Path, items: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(items, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+async def _fetch_offer_photo(offer: Offer, bot_token: str, photos_dir: Path) -> Optional[Path]:
+    """Intenta conseguir la foto de `offer`: primero la que haya subido el
+    canal a Telegram, y si no hay, la de la vista previa del enlace de
+    afiliado (ver `bot.fetch_link_preview_photo`). Comparte la misma lógica
+    entre el primer intento y los reintentos posteriores (`_retry_pending_photos`).
+
+    Nota: NO se usa como respaldo la imagen que el canal incrusta en el
+    propio mensaje (p.ej. img.bytelix.com/...) — esa versión lleva precio,
+    estrellas y cartel de oferta superpuestos, justo lo que no queremos. Si
+    Amazon/AliExpress no da una foto limpia, la oferta se genera sin foto en
+    vez de usar esa versión con marca."""
+    photo_path = None
+    if offer.photo_file_id:
+        try:
+            photo_path = await download_photo(
+                bot_token, offer.photo_file_id, photos_dir / f"{offer.message_id}.jpg"
+            )
+        except Exception:
+            logger.exception("No se pudo descargar la foto de la oferta %s", offer.message_id)
+
+    if photo_path is None and offer.source_url:
+        photo_path = await asyncio.to_thread(
+            fetch_link_preview_photo, offer.source_url, photos_dir / f"{offer.message_id}.jpg"
+        )
+    return photo_path
+
+
+async def _retry_pending_photos(config: dict) -> None:
+    """Reintenta conseguir la foto de ofertas que ya se enviaron sin ella
+    (p.ej. porque Amazon devolvió un error 5xx puntual en su momento) y, si
+    esta vez sí se consigue, reenvía la imagen corregida por Telegram. Se
+    llama al principio de cada ciclo, así que el reintento ocurre en el
+    siguiente pase (~20 min después en GitHub Actions), cuando lo más
+    probable es que el bloqueo puntual de Amazon ya haya desaparecido."""
+    bot_token = config["telegram_bot_token"]
+    render_config = config.get("render", {})
+    delivery_chat_id = config.get("telegram_delivery_chat_id") or None
+    output_dir = Path(render_config.get("output_dir", "output"))
+    photos_dir = output_dir / "tmp_photos"
+    pending_path = _pending_photos_path(render_config)
+
+    pending = _load_pending_photos(pending_path)
+    if not pending:
+        return
+
+    still_pending = []
+    for item in pending:
+        offer = Offer(**item["offer"])
+        photo_path = await _fetch_offer_photo(offer, bot_token, photos_dir)
+
+        if photo_path is not None:
+            image_path = render_offer(offer, render_config, photo_path=photo_path)
+            if delivery_chat_id:
+                try:
+                    link_line = offer.affiliate_url or "(sin enlace)"
+                    caption = (
+                        f"{offer.title}\n-{offer.discount_percent}%  ·  {offer.final_price or ''}\n"
+                        f"(foto añadida tras reintento)\n{link_line}"
+                    )
+                    await send_photo(bot_token, delivery_chat_id, image_path, caption=caption)
+                    logger.info("Oferta %s reenviada con foto tras reintento", offer.message_id)
+                except Exception:
+                    logger.exception("No se pudo reenviar la oferta %s corregida", offer.message_id)
+            continue
+
+        item["attempts"] = item.get("attempts", 0) + 1
+        if item["attempts"] < _MAX_PHOTO_RETRY_ATTEMPTS:
+            still_pending.append(item)
+        else:
+            logger.warning(
+                "Oferta %s se queda sin foto definitivamente tras %d reintentos",
+                offer.message_id, item["attempts"],
+            )
+
+    _save_pending_photos(pending_path, still_pending)
+
+
 async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int:
     """Filtra `messages` y genera una imagen por cada oferta válida.
     Devuelve el número de ofertas generadas."""
@@ -109,6 +208,8 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
     photos_dir = output_dir / "tmp_photos"
     links_path = output_dir / "enlaces.txt"
 
+    await _retry_pending_photos(config)
+
     offers = filter_offers(
         messages,
         min_discount_percent=min_discount,
@@ -118,29 +219,9 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
     if not offers:
         return 0
 
+    new_pending_items = []
     for offer in offers:
-        photo_path = None
-        if offer.photo_file_id:
-            try:
-                photo_path = await download_photo(
-                    bot_token, offer.photo_file_id, photos_dir / f"{offer.message_id}.jpg"
-                )
-            except Exception:
-                logger.exception("No se pudo descargar la foto de la oferta %s", offer.message_id)
-
-        # Si el mensaje no traía foto/documento subido a Telegram, prueba a
-        # sacar la imagen de la vista previa del enlace de afiliado (ver
-        # bot.fetch_link_preview_photo para el porqué).
-        if photo_path is None and offer.source_url:
-            photo_path = await asyncio.to_thread(
-                fetch_link_preview_photo, offer.source_url, photos_dir / f"{offer.message_id}.jpg"
-            )
-
-        # Nota: NO se usa como respaldo la imagen que el canal incrusta en
-        # el propio mensaje (p.ej. img.bytelix.com/...) — esa versión lleva
-        # precio, estrellas y cartel de oferta superpuestos, justo lo que
-        # no queremos. Si Amazon/AliExpress no da una foto limpia, la
-        # oferta se genera sin foto en vez de usar esa versión con marca.
+        photo_path = await _fetch_offer_photo(offer, bot_token, photos_dir)
 
         image_path = render_offer(offer, render_config, photo_path=photo_path)
         append_offer_link(links_path, image_path, offer)
@@ -152,6 +233,17 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
                 await send_photo(bot_token, delivery_chat_id, image_path, caption=caption)
             except Exception:
                 logger.exception("No se pudo enviar la imagen de la oferta %s por Telegram", offer.message_id)
+
+        # Si no se consiguió foto pero había algo de donde sacarla (foto
+        # subida o enlace de afiliado), se reintenta en el siguiente ciclo
+        # en vez de dejarla sin foto para siempre (ver _retry_pending_photos).
+        if photo_path is None and (offer.photo_file_id or offer.source_url):
+            new_pending_items.append({"offer": dataclasses.asdict(offer), "attempts": 0})
+
+    if new_pending_items:
+        pending_path = _pending_photos_path(render_config)
+        existing = _load_pending_photos(pending_path)
+        _save_pending_photos(pending_path, existing + new_pending_items)
 
     logger.info(
         "Listo. Recuerda: este servicio NO publica en Instagram, solo genera "

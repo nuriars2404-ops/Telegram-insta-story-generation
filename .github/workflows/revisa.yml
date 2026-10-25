@@ -42,11 +42,11 @@ jobs:
       - name: Revisar y enviar ofertas nuevas
         run: python ci_check.py
 
-      - name: Guardar estado (state.json + enlaces.txt)
+      - name: Guardar estado (state.json + enlaces.txt + fotos pendientes)
         run: |
           git config user.name "revisa-ofertas-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add state.json output/enlaces.txt
+          git add state.json output/enlaces.txt output/fotos_pendientes.json
           git diff --staged --quiet && exit 0
           git commit -m "Actualiza estado tras revisión automática"
           # Si dos ejecuciones corren casi a la vez (p.ej. un re-run manual
