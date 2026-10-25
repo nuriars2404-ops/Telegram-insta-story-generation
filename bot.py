@@ -234,13 +234,15 @@ def fetch_link_preview_photo(url: str, dest_path: Path) -> Optional[Path]:
     de afiliado), lo que podría contabilizarse como una visita/clic según
     cómo funcione ese servicio.
 
-    Reintenta una vez tras un breve respiro si la página de destino falla
-    con un error de servidor (5xx): Amazon a veces devuelve un 500
-    puntual cuando se le piden varias páginas seguidas en poco tiempo.
+    Reintenta con espera creciente si la página de destino falla con un
+    error de servidor (5xx): Amazon a veces devuelve un 5xx puntual, y
+    esto es algo más frecuente desde IPs de centros de datos (como las de
+    GitHub Actions) que desde una IP residencial normal.
     """
     dest_path = Path(dest_path)
     last_error: Optional[Exception] = None
-    for attempt in range(2):
+    backoffs = [2, 5, 10]
+    for attempt in range(len(backoffs) + 1):
         try:
             resp = requests.get(url, headers=_BROWSER_HEADERS, timeout=10, allow_redirects=True)
             resp.raise_for_status()
@@ -272,8 +274,8 @@ def fetch_link_preview_photo(url: str, dest_path: Path) -> Optional[Path]:
         except requests.HTTPError as exc:
             last_error = exc
             status = exc.response.status_code if exc.response is not None else None
-            if status is not None and 500 <= status < 600 and attempt == 0:
-                time.sleep(2)
+            if status is not None and 500 <= status < 600 and attempt < len(backoffs):
+                time.sleep(backoffs[attempt])
                 continue
             break
         except Exception as exc:
