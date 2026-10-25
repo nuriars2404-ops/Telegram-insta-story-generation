@@ -35,10 +35,17 @@ _BARE_PERCENT_PATTERN = re.compile(rf"(\d{{1,3}})\s*{_PCT}")
 # "2° unidad" con símbolo de grados por error tipográfico, "segunda unidad
 # al -70%", o "2️⃣° unidad" con el emoji de teclado "2" — que en realidad
 # son DOS caracteres invisibles entre el "2" y el símbolo ordinal: U+FE0F
-# (variation selector) + U+20E3 (combinador de teclado)): se excluyen
-# siempre del pipeline, sin importar el descuento, porque no son ofertas
-# de un único producto.
-_SECOND_UNIT_PROMO_PATTERN = re.compile(r"(?:2\s*[ªº°]|2da|segunda)\s*(?:unidad|ud\.?)", re.IGNORECASE)
+# (variation selector) + U+20E3 (combinador de teclado)). El "2" delante
+# del ordinal es OPCIONAL porque a veces el emoji de teclado se degrada
+# del todo (no solo los invisibles) y solo sobrevive el símbolo suelto,
+# p.ej. "° unidad al 50%" sin ningún "2" visible — sin este caso aparte,
+# esa línea pasaba todos los filtros y se colaba como título literal en
+# vez de descartarse, dejando el producto real (unas líneas más abajo)
+# sin usar. Se excluyen siempre del pipeline, sin importar el descuento,
+# porque no son ofertas de un único producto.
+_SECOND_UNIT_PROMO_PATTERN = re.compile(
+    r"(?:(?:2\s*)?[ªº°]|2da|segunda)\s*(?:unidad|ud\.?)", re.IGNORECASE
+)
 # Caracteres invisibles que forman los emojis de teclado ("2️⃣", "3️⃣"...)
 # cuando siguen a un dígito normal: se eliminan antes de aplicar los
 # patrones de arriba para que "2️⃣°" se reconozca igual que "2°".
@@ -372,6 +379,21 @@ def build_title(text: str) -> str:
     return "Oferta especial"
 
 
+def _extract_review_quote(text: str) -> str:
+    """Construye la cita a mostrar en la caja "RESEÑA DE CLIENTA": todo el
+    texto del mensaje antes de la línea "ENLACE -->" (si la hay), sin
+    emojis, colapsado en una sola línea. Nunca se inventa texto — es
+    literalmente lo que escribió la clienta/el canal."""
+    lines = text.splitlines()
+    enlace_idx = next(
+        (i for i, l in enumerate(lines) if l.strip().lower().startswith("enlace")), None
+    )
+    relevant = lines[:enlace_idx] if enlace_idx is not None else lines
+    cleaned = [_EMOJI_PATTERN.sub("", l).strip() for l in relevant]
+    cleaned = [l for l in cleaned if l]
+    return " ".join(cleaned) or "¡Recibido!"
+
+
 def filter_offers(
     messages: list[TelegramMessage],
     min_discount_percent: int = 50,
@@ -389,16 +411,22 @@ def filter_offers(
     para que el renderer lo indique claramente (no son un descuento sobre
     un único producto, sino sobre la segunda unidad).
 
-    Nota: NO se detectan reseñas de clienta automáticamente (se probó a
-    base de enlaces de afiliado repetidos y disparaba con cualquier
-    producto que compartiera el mismo short-link, generando reseñas
-    inventadas y repetidas). `Offer.is_customer_review`/`review_quote`
-    solo deben rellenarse a mano, caso a caso, con el texto real de la
-    reseña cuando se identifique una genuina.
+    Reseñas de clienta con foto "casera" (subida de verdad a Telegram,
+    `msg.photo_file_id`, no la foto de catálogo que se saca de la página
+    de Amazon/AliExpress) y SIN la estructura formal de oferta
+    ("DESCUENTO: NN%" + precios) se incluyen SIEMPRE, sin importar el
+    descuento ni la plataforma — a petición expresa del usuario: quiere
+    subir esos posts igual, porque son reseñas reales de clientas. (Un
+    intento anterior de detectarlas por enlace de afiliado repetido se
+    descartó porque disparaba con cualquier producto que compartiera el
+    mismo short-link, generando reseñas inventadas; esta señal — foto
+    real + ausencia de estructura de precio — es distinta y no tiene ese
+    problema.) Solo funciona si el mensaje llega por Bot API: el barrido
+    web de respaldo nunca trae la foto adjunta, solo el texto.
 
-    La foto de cada oferta viene siempre en el propio mensaje (`msg.photo_file_id`,
-    ver `bot.py` para cómo se extrae, incluyendo el caso de imágenes
-    enviadas como documento en vez de foto comprimida).
+    La foto de cada oferta normal viene siempre en el propio mensaje
+    (`msg.photo_file_id`, ver `bot.py` para cómo se extrae, incluyendo el
+    caso de imágenes enviadas como documento en vez de foto comprimida).
     """
     ordered = sorted(messages, key=lambda m: m.message_id)
     offers: list[Offer] = []
@@ -428,13 +456,23 @@ def filter_offers(
             if platform == "aliexpress" and min_discount_percent_aliexpress is not None
             else min_discount_percent
         )
-        if discount is None or discount < threshold:
+
+        is_customer_review = bool(msg.photo_file_id) and not _DESCUENTO_LINE_PATTERN.search(text)
+        if not is_customer_review and (discount is None or discount < threshold):
             continue
 
         photo_file_id = msg.photo_file_id
 
         text_for_title, personal_note = extract_personal_note(text)
-        title, size = extract_size_from_title(build_title(text_for_title))
+        if is_customer_review:
+            title = "Reseña de clienta"
+            size = None
+            review_quote = _extract_review_quote(text_for_title)
+            if discount is None:
+                discount = 0
+        else:
+            title, size = extract_size_from_title(build_title(text_for_title))
+            review_quote = None
 
         offers.append(
             Offer(
@@ -453,6 +491,8 @@ def filter_offers(
                 source_url=enlace_url or msg.preview_url,
                 size=size,
                 is_second_unit=is_second_unit,
+                is_customer_review=is_customer_review,
+                review_quote=review_quote,
                 # El enlace de afiliado real, tal cual aparece en el
                 # mensaje — para compartir con los seguidores (distinto de
                 # `source_url`, que puede caer a una URL de imagen si no

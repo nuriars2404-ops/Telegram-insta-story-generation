@@ -47,5 +47,18 @@ jobs:
           git config user.name "revisa-ofertas-bot"
           git config user.email "actions@users.noreply.github.com"
           git add state.json output/enlaces.txt
-          git diff --staged --quiet || git commit -m "Actualiza estado tras revisión automática"
-          git push
+          git diff --staged --quiet && exit 0
+          git commit -m "Actualiza estado tras revisión automática"
+          # Si dos ejecuciones corren casi a la vez (p.ej. un re-run manual
+          # justo después de la programada), el push puede llegar tarde y
+          # ser rechazado porque el remoto ya avanzó con la otra. Reintenta
+          # rebasando sobre lo último, en vez de fallar el job entero por
+          # algo que no afecta a si la oferta se envió (eso ya pasó en el
+          # paso anterior, independiente de este).
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "Push rechazado (intento $i), reintentando con lo último del remoto..."
+            git pull --rebase origin main
+          done
+          echo "No se pudo guardar el estado tras varios intentos." >&2
+          exit 1
