@@ -12,3 +12,8 @@ config.yaml
 # falta versionarlas (y 1080x1920 PNG a cientos pesa mucho).
 output/*.png
 output/tmp_photos/
+
+# Caché local de wrangler (despliegue del Worker de Cloudflare) — los
+# secrets viven en Cloudflare, no aquí.
+webhook/.wrangler/
+webhook/node_modules/

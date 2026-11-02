@@ -1,0 +1,8 @@
+name = "superchollazos-telegram-webhook"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+GITHUB_OWNER = "nuriars2404-ops"
+GITHUB_REPO = "Telegram-insta-story-generation"
+GITHUB_WORKFLOW_FILE = "revisa.yml"

@@ -428,7 +428,15 @@ def filter_offers(
     (`msg.photo_file_id`, ver `bot.py` para cómo se extrae, incluyendo el
     caso de imágenes enviadas como documento en vez de foto comprimida).
     """
-    ordered = sorted(messages, key=lambda m: m.message_id)
+    # Un mismo mensaje puede llegar dos veces con el mismo message_id si el
+    # canal lo edita (Telegram entrega el original como "channel_post" y la
+    # edición como "edited_channel_post" aparte) — nos quedamos solo con la
+    # versión más reciente de cada id para no generar/enviar la oferta dos
+    # veces.
+    deduped: dict[int, TelegramMessage] = {}
+    for msg in messages:
+        deduped[msg.message_id] = msg
+    ordered = sorted(deduped.values(), key=lambda m: m.message_id)
     offers: list[Offer] = []
     for msg in ordered:
         if not msg.text:
