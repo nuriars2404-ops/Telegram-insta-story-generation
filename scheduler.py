@@ -164,8 +164,10 @@ async def _retry_pending_photos(config: dict) -> None:
         return
 
     still_pending = []
-    for item in pending:
+    for i, item in enumerate(pending):
         offer = Offer(**item["offer"])
+        if i > 0 and offer.source_url:
+            await asyncio.sleep(0.7)
         photo_path = await _fetch_offer_photo(offer, bot_token, photos_dir)
 
         if photo_path is not None:
@@ -220,7 +222,17 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
         return 0
 
     new_pending_items = []
-    for offer in offers:
+    for i, offer in enumerate(offers):
+        if i > 0 and offer.source_url:
+            # Si hay un atasco grande (p.ej. tras varias horas sin que el
+            # cron se dispare) se piden muchas fotos a Amazon/AliExpress
+            # seguidas desde la misma IP, justo el patrón que más dispara
+            # sus bloqueos anti-bot. Un pequeño respiro entre peticiones
+            # reduce cuántas fallan en el primer intento (el reintento del
+            # siguiente ciclo sigue ahí como red de seguridad para las que
+            # fallen de todos modos).
+            await asyncio.sleep(0.7)
+
         photo_path = await _fetch_offer_photo(offer, bot_token, photos_dir)
 
         image_path = render_offer(offer, render_config, photo_path=photo_path)
