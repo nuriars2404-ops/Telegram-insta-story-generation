@@ -17,6 +17,26 @@
       "is_customer_review": false,
       "review_quote": null
     },
+    "attempts": 1
+  },
+  {
+    "offer": {
+      "message_id": 230847,
+      "title": "Real Madrid CF Cepillo de dientes, Aseo, Higiene bucal, Cepillo vibratorio, Funciona con pilas, Color blanco, Producto Oficial y original",
+      "discount_percent": 15,
+      "text": "💸 DESCUENTO: 15%\n✅ Precio: 15,25 €\n❌ Antes: 17,98€\n\n🔥 Real Madrid CF Cepillo de dientes, Aseo, Higiene bucal, Cepillo vibratorio, Funciona con pilas, Color blanco, Producto Oficial y original\n\nENLACE --> https://s.click.aliexpress.com/e/_c3T1HCW7",
+      "original_price": "17,98€",
+      "final_price": "15,25 €",
+      "photo_file_id": null,
+      "coupon_code": null,
+      "source_url": "https://s.click.aliexpress.com/e/_c3T1HCW7",
+      "size": null,
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c3T1HCW7",
+      "is_second_unit": false,
+      "personal_note": null,
+      "is_customer_review": false,
+      "review_quote": null
+    },
     "attempts": 0
   }
 ]
