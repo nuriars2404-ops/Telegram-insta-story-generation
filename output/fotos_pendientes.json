@@ -17,7 +17,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -37,7 +37,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -57,7 +57,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -72,6 +72,26 @@
       "source_url": "https://s.click.aliexpress.com/e/_c3wYVulZ",
       "size": null,
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3wYVulZ",
+      "is_second_unit": false,
+      "personal_note": null,
+      "is_customer_review": false,
+      "review_quote": null
+    },
+    "attempts": 1
+  },
+  {
+    "offer": {
+      "message_id": 231194,
+      "title": "Tommy Hilfiger Tenis de Plataforma Vulc para Mujer LTRFW0FW0FW09393 Low Top, Color Blanco",
+      "discount_percent": 51,
+      "text": "💸 DESCUENTO: 51%\n✅ Precio: 54,00 €\n❌ PRECIO RECOMENDADO:: 109,90€\n\n🔥 Tommy Hilfiger Tenis de Plataforma Vulc para Mujer LTRFW0FW0FW09393 Low Top, Color Blanco, Talla 6\n\nENLACE --> https://link.bytelix.com/t624A\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+      "original_price": "109,90€",
+      "final_price": "54,00 €",
+      "photo_file_id": null,
+      "coupon_code": null,
+      "source_url": "https://link.bytelix.com/t624A",
+      "size": "6",
+      "affiliate_url": "https://link.bytelix.com/t624A",
       "is_second_unit": false,
       "personal_note": null,
       "is_customer_review": false,
