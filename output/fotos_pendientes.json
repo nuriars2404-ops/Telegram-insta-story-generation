@@ -17,6 +17,26 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 1
+    "attempts": 2
+  },
+  {
+    "offer": {
+      "message_id": 232526,
+      "title": "Remington Plancha de Pelo Shine Therapy, Aceite de Argán, Placas Flotantes Anchas, Resultados Profesionales, Cerámica Avanzada, Temperatura hasta 235°C, Digital, Blanco, 110 x 50 mm, S8550",
+      "discount_percent": 58,
+      "text": "💸 DESCUENTO: 58%\n✅ Precio: 29,99 €\n❌ Precio recomendado: 70,99€\n\n🔥 Remington Plancha de Pelo Shine Therapy, Aceite de Argán, Placas Flotantes Anchas, Resultados Profesionales, Cerámica Avanzada, Temperatura hasta 235°C, Digital, Blanco, 110 x 50 mm, S8550\n\nENLACE --> https://link.bytelix.com/h2PwF\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+      "original_price": "70,99€",
+      "final_price": "29,99 €",
+      "photo_file_id": null,
+      "coupon_code": null,
+      "source_url": "https://link.bytelix.com/h2PwF",
+      "size": null,
+      "affiliate_url": "https://link.bytelix.com/h2PwF",
+      "is_second_unit": false,
+      "personal_note": null,
+      "is_customer_review": false,
+      "review_quote": null
+    },
+    "attempts": 0
   }
 ]
