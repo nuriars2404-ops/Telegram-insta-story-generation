@@ -17,6 +17,26 @@
       "is_customer_review": false,
       "review_quote": null
     },
+    "attempts": 1
+  },
+  {
+    "offer": {
+      "message_id": 234708,
+      "title": "Reebok Zapatillas Unisex Premier Road Control Chalk/VINTAGECHALK/AGEDBEIGE, Talla 45 EU",
+      "discount_percent": 79,
+      "text": "💸 DESCUENTO: 79%\n✅ Precio: 27,56 €\n❌ PRECIO RECOMENDADO:: 130,00€\n\n🔥 Reebok Zapatillas Unisex Premier Road Control Chalk/VINTAGECHALK/AGEDBEIGE, Talla 45 EU\n\nENLACE --> https://link.bytelix.com/yO9N7\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+      "original_price": "130,00€",
+      "final_price": "27,56 €",
+      "photo_file_id": null,
+      "coupon_code": null,
+      "source_url": "https://link.bytelix.com/yO9N7",
+      "size": null,
+      "affiliate_url": "https://link.bytelix.com/yO9N7",
+      "is_second_unit": false,
+      "personal_note": null,
+      "is_customer_review": false,
+      "review_quote": null
+    },
     "attempts": 0
   }
 ]
