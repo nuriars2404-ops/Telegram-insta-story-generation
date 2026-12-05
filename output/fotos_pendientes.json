@@ -17,7 +17,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -37,7 +37,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -57,7 +57,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -77,7 +77,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -97,7 +97,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -117,7 +117,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -137,7 +137,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -152,6 +152,46 @@
       "source_url": "https://s.click.aliexpress.com/e/_c4cgz2xJ",
       "size": null,
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4cgz2xJ",
+      "is_second_unit": false,
+      "personal_note": null,
+      "is_customer_review": false,
+      "review_quote": null
+    },
+    "attempts": 1
+  },
+  {
+    "offer": {
+      "message_id": 236407,
+      "title": "SONOFF TRVZB Zigbee válvula termostática para radiador calefacción inteligente para el hogar protección contra froest Control remoto de grupo a través de eWeLink Alexa",
+      "discount_percent": 35,
+      "text": "💸 DESCUENTO: 35%\n✅ Precio: 29,39 €\n❌ Antes: 45,27€\n\n🔥 SONOFF TRVZB Zigbee válvula termostática para radiador calefacción inteligente para el hogar protección contra froest Control remoto de grupo a través de eWeLink Alexa\n\nENLACE --> https://s.click.aliexpress.com/e/_c30OLH6v",
+      "original_price": "45,27€",
+      "final_price": "29,39 €",
+      "photo_file_id": null,
+      "coupon_code": null,
+      "source_url": "https://s.click.aliexpress.com/e/_c30OLH6v",
+      "size": null,
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c30OLH6v",
+      "is_second_unit": false,
+      "personal_note": null,
+      "is_customer_review": false,
+      "review_quote": null
+    },
+    "attempts": 0
+  },
+  {
+    "offer": {
+      "message_id": 236408,
+      "title": "Llavero abierto de liberación rápida de titanio para hombre, llavero giratorio superligero, junta Universal, hebilla de colgar rápida EDC",
+      "discount_percent": 29,
+      "text": "💸 DESCUENTO: 29%\n✅ Precio: 3,49 €\n❌ Antes: 4,94€\n\n🔥 Llavero abierto de liberación rápida de titanio para hombre, llavero giratorio superligero, junta Universal, hebilla de colgar rápida EDC\n\nENLACE --> https://s.click.aliexpress.com/e/_c4ainrDn",
+      "original_price": "4,94€",
+      "final_price": "3,49 €",
+      "photo_file_id": null,
+      "coupon_code": null,
+      "source_url": "https://s.click.aliexpress.com/e/_c4ainrDn",
+      "size": null,
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c4ainrDn",
       "is_second_unit": false,
       "personal_note": null,
       "is_customer_review": false,
