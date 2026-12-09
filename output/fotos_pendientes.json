@@ -17,7 +17,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -37,7 +37,7 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   },
   {
     "offer": {
@@ -57,6 +57,6 @@
       "is_customer_review": false,
       "review_quote": null
     },
-    "attempts": 0
+    "attempts": 1
   }
 ]
