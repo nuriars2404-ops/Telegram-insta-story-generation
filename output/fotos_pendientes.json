@@ -17,6 +17,26 @@
       "is_customer_review": false,
       "review_quote": null
     },
+    "attempts": 1
+  },
+  {
+    "offer": {
+      "message_id": 237330,
+      "title": "Caprice Zapatillas de Piel para Mujer, Color marrón, 39",
+      "discount_percent": 61,
+      "text": "💸 DESCUENTO: 61%\n✅ Precio: 35,03 €\n❌ Precio recomendado: 89,95€\n\n🔥 Caprice Zapatillas de Piel para Mujer, Color marrón, 39\n\nENLACE --> https://link.bytelix.com/cR8UC\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+      "original_price": "89,95€",
+      "final_price": "35,03 €",
+      "photo_file_id": null,
+      "coupon_code": null,
+      "source_url": "https://link.bytelix.com/cR8UC",
+      "size": null,
+      "affiliate_url": "https://link.bytelix.com/cR8UC",
+      "is_second_unit": false,
+      "personal_note": null,
+      "is_customer_review": false,
+      "review_quote": null
+    },
     "attempts": 0
   }
 ]
