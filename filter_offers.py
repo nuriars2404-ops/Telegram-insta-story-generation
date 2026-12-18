@@ -158,6 +158,9 @@ class Offer:
     # respaldo, recortando la zona del producto, cuando Amazon/AliExpress
     # no dejan descargar la foto limpia (ver bot.crop_channel_preview_photo).
     preview_image_url: Optional[str] = None
+    # Promos sin descuento sobre un producto concreto ("2x1", "3x2",
+    # "PROMO"): el renderer muestra esta etiqueta en lugar de "-NN%".
+    promo_label: Optional[str] = None
 
 
 def extract_enlace_url(text: str) -> Optional[str]:
@@ -356,6 +359,51 @@ def extract_personal_note(text: str) -> tuple[str, Optional[str]]:
     return remaining, note
 
 
+# "2x1", "3 x 2", "2❌1" (emoji de cruz), "2×1"...
+_MULTIBUY_PATTERN = re.compile(r"(?<!\d)([2-9])\s*[xX×❌✖]\s*([1-9])(?!\d)")
+_FREE_UNIT_PATTERN = re.compile(r"(?:uno|una|1)\s+gratis", re.IGNORECASE)
+_GENERIC_PROMO_PATTERN = re.compile(
+    r"ver\s+promo|cupones|c[oó]digos?\s+promo|promoci[oó]n|de\s+la\s+promo"
+    r"|descuento\s+extra|\d{1,2}\s*%\s*extra|las\s+ofertas|todas\s+las\s+ofertas",
+    re.IGNORECASE,
+)
+_SELF_PROMO_PATTERN = re.compile(r"whatsapp\.com/channel|s[ií]guenos\s+(?:tambi[eé]n\s+)?en", re.IGNORECASE)
+
+
+def detect_promo_label(text: str) -> Optional[str]:
+    """Etiqueta para promos que no son un descuento sobre un único producto:
+    "2x1", "3x2", "2ª UNIDAD" o "PROMO" (cupones, "VER PROMO"...). None si
+    el mensaje no parece una promo."""
+    clean = _INVISIBLE_EMOJI_MARKS_PATTERN.sub("", text)
+    m = _MULTIBUY_PATTERN.search(clean)
+    if m:
+        return f"{m.group(1)}x{m.group(2)}"
+    if _FREE_UNIT_PATTERN.search(clean):
+        return "2x1"
+    if _SECOND_UNIT_PROMO_PATTERN.search(clean):
+        return "2ª UNIDAD"
+    if _GENERIC_PROMO_PATTERN.search(clean):
+        return "PROMO"
+    return None
+
+
+def _promo_title(text: str, label: Optional[str] = None) -> str:
+    """En las promos el producto suele ir en la línea que empieza por 🔥,
+    después de las instrucciones ("SELECCIONA DOS PRODUCTOS..."). Si no
+    hay, se usa el título normal."""
+    for raw_line in (text.splitlines() if label != "PROMO" else []):
+        if raw_line.strip().startswith("🔥"):
+            line = re.sub(r"\s+", " ", _EMOJI_PATTERN.sub("", raw_line)).strip()
+            if line:
+                return line
+    title = build_title(text)
+    clean = _INVISIBLE_EMOJI_MARKS_PATTERN.sub("", title)
+    # Una línea que es solo "2❌1!" no sirve de título.
+    if _MULTIBUY_PATTERN.fullmatch(re.sub(r"[^\w❌×]", "", clean)):
+        return "Promo especial"
+    return title
+
+
 def build_title(text: str) -> str:
     """Usa la primera línea que parezca el nombre del producto como título.
 
@@ -470,14 +518,32 @@ def filter_offers(
             else min_discount_percent
         )
 
-        is_customer_review = bool(msg.photo_file_id) and not _DESCUENTO_LINE_PATTERN.search(text)
-        if not is_customer_review and (discount is None or discount < threshold):
+        has_descuento_line = bool(_DESCUENTO_LINE_PATTERN.search(text))
+        # Mensajes con foto y sin línea "DESCUENTO: NN%": antes TODOS se
+        # tomaban por reseñas de clienta, pero muchos son promos (2x1, 3x2,
+        # 2ª unidad, "VER PROMO", cupones) o autopromoción del canal.
+        if msg.photo_file_id and not has_descuento_line and _SELF_PROMO_PATTERN.search(text):
+            continue  # "síguenos en WhatsApp/Telegram": no es una oferta
+        promo_label = None
+        if not has_descuento_line:
+            promo_label = detect_promo_label(text)
+        is_customer_review = bool(msg.photo_file_id) and not has_descuento_line and promo_label is None
+        if promo_label is None and not is_customer_review and (discount is None or discount < threshold):
             continue
 
         photo_file_id = msg.photo_file_id
 
         text_for_title, personal_note = extract_personal_note(text)
-        if is_customer_review:
+        if promo_label is not None:
+            title, size = extract_size_from_title(_promo_title(text_for_title, promo_label))
+            review_quote = None
+            if discount is None:
+                discount = 0
+            if promo_label == "2ª UNIDAD":
+                # Badge "2ª UNIDAD -NN%" del renderer (is_second_unit).
+                is_second_unit = True
+                promo_label = None if discount else "2ª UNIDAD"
+        elif is_customer_review:
             title = "Reseña de clienta"
             size = None
             review_quote = _extract_review_quote(text_for_title)
@@ -513,6 +579,7 @@ def filter_offers(
                 affiliate_url=enlace_url,
                 personal_note=personal_note,
                 preview_image_url=msg.preview_url,
+                promo_label=promo_label,
             )
         )
     return offers

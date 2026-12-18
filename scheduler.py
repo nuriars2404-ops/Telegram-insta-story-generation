@@ -213,7 +213,8 @@ def _offer_caption(offer: Offer) -> str:
     """Texto que acompaña a cada oferta: el mismo para el chat privado y
     para el canal (título, descuento, precio y enlace final)."""
     link_line = offer.affiliate_url or "(sin enlace)"
-    return f"{offer.title}\n-{offer.discount_percent}%  ·  {offer.final_price or ''}\n{link_line}"
+    badge = offer.promo_label or f"-{offer.discount_percent}%"
+    return f"{offer.title}\n{badge}  ·  {offer.final_price or ''}\n{link_line}"
 
 
 async def _retry_pending_channel(config: dict) -> None:

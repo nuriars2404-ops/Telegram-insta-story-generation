@@ -267,8 +267,14 @@ def render_offer(offer: Offer, render_config: dict, photo_path: Optional[Path] =
     # Las promos de "2ª unidad" no son un descuento sobre un único
     # producto, sino sobre la segunda unidad al comprar dos: se indica
     # explícitamente para no confundirlo con un descuento normal.
-    pct_text = f"2ª UNIDAD -{offer.discount_percent}%" if offer.is_second_unit else f"-{offer.discount_percent}%"
-    badge_font_size = 40 if offer.is_second_unit else 58
+    promo_label = getattr(offer, "promo_label", None)
+    if promo_label:
+        pct_text = promo_label
+    elif offer.is_second_unit:
+        pct_text = f"2ª UNIDAD -{offer.discount_percent}%"
+    else:
+        pct_text = f"-{offer.discount_percent}%"
+    badge_font_size = 58 if len(pct_text) <= 5 else 40
     f_pct = fonts["bold"](badge_font_size)
     tag_h = _paste_rotated_badge(canvas, draw, pct_text, margin, y, f_pct, colors["red"])
     y += tag_h + 30
