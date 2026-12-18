@@ -226,8 +226,113 @@ def _crop_to_content(photo: Image.Image, pad: int = 10) -> Image.Image:
     return photo.crop((left, top, right, bottom))
 
 
+def is_poster_offer(offer: Offer, photo_path: Optional[Path]) -> bool:
+    """Cartel ya hecho (con toda la info) en vez de foto de producto: los
+    sorteos siempre, y las promos generales cuya imagen es la propia del
+    mensaje del canal y es grande."""
+    if photo_path is None:
+        return False
+    label = getattr(offer, "promo_label", None)
+    if label == "SORTEO":
+        return True
+    if label != "PROMO":
+        return False
+    stem = Path(photo_path).stem
+    if stem not in (str(offer.message_id), f"{offer.message_id}_propia"):
+        return False
+    try:
+        with Image.open(photo_path) as im:
+            return min(im.size) >= 900
+    except Exception:
+        return False
+
+
+def render_poster_story(offer: Offer, render_config: dict, photo_path: Path) -> Path:
+    """Historia 9:16 a partir de un cartel: el cartel a todo el ancho sobre
+    su propia versión desenfocada, y debajo un hueco libre para el sticker
+    de enlace de Instagram."""
+    from PIL import ImageEnhance, ImageFilter
+
+    width = render_config.get("width", 1080)
+    height = render_config.get("height", 1920)
+    output_dir = Path(render_config.get("output_dir", "output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    accent = render_config.get("accent_color", "#E2101C")
+    bold = lambda size: _load_font(render_config.get("font_bold_path"), size, weight="bold")
+
+    poster = Image.open(photo_path).convert("RGB")
+    # Fondo: el mismo cartel ampliado, desenfocado y oscurecido.
+    scale_bg = max(width / poster.width, height / poster.height)
+    bg = poster.resize((round(poster.width * scale_bg), round(poster.height * scale_bg)), Image.LANCZOS)
+    left, top = (bg.width - width) // 2, (bg.height - height) // 2
+    bg = bg.crop((left, top, left + width, top + height)).filter(ImageFilter.GaussianBlur(40))
+    canvas = ImageEnhance.Brightness(bg).enhance(0.55)
+
+    # Instagram tapa ~250 px arriba (barra de progreso/perfil) y ~250 abajo.
+    safe_top, safe_bottom = 230, 250
+    gap_h = 330  # rótulo + hueco del sticker
+    max_h = height - safe_top - safe_bottom - gap_h
+    scale = min(width / poster.width, max_h / poster.height)
+    pw, ph = round(poster.width * scale), round(poster.height * scale)
+    poster = poster.resize((pw, ph), Image.LANCZOS)
+    if scale > 1:
+        from PIL import ImageFilter as _F
+        poster = poster.filter(_F.UnsharpMask(radius=2, percent=60, threshold=2))
+    block_h = ph + gap_h
+    py = safe_top + max(0, (height - safe_top - safe_bottom - block_h) // 2)
+    px = (width - pw) // 2
+    shadow = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rectangle((px, py + 12, px + pw, py + ph + 12), fill=(0, 0, 0, 150))
+    canvas = Image.alpha_composite(canvas.convert("RGBA"), shadow.filter(ImageFilter.GaussianBlur(18)))
+    canvas.paste(poster, (px, py))
+
+    draw = ImageDraw.Draw(canvas)
+    label = "PARTICIPA EN TELEGRAM" if offer.promo_label == "SORTEO" else "VER LA PROMO AQUÍ"
+    font = bold(54)
+    tw = draw.textlength(label, font=font)
+    ty = py + ph + 40
+    pill_pad = 34
+    draw.rounded_rectangle(
+        (width / 2 - tw / 2 - pill_pad, ty - 14, width / 2 + tw / 2 + pill_pad, ty + 72),
+        radius=43, fill=accent,
+    )
+    draw.text((width / 2, ty + 29), label, font=font, fill="white", anchor="mm")
+    # Flecha hacia el hueco.
+    ay = ty + 92
+    draw.polygon([(width / 2 - 22, ay), (width / 2 + 22, ay), (width / 2, ay + 24)], fill="white")
+
+    # Hueco del sticker: rectángulo discontinuo, sin nada dentro.
+    gx0, gy0, gx1, gy1 = width / 2 - 260, ay + 40, width / 2 + 260, ay + 40 + 120
+    overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    ImageDraw.Draw(overlay).rounded_rectangle((gx0, gy0, gx1, gy1), radius=30, fill=(255, 255, 255, 40))
+    canvas = Image.alpha_composite(canvas, overlay)
+    draw = ImageDraw.Draw(canvas)
+    dash, gapd = 18, 12
+    def _dashed(x0, y0, x1, y1):
+        length = ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5
+        n = int(length // (dash + gapd)) + 1
+        for i in range(n):
+            a = i * (dash + gapd) / length
+            b = min(1, (i * (dash + gapd) + dash) / length)
+            draw.line((x0 + (x1 - x0) * a, y0 + (y1 - y0) * a, x0 + (x1 - x0) * b, y0 + (y1 - y0) * b), fill="white", width=4)
+    r = 30
+    _dashed(gx0 + r, gy0, gx1 - r, gy0)
+    _dashed(gx0 + r, gy1, gx1 - r, gy1)
+    _dashed(gx0, gy0 + r, gx0, gy1 - r)
+    _dashed(gx1, gy0 + r, gx1, gy1 - r)
+    for cx, cy, start in ((gx0 + r, gy0 + r, 180), (gx1 - r, gy0 + r, 270), (gx1 - r, gy1 - r, 0), (gx0 + r, gy1 - r, 90)):
+        draw.arc((cx - r, cy - r, cx + r, cy + r), start, start + 90, fill="white", width=4)
+
+    dest = output_dir / f"offer_{offer.message_id}_{offer.discount_percent}pct.png"
+    canvas.convert("RGB").save(dest, "PNG")
+    logger.info("Historia de cartel generada: %s", dest)
+    return dest
+
+
 def render_offer(offer: Offer, render_config: dict, photo_path: Optional[Path] = None) -> Path:
     """Renderiza una oferta como PNG 1080x1920 y devuelve la ruta del fichero."""
+    if is_poster_offer(offer, photo_path):
+        return render_poster_story(offer, render_config, photo_path)
     width = render_config.get("width", 1080)
     height = render_config.get("height", 1920)
     output_dir = Path(render_config.get("output_dir", "output"))
