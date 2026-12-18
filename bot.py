@@ -104,6 +104,7 @@ MANUAL_REVIEW_CHATS: set[int] = set()
 # con correcciones), recogidas de la cola y procesadas por offer_editor.
 PENDING_COMMANDS: list[dict] = []
 _OFFER_FILENAME_ID = re.compile(r"offer_(\d+)_")
+_PHOTO_PROMPT_ID = re.compile(r"oferta n\.º (\d+)")
 
 
 async def fetch_new_messages(
@@ -176,6 +177,11 @@ async def fetch_new_messages(
                 ref = pm.reply_to_message
                 fname = ref.document.file_name if ref.document else ""
                 m_id = _OFFER_FILENAME_ID.search(fname or "")
+                target_msg = ref.message_id
+                if not m_id:
+                    # Respuesta al mensaje «📷 Mándame la foto…» del botón.
+                    m_id = _PHOTO_PROMPT_ID.search(ref.text or "")
+                    target_msg = None  # se cambia el mensaje de la oferta
                 if m_id:
                     photo_id = None
                     if pm.photo:
@@ -184,7 +190,7 @@ async def fetch_new_messages(
                         photo_id = pm.document.file_id
                     PENDING_COMMANDS.append({
                         "kind": "corregir", "offer_id": int(m_id.group(1)),
-                        "chat_id": pm.chat_id, "message_id": ref.message_id,
+                        "chat_id": pm.chat_id, "message_id": target_msg,
                         "text": pm.text or pm.caption or "", "photo_file_id": photo_id,
                     })
                 continue
@@ -278,15 +284,20 @@ async def download_photo(bot_token: str, file_id: str, dest_path: Path) -> Path:
     return dest_path
 
 
-def offer_keyboard(offer_id: int):
+def offer_keyboard(offer_id: int, ask_photo: bool = False):
     """Botones bajo cada oferta del chat privado (los gestiona el Worker,
-    que arranca la revisión; GitHub Actions hace el trabajo)."""
+    que arranca la revisión; GitHub Actions hace el trabajo). Con
+    ask_photo sale además «📷 Poner mi foto» (foto ampliada con IA,
+    pequeña o sin foto)."""
     from telegram import InlineKeyboardButton, InlineKeyboardMarkup
 
-    return InlineKeyboardMarkup([[
+    rows = [[
         InlineKeyboardButton("🔄 Rehacer", callback_data=f"rehacer:{offer_id}"),
         InlineKeyboardButton("🗑 Quitar del canal", callback_data=f"quitar:{offer_id}"),
-    ]])
+    ]]
+    if ask_photo:
+        rows.append([InlineKeyboardButton("📷 Poner mi foto", callback_data=f"foto:{offer_id}")])
+    return InlineKeyboardMarkup(rows)
 
 
 async def send_photo(

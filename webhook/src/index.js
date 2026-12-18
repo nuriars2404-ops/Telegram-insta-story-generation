@@ -321,6 +321,18 @@ export default {
     }
 
     const callback = update.callback_query;
+    const fotoMatch = callback && /^foto:(\d+)$/.exec(callback.data || "");
+    if (fotoMatch) {
+      await sendTelegram("answerCallbackQuery", token, { callback_query_id: callback.id });
+      const title = ((callback.message && callback.message.caption) || "").split("\n")[0].slice(0, 80);
+      await sendTelegram("sendMessage", token, {
+        chat_id: callback.message.chat.id,
+        reply_to_message_id: callback.message.message_id,
+        text: `📷 Mándame la foto${title ? ` para «${title}»` : ""} respondiendo a este mensaje.\n(oferta n.º ${fotoMatch[1]})`,
+        reply_markup: { force_reply: true, input_field_placeholder: "Adjunta la foto del producto" },
+      });
+      return new Response("ok", { status: 200 });
+    }
     if (callback && /^(rehacer|quitar):\d+$|^titulo:\d+:\d+$/.test(callback.data || "")) {
       const quitar = callback.data.startsWith("quitar");
       await sendTelegram("answerCallbackQuery", token, {

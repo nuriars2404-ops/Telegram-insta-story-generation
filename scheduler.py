@@ -217,10 +217,15 @@ def photo_quality_note(photo_path: Optional[Path]) -> str:
     if side >= _GOOD_PHOTO_PX:
         if is_ai_upscaled(photo_path):
             return ("\n\n🪄 Foto oficial de Amazon ampliada con IA. Si no te gusta, "
-                    "respóndeme a esta oferta con otra foto y la cambio también en el canal.")
+                    "pulsa 📷 Poner mi foto y la cambio también en el canal.")
         return ""
     return (f"\n\n📷 Foto pequeña ({side}px): NO se publica en el canal de Muse hasta "
-            "que me respondas a esta oferta con una foto mejor.")
+            "que pulses 📷 Poner mi foto y me mandes una mejor.")
+
+
+def needs_own_photo(photo_path: Optional[Path]) -> bool:
+    """Sale el botón «📷 Poner mi foto»: sin foto, pequeña o ampliada con IA."""
+    return photo_path is None or not photo_is_good(photo_path) or is_ai_upscaled(photo_path)
 
 
 def photo_is_good(photo_path: Optional[Path]) -> bool:
@@ -276,7 +281,7 @@ async def _retry_pending_photos(config: dict) -> None:
                     await send_photo(
                         bot_token, delivery_chat_id, image_path,
                         caption="(foto conseguida tras reintento)\n" + caption + photo_quality_note(photo_path),
-                        reply_markup=offer_keyboard(offer.message_id),
+                        reply_markup=offer_keyboard(offer.message_id, needs_own_photo(photo_path)),
                     )
                     logger.info("Oferta %s reenviada con foto tras reintento", offer.message_id)
                 except Exception:
@@ -390,7 +395,7 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
                 private_caption += photo_quality_note(photo_path)
                 sent_id = await send_photo(
                     bot_token, delivery_chat_id, image_path,
-                    caption=private_caption, reply_markup=offer_keyboard(offer.message_id),
+                    caption=private_caption, reply_markup=offer_keyboard(offer.message_id, needs_own_photo(photo_path)),
                 )
                 offer_editor.remember(config, offer, has_photo, msg_id=sent_id)
             except Exception:

@@ -244,7 +244,7 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
     # Importes aquí para evitar el ciclo scheduler <-> offer_editor.
     from bot import download_photo, edit_document, offer_keyboard
     from renderer import render_offer
-    from scheduler import _fetch_offer_photo, _offer_caption, _reply, channel_ready, photo_is_good, photo_quality_note
+    from scheduler import _fetch_offer_photo, _offer_caption, _reply, channel_ready, needs_own_photo, photo_is_good, photo_quality_note
 
     owner = str(config.get("telegram_delivery_chat_id") or "")
     bot_token = config["telegram_bot_token"]
@@ -280,6 +280,8 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
                 continue
             offer = Offer(**item["offer"])
             manual_photo = item.get("foto_manual")
+            if not cmd.get("message_id"):
+                cmd = dict(cmd, message_id=item.get("msg_privado"))
             notes: list[str] = []
 
             if cmd["kind"] == "corregir":
@@ -351,12 +353,13 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
             private_caption = caption if has_photo else _no_photo_caption(caption)
             if has_photo and not manual_photo:
                 private_caption += photo_quality_note(photo_path)
+            keyboard = offer_keyboard(offer_id, not manual_photo and needs_own_photo(photo_path))
             try:
-                await edit_document(bot_token, chat_id, cmd["message_id"], image_path, private_caption, offer_keyboard(offer_id))
+                await edit_document(bot_token, chat_id, cmd["message_id"], image_path, private_caption, keyboard)
             except Exception:
                 logger.exception("No se pudo editar el mensaje; envío uno nuevo")
                 from bot import send_photo
-                await send_photo(bot_token, chat_id, image_path, caption=private_caption, reply_markup=offer_keyboard(offer_id))
+                await send_photo(bot_token, chat_id, image_path, caption=private_caption, reply_markup=keyboard)
 
             channel_note = ""
             if channel_delivery.channel_id_from_config(config):
