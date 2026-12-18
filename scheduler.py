@@ -374,6 +374,15 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
                 await channel_delivery.deliver(config, offer, image_path, caption)
             else:
                 logger.info("Oferta %s: foto pequeña, no va al canal hasta tener una mejor", offer.message_id)
+                if delivery_chat_id:
+                    try:
+                        await _reply(
+                            bot_token, delivery_chat_id,
+                            f"📷 «{offer.title[:60]}» tiene la foto pequeña y NO ha ido al canal de Muse.\n"
+                            "Mantén pulsada la oferta de arriba → Responder → manda una foto buena del producto.",
+                        )
+                    except Exception:
+                        logger.exception("No se pudo avisar de la foto pequeña de %s", offer.message_id)
         elif channel_delivery.channel_id_from_config(config) and delivery_chat_id:
             try:
                 await _reply(bot_token, delivery_chat_id, f"⚠️ Sin enlace: «{offer.title[:60]}» NO se ha enviado al canal de Muse.")
