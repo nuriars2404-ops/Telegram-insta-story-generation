@@ -148,7 +148,7 @@ export default {
         chat_id: callback.message.chat.id,
         text:
           status === 204
-            ? "🔄 Revisando el canal de ofertas..."
+            ? "🔄 Revisando el canal de ofertas... te aviso al terminar (1-2 min)."
             : `⚠️ No se pudo arrancar la revisión (GitHub respondió ${status}).`,
       });
       return new Response("ok", { status: 200 });

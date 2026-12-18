@@ -98,6 +98,10 @@ def _fetch_queue(queue_url: str, bot_token: str, offset: int) -> list[dict]:
     return data["result"]
 
 
+# Chats que han pedido una revisión manual en esta ejecución (ver arriba).
+MANUAL_REVIEW_CHATS: set[int] = set()
+
+
 async def fetch_new_messages(
     bot_token: str, group_id: int | str, state_store: StateStore, queue_url: Optional[str] = None
 ) -> list[TelegramMessage]:
@@ -140,6 +144,13 @@ async def fetch_new_messages(
                 updates = []
         for update in updates:
             max_update_id = max(max_update_id, update.update_id)
+
+            # Botón "Revisar ofertas ahora" (lo gestiona el Worker): se
+            # apunta quién lo pidió para contestarle al terminar.
+            cq = getattr(update, "callback_query", None)
+            if cq is not None and cq.data == "revisar" and cq.message is not None:
+                MANUAL_REVIEW_CHATS.add(cq.message.chat_id)
+                continue
 
             msg = update.message or update.channel_post or update.edited_message or update.edited_channel_post
             update_kind = (

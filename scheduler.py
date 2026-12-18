@@ -395,10 +395,30 @@ async def run_pipeline_oneoff_async(config: dict) -> int:
     merged = await _augment_with_web_backfill(messages, config)
 
     try:
-        return await _generate_offers(merged, config)
+        count = await _generate_offers(merged, config)
     except Exception:
         logger.exception("Error ejecutando el pipeline de generación de ofertas")
-        return 0
+        count = 0
+
+    # Si alguien pulsó "Revisar ofertas ahora", se le contesta siempre,
+    # haya o no ofertas (antes parecía que el botón no hacía nada).
+    from bot import MANUAL_REVIEW_CHATS
+
+    if MANUAL_REVIEW_CHATS:
+        min_discount = config.get("filters", {}).get("min_discount_percent", 50)
+        if count:
+            text = f"✅ Listo: {count} oferta(s) nueva(s) enviada(s)."
+        else:
+            text = (
+                f"✅ Revisado. No hay ofertas nuevas que cumplan el filtro "
+                f"(Amazon {min_discount} % o más; AliExpress todas)."
+            )
+        for chat_id in MANUAL_REVIEW_CHATS:
+            try:
+                await _reply(bot_token, chat_id, text)
+            except Exception:
+                logger.exception("No se pudo contestar a la revisión manual")
+    return count
 
 
 def run_pipeline() -> None:
