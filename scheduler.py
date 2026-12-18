@@ -299,10 +299,11 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
         if delivery_chat_id:
             try:
                 private_caption = caption if has_photo else offer_editor._no_photo_caption(caption)
-                await send_photo(
+                sent_id = await send_photo(
                     bot_token, delivery_chat_id, image_path,
                     caption=private_caption, reply_markup=offer_keyboard(offer.message_id),
                 )
+                offer_editor.remember(config, offer, has_photo, msg_id=sent_id)
             except Exception:
                 logger.exception("No se pudo enviar la imagen de la oferta %s por Telegram", offer.message_id)
 

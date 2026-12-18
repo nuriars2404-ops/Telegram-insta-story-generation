@@ -60,7 +60,9 @@ def _save_all(config: dict, full: dict) -> None:
     _state_path(config).write_text(json.dumps(full, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
-def remember(config: dict, offer: Offer, has_photo: bool, manual_photo: Optional[str] = None) -> None:
+def remember(
+    config: dict, offer: Offer, has_photo: bool, manual_photo: Optional[str] = None, msg_id: Optional[int] = None
+) -> None:
     full = _load_all(config)
     store = full.setdefault("ofertas", {})
     key = str(offer.message_id)
@@ -69,6 +71,7 @@ def remember(config: dict, offer: Offer, has_photo: bool, manual_photo: Optional
         "offer": dataclasses.asdict(offer),
         "has_photo": has_photo,
         "foto_manual": manual_photo or previous.get("foto_manual"),
+        "msg_privado": msg_id or previous.get("msg_privado"),
     }
     if len(store) > _KEEP:
         full["ofertas"] = dict(list(store.items())[-_KEEP:])
@@ -83,12 +86,26 @@ def _clean_value(v: str) -> str:
     return v.strip().strip('"«»“”').strip()
 
 
-def apply_corrections(offer: Offer, text: str) -> tuple[list[str], list[str]]:
+_NO_LINK = re.compile(r"(no\s+lleva|falta|sin|no\s+tiene|no\s+hay|no\s+sale|no\s+aparece)\s+(el\s+|ning[uú]n\s+)?(enlace|link)", re.I)
+_BAD_TITLE = re.compile(
+    r"t[ií]tulo\s+(est[aá]\s+mal|no\s+es|incorrecto|mal)|mal\s+el\s+t[ií]tulo|cambia(r|me)?\s+el\s+t[ií]tulo|otro\s+t[ií]tulo",
+    re.I,
+)
+_ANY_URL = re.compile(r"(https?://\S+)")
+_MULTIBUY_FREE = re.compile(r"(?<!\d)([2-9])\s*[xX×]\s*([1-9])(?!\d)")
+_PRICE_FREE = re.compile(r"precio\s+(?:es|a|de|son|correcto\s+es|final\s+es)?\s*:?\s*(\d+[.,]?\d*)\s*€?", re.I)
+_BEFORE_FREE = re.compile(r"antes\s+(?:era|costaba|es|estaba\s+a)?\s*:?\s*(\d+[.,]?\d*)\s*€?", re.I)
+_DISCOUNT_FREE = re.compile(r"(\d{1,3})\s*%", re.I)
+
+
+def apply_corrections(offer: Offer, text: str, actions: Optional[list] = None) -> tuple[list[str], list[str]]:
     """Aplica las correcciones de `text` sobre `offer`. Devuelve (hecho,
-    no entendido)."""
+    no entendido). Las peticiones que necesitan algo más (buscar el enlace,
+    elegir título) se añaden a `actions`."""
     done, unknown = [], []
-    for raw in text.splitlines():
-        line = raw.strip()
+    actions = actions if actions is not None else []
+    for raw in re.split(r"\n|(?<=[.!?])\s+|,\s+(?=y?\s*(?:el|la|no|es|pon|cambia|falta|precio|antes|t[ií]tulo))", text):
+        line = (raw or "").strip().strip(".")
         if not line:
             continue
         low = line.lower()
@@ -120,14 +137,14 @@ def apply_corrections(offer: Offer, text: str) -> tuple[list[str], list[str]]:
             offer.is_customer_review = False
             done.append(f"descuento → -{offer.discount_percent}%")
             continue
-        m = re.match(r"^(precio|ahora)\s*[:=\-]?\s*(.+)$", line, re.I)
+        m = re.match(r"^(precio|ahora)\s*[:=\-]?\s*(\d.*)$", line, re.I)
         if m:
             offer.final_price = _clean_value(m.group(2))
             if not re.search(r"€|\$", offer.final_price):
                 offer.final_price += "€"
             done.append(f"precio → {offer.final_price}")
             continue
-        m = re.match(r"^(antes|precio anterior)\s*[:=\-]?\s*(.+)$", line, re.I)
+        m = re.match(r"^(antes|precio anterior)\s*[:=\-]?\s*(\d.*)$", line, re.I)
         if m:
             offer.original_price = _clean_value(m.group(2))
             if not re.search(r"€|\$", offer.original_price):
@@ -160,8 +177,65 @@ def apply_corrections(offer: Offer, text: str) -> tuple[list[str], list[str]]:
         if low in ("rehacer", "rehazla", "otra vez", "repite"):
             done.append("rehacer")
             continue
-        unknown.append(line)
+
+        # --- Frases normales ("el título está mal", "no lleva enlace"...) ---
+        handled = False
+        if _NO_LINK.search(line):
+            actions.append("buscar_enlace")
+            handled = True
+        url = _ANY_URL.search(line)
+        if url and not _NO_LINK.search(line):
+            offer.affiliate_url = url.group(1)
+            done.append("enlace cambiado")
+            handled = True
+        if _BAD_TITLE.search(line):
+            actions.append("elegir_titulo")
+            handled = True
+        mb = _MULTIBUY_FREE.search(line)
+        if mb and not url:
+            offer.promo_label = f"{mb.group(1)}x{mb.group(2)}"
+            offer.is_customer_review = False
+            done.append(f"etiqueta → {offer.promo_label}")
+            handled = True
+        pm = _PRICE_FREE.search(line)
+        if pm:
+            offer.final_price = pm.group(1) + "€"
+            done.append(f"precio → {offer.final_price}")
+            handled = True
+        bm = _BEFORE_FREE.search(line)
+        if bm:
+            offer.original_price = bm.group(1) + "€"
+            done.append(f"antes → {offer.original_price}")
+            handled = True
+        dm = _DISCOUNT_FREE.search(line)
+        if dm and "descuento" in low and not pm:
+            offer.discount_percent = int(dm.group(1))
+            offer.promo_label = None
+            done.append(f"descuento → -{offer.discount_percent}%")
+            handled = True
+        if not handled:
+            unknown.append(line)
     return done, unknown
+
+
+def title_candidates(offer: Offer) -> list[str]:
+    """Líneas del mensaje original que podrían ser el nombre del producto."""
+    from filter_offers import _EMOJI_PATTERN
+
+    out: list[str] = []
+    for raw in (offer.text or "").splitlines():
+        line = re.sub(r"\s+", " ", _EMOJI_PATTERN.sub("", raw)).strip(" -–—:!¡")
+        low = line.lower()
+        if not (8 <= len(line) <= 160):
+            continue
+        if re.search(r"https?://|descuento|precio|enlace|cup[oó]n|c[oó]digo|selecciona|os dejo|click", low):
+            continue
+        if line == offer.title or line in out:
+            continue
+        out.append(line)
+        if len(out) == 4:
+            break
+    return out
 
 
 async def process_commands(config: dict, commands: list[dict]) -> None:
@@ -211,13 +285,46 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
                     await _reply(bot_token, chat_id, "🗑 Quitada del canal de Muse." if result != "error" else "⚠️ No he podido quitarla del canal.")
                     continue
                 if text:
-                    done, unknown = apply_corrections(offer, text)
+                    actions: list[str] = []
+                    done, unknown = apply_corrections(offer, text, actions)
                     notes += done
-                    if unknown and not done and not cmd.get("photo_file_id"):
+                    if "buscar_enlace" in actions:
+                        from filter_offers import extract_enlace_url
+
+                        found = extract_enlace_url(offer.text or "")
+                        if found and found != offer.affiliate_url:
+                            offer.affiliate_url = found
+                            notes.append("enlace sacado del mensaje original")
+                        elif not offer.affiliate_url or found is None:
+                            await _reply(
+                                bot_token, chat_id,
+                                "🔗 En el mensaje original del canal no hay enlace de tienda. "
+                                "Respóndeme a la oferta con el enlace (pégalo tal cual) y se lo pongo.",
+                            )
+                    if "elegir_titulo" in actions:
+                        await _ask_title(bot_token, chat_id, offer, cmd["message_id"])
+                        _remember_msg(config, offer_id, cmd["message_id"])
+                        if not done and "buscar_enlace" not in actions:
+                            continue
+                    if unknown and not done and not actions and not cmd.get("photo_file_id"):
                         await _reply(bot_token, chat_id, "🤔 No te he entendido.\n\n" + HELP_TEXT)
                         continue
                     if unknown:
                         notes.append("no entendido: " + " | ".join(unknown)[:200])
+
+            if cmd["kind"] == "titulo":
+                options = title_candidates(offer)
+                idx = cmd.get("option", -1)
+                if not (0 <= idx < len(options)):
+                    await _reply(bot_token, chat_id, "⚠️ Esa opción ya no vale. Respóndeme a la oferta con «título: …».")
+                    continue
+                offer.title = options[idx]
+                notes.append(f"título → {offer.title}")
+                target = item.get("msg_privado")
+                if not target:
+                    await _reply(bot_token, chat_id, "⚠️ No sé qué mensaje cambiar. Respóndeme a la oferta con «título: …».")
+                    continue
+                cmd = dict(cmd, message_id=target)
 
             # Foto: la manual manda; si no, se vuelve a buscar.
             photo_path = None
@@ -232,7 +339,7 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
             image_path = render_offer(offer, render_config, photo_path=photo_path)
             caption = _offer_caption(offer)
             has_photo = photo_path is not None
-            remember(config, offer, has_photo, manual_photo)
+            remember(config, offer, has_photo, manual_photo, msg_id=cmd["message_id"])
 
             private_caption = caption if has_photo else _no_photo_caption(caption)
             try:
@@ -265,6 +372,37 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
                 await _reply(bot_token, chat_id, "⚠️ Algo ha fallado al rehacer esa oferta.")
             except Exception:
                 pass
+
+
+def _remember_msg(config: dict, offer_id: int, message_id: int) -> None:
+    full = _load_all(config)
+    item = full.get("ofertas", {}).get(str(offer_id))
+    if item is not None:
+        item["msg_privado"] = message_id
+        _save_all(config, full)
+
+
+async def _ask_title(bot_token: str, chat_id, offer: Offer, offer_message_id: int) -> None:
+    from telegram import Bot, InlineKeyboardButton, InlineKeyboardMarkup
+
+    options = title_candidates(offer)
+    bot = Bot(token=bot_token)
+    async with bot:
+        if not options:
+            await bot.send_message(
+                chat_id=chat_id, reply_to_message_id=offer_message_id,
+                text="✏️ ¿Qué título pongo? Respóndeme a la oferta con «título: …».",
+            )
+            return
+        kb = InlineKeyboardMarkup([
+            [InlineKeyboardButton(o[:60], callback_data=f"titulo:{offer.message_id}:{i}")]
+            for i, o in enumerate(options)
+        ])
+        await bot.send_message(
+            chat_id=chat_id, reply_to_message_id=offer_message_id,
+            text="✏️ ¿Cuál es el título bueno? Elige uno (o respóndeme a la oferta con «título: …»):",
+            reply_markup=kb,
+        )
 
 
 def _no_photo_caption(caption: str) -> str:

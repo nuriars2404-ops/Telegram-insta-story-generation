@@ -13,7 +13,7 @@
         "message_id": 900002,
         "title": "PRUEBA (sin enlace, no va a Muse) — Reloj mujer",
         "discount_percent": 0,
-        "text": "",
+        "text": "Os aviso que vuela!!\n\nReloj Inteligente Mujer 3 Correas, Llamadas Bluetooth\n1.85\" HD Smartwatch con Pulsómetro y Monitor de Sueño\n\n💸 Precio: 19,99 €",
         "original_price": null,
         "final_price": "19,99€",
         "photo_file_id": null,
@@ -30,7 +30,8 @@
         "review_kind": null
       },
       "has_photo": true,
-      "foto_manual": null
+      "foto_manual": null,
+      "msg_privado": 6381
     }
   }
 }

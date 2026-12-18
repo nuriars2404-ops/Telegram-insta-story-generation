@@ -244,7 +244,7 @@ export default {
     }
 
     const callback = update.callback_query;
-    if (callback && /^(rehacer|quitar):\d+$/.test(callback.data || "")) {
+    if (callback && /^(rehacer|quitar):\d+$|^titulo:\d+:\d+$/.test(callback.data || "")) {
       const quitar = callback.data.startsWith("quitar");
       await sendTelegram("answerCallbackQuery", token, {
         callback_query_id: callback.id,

@@ -155,6 +155,13 @@ async def fetch_new_messages(
             if cq is not None and cq.data == "revisar" and cq.message is not None:
                 MANUAL_REVIEW_CHATS.add(cq.message.chat_id)
                 continue
+            if cq is not None and cq.message is not None and re.match(r"^titulo:\d+:\d+$", cq.data or ""):
+                _, offer_id, option = cq.data.split(":")
+                PENDING_COMMANDS.append({
+                    "kind": "titulo", "offer_id": int(offer_id), "option": int(option),
+                    "chat_id": cq.message.chat_id, "message_id": cq.message.message_id,
+                })
+                continue
             if cq is not None and cq.message is not None and re.match(r"^(rehacer|quitar):\d+$", cq.data or ""):
                 kind, offer_id = cq.data.split(":")
                 PENDING_COMMANDS.append({
