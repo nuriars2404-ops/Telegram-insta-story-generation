@@ -14,5 +14,5 @@ SOURCE_CHANNEL = "superchollazosysorteos"
 [[d1_databases]]
 binding = "DB"
 database_name = "superchollazos-updates"
-database_id = "PENDIENTE"
+database_id = "c1cb362b-294e-461c-9a43-704649bdc56b"
 migrations_dir = "migrations"
