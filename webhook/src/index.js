@@ -1,18 +1,25 @@
 /**
  * Webhook de Telegram para "Superchollazos y sorteos".
  *
- * Reacciona al instante (sin esperar al cron de GitHub Actions, que puede
- * tardar horas en dispararse solo) a:
- *   - /start -> responde con un botón "Revisar ofertas ahora".
- *   - pulsar ese botón -> dispara el workflow "revisa.yml" en GitHub vía
- *     la API (workflow_dispatch), que es quien de verdad revisa el canal,
- *     genera las imágenes y las envía por Telegram.
+ * Telegram entrega aquí, al instante, cada update del bot (webhook). El
+ * Worker:
+ *   1. Guarda el update en D1 (tabla `updates`), que hace de cola: es lo
+ *      que antes devolvía getUpdates. Con el webhook activo, getUpdates
+ *      deja de funcionar, así que GitHub Actions lee de aquí (GET /queue).
+ *   2. Si es una publicación del canal de ofertas, arranca al momento el
+ *      workflow "revisa.yml" (workflow_dispatch). Si llegan varias
+ *      seguidas, GitHub deja como mucho una ejecución en espera
+ *      (concurrency), y esa ejecución recoge todo lo que haya en la cola.
+ *   3. /start o /revisar en el chat privado -> botón "Revisar ofertas
+ *      ahora", que también arranca el workflow.
  *
- * Secrets necesarios (Cloudflare → Settings → Variables and Secrets):
+ * Secrets (wrangler secret put ...):
  *   - TELEGRAM_BOT_TOKEN
- *   - GITHUB_PAT (fine-grained, permisos Contents+Actions sobre este repo)
- *   - TELEGRAM_WEBHOOK_SECRET (cadena aleatoria; debe coincidir con el
- *     secret_token usado al registrar el webhook con setWebhook)
+ *   - GITHUB_PAT  (fine-grained, solo este repo, permiso Actions: write)
+ *   - TELEGRAM_WEBHOOK_SECRET (el secret_token usado en setWebhook)
+ * La cola se protege con una clave derivada del token del bot
+ * (sha256("queue:" + token)), que GitHub Actions ya conoce por su propio
+ * secret TELEGRAM_BOT_TOKEN: no hace falta ningún secret nuevo allí.
  */
 
 async function sendTelegram(method, token, body) {
@@ -40,28 +47,81 @@ async function triggerGithubWorkflow(env) {
   return resp.status;
 }
 
+async function sha256Hex(text) {
+  const data = new TextEncoder().encode(text);
+  const digest = await crypto.subtle.digest("SHA-256", data);
+  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function sourceChannelMatches(chat, env) {
+  if (!chat) return false;
+  const wanted = String(env.SOURCE_CHANNEL || "").replace(/^@/, "").toLowerCase();
+  return (
+    (chat.username && chat.username.toLowerCase() === wanted) ||
+    String(chat.id) === wanted
+  );
+}
+
+async function handleQueue(request, env, url) {
+  const expected = await sha256Hex(`queue:${env.TELEGRAM_BOT_TOKEN}`);
+  if (request.headers.get("X-Queue-Key") !== expected) {
+    return new Response("forbidden", { status: 403 });
+  }
+  const offset = parseInt(url.searchParams.get("offset") || "0", 10) || 0;
+  // Limpieza: lo de más de 3 días ya no hace falta.
+  await env.DB.prepare("DELETE FROM updates WHERE received_at < ?")
+    .bind(Date.now() - 3 * 24 * 3600 * 1000)
+    .run();
+  const { results } = await env.DB.prepare(
+    "SELECT body FROM updates WHERE update_id >= ? ORDER BY update_id LIMIT 500"
+  )
+    .bind(offset)
+    .all();
+  const updates = results.map((r) => JSON.parse(r.body));
+  return new Response(JSON.stringify({ ok: true, result: updates }), {
+    headers: { "content-type": "application/json" },
+  });
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+
+    if (request.method === "GET" && url.pathname === "/queue") {
+      return handleQueue(request, env, url);
+    }
     if (request.method !== "POST") {
       return new Response("ok", { status: 200 });
     }
 
-    // Verifica que la petición viene realmente de Telegram (secret_token
-    // fijado al registrar el webhook con setWebhook, ver README del paso
-    // de despliegue) y no de un tercero que adivine la URL.
+    // Verifica que la petición viene realmente de Telegram.
     const secretHeader = request.headers.get("X-Telegram-Bot-Api-Secret-Token");
     if (secretHeader !== env.TELEGRAM_WEBHOOK_SECRET) {
       return new Response("forbidden", { status: 403 });
     }
 
     const update = await request.json().catch(() => null);
-    if (!update) {
+    if (!update || typeof update.update_id !== "number") {
       return new Response("ok", { status: 200 });
     }
 
+    // 1. Guardar en la cola (idempotente: Telegram puede reenviar).
+    await env.DB.prepare(
+      "INSERT OR IGNORE INTO updates (update_id, body, received_at) VALUES (?, ?, ?)"
+    )
+      .bind(update.update_id, JSON.stringify(update), Date.now())
+      .run();
+
     const token = env.TELEGRAM_BOT_TOKEN;
 
-    // Caso 1: el usuario escribe /start (o /revisar) en el chat privado.
+    // 2. Publicación nueva en el canal de ofertas -> revisar ya.
+    const post = update.channel_post || update.message;
+    if (post && sourceChannelMatches(post.chat, env)) {
+      ctx.waitUntil(triggerGithubWorkflow(env));
+      return new Response("ok", { status: 200 });
+    }
+
+    // 3. /start o /revisar en el chat privado.
     const message = update.message;
     if (message && typeof message.text === "string") {
       const text = message.text.trim();
@@ -77,26 +137,20 @@ export default {
       return new Response("ok", { status: 200 });
     }
 
-    // Caso 2: el usuario pulsa el botón "Revisar ofertas ahora".
     const callback = update.callback_query;
     if (callback && callback.data === "revisar") {
-      // Responde al instante para que el botón deje de "cargar" en Telegram.
       await sendTelegram("answerCallbackQuery", token, {
         callback_query_id: callback.id,
         text: "Revisando...",
       });
+      const status = await triggerGithubWorkflow(env);
       await sendTelegram("sendMessage", token, {
         chat_id: callback.message.chat.id,
-        text: "🔄 Revisando el canal de ofertas, te aviso en cuanto termine...",
+        text:
+          status === 204
+            ? "🔄 Revisando el canal de ofertas..."
+            : `⚠️ No se pudo arrancar la revisión (GitHub respondió ${status}).`,
       });
-
-      const status = await triggerGithubWorkflow(env);
-      if (status !== 204) {
-        await sendTelegram("sendMessage", token, {
-          chat_id: callback.message.chat.id,
-          text: `⚠️ No se pudo arrancar la revisión (GitHub respondió ${status}).`,
-        });
-      }
       return new Response("ok", { status: 200 });
     }
 

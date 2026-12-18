@@ -387,7 +387,9 @@ async def run_pipeline_oneoff_async(config: dict) -> int:
     state_store = StateStore(state_path)
 
     logger.info("Consultando mensajes nuevos del grupo %s...", group_id)
-    messages = await fetch_new_messages(bot_token, group_id, state_store)
+    messages = await fetch_new_messages(
+        bot_token, group_id, state_store, queue_url=config.get("updates_queue_url") or None
+    )
     logger.info("Mensajes nuevos recibidos: %d", len(messages))
 
     merged = await _augment_with_web_backfill(messages, config)

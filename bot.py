@@ -78,8 +78,28 @@ class StateStore:
         self.path.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
+def _fetch_queue(queue_url: str, bot_token: str, offset: int) -> list[dict]:
+    """Lee los updates que el Worker de Cloudflare ha recibido por webhook
+    (con el webhook activo, getUpdates deja de funcionar). La clave es
+    sha256("queue:" + token), igual que en webhook/src/index.js."""
+    import hashlib
+
+    key = hashlib.sha256(f"queue:{bot_token}".encode()).hexdigest()
+    resp = requests.get(
+        queue_url.rstrip("/") + "/queue",
+        params={"offset": offset},
+        headers={"X-Queue-Key": key},
+        timeout=20,
+    )
+    resp.raise_for_status()
+    data = resp.json()
+    if not data.get("ok"):
+        raise RuntimeError(f"Cola del Worker respondió {data}")
+    return data["result"]
+
+
 async def fetch_new_messages(
-    bot_token: str, group_id: int | str, state_store: StateStore
+    bot_token: str, group_id: int | str, state_store: StateStore, queue_url: Optional[str] = None
 ) -> list[TelegramMessage]:
     """Descarga solo los mensajes nuevos del grupo desde la última ejecución.
 
@@ -95,11 +115,29 @@ async def fetch_new_messages(
 
     bot = Bot(token=bot_token)
     async with bot:
-        updates = await bot.get_updates(
-            offset=offset,
-            timeout=10,
-            allowed_updates=["message", "channel_post", "edited_message", "edited_channel_post"],
-        )
+        updates = None
+        if queue_url:
+            try:
+                import asyncio
+                from telegram import Update
+
+                raw = await asyncio.to_thread(_fetch_queue, queue_url, bot_token, offset or 0)
+                updates = [Update.de_json(u, bot) for u in raw]
+                logger.info("Cola del Worker: %d update(s) desde el %s", len(updates), offset)
+            except Exception:
+                logger.exception("No se pudo leer la cola del Worker; pruebo con getUpdates")
+        if updates is None:
+            try:
+                updates = await bot.get_updates(
+                    offset=offset,
+                    timeout=10,
+                    allowed_updates=["message", "channel_post", "edited_message", "edited_channel_post"],
+                )
+            except Exception:
+                # Con el webhook activo getUpdates da "Conflict": queda el
+                # barrido web de respaldo.
+                logger.exception("getUpdates no disponible")
+                updates = []
         for update in updates:
             max_update_id = max(max_update_id, update.update_id)
 

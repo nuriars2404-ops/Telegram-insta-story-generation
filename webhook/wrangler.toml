@@ -6,3 +6,13 @@ compatibility_date = "2026-10-01"
 GITHUB_OWNER = "nuriars2404-ops"
 GITHUB_REPO = "Telegram-insta-story-generation"
 GITHUB_WORKFLOW_FILE = "revisa.yml"
+# Canal de ofertas que se vigila (username sin @, o id numérico).
+SOURCE_CHANNEL = "superchollazosysorteos"
+
+# Cola de updates (ver migrations/). database_id se rellena tras
+# `wrangler d1 create superchollazos-updates`.
+[[d1_databases]]
+binding = "DB"
+database_name = "superchollazos-updates"
+database_id = "PENDIENTE"
+migrations_dir = "migrations"
