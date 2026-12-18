@@ -213,7 +213,12 @@ def _offer_caption(offer: Offer) -> str:
     """Texto que acompaña a cada oferta: el mismo para el chat privado y
     para el canal (título, descuento, precio y enlace final)."""
     link_line = offer.affiliate_url or "(sin enlace)"
-    badge = offer.promo_label or f"-{offer.discount_percent}%"
+    if offer.promo_label:
+        badge = offer.promo_label
+    elif offer.is_customer_review and not offer.discount_percent:
+        badge = "Reseña de clienta"
+    else:
+        badge = f"-{offer.discount_percent}%"
     return f"{offer.title}\n{badge}  ·  {offer.final_price or ''}\n{link_line}"
 
 

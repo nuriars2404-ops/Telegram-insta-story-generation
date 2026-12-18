@@ -276,8 +276,10 @@ def render_offer(offer: Offer, render_config: dict, photo_path: Optional[Path] =
         pct_text = f"-{offer.discount_percent}%"
     badge_font_size = 58 if len(pct_text) <= 5 else 40
     f_pct = fonts["bold"](badge_font_size)
-    tag_h = _paste_rotated_badge(canvas, draw, pct_text, margin, y, f_pct, colors["red"])
-    y += tag_h + 30
+    # Las reseñas sin descuento no llevan etiqueta (un "-0%" no aporta nada).
+    if not (offer.is_customer_review and not promo_label and not offer.discount_percent):
+        tag_h = _paste_rotated_badge(canvas, draw, pct_text, margin, y, f_pct, colors["red"])
+        y += tag_h + 30
 
     # --- Precio final grande ---
     if offer.final_price:
