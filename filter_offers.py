@@ -109,7 +109,16 @@ _CODE_DISCOUNT_SUFFIX_PATTERN = re.compile(
 # URL del enlace de afiliado: "ENLACE --> https://...". Cuando el mensaje no
 # trae foto/documento subido a Telegram, la imagen suele ser en realidad la
 # vista previa automática de este enlace (ver bot.fetch_link_preview_photo).
-_ENLACE_URL_PATTERN = re.compile(r"enlace\s*-{0,3}>?\s*(https?://\S+)", re.IGNORECASE)
+_ENLACE_URL_PATTERN = re.compile(
+    r"(?:enlace|ver\s+promo|ver\s+ofertas?|link)\s*(?:-{0,3}>|→|➡️?|:)?\s*(https?://\S+)", re.IGNORECASE
+)
+# Respaldo: cualquier enlace de tienda/afiliado que aparezca en el texto.
+_AFFILIATE_URL_PATTERN = re.compile(
+    r"(https?://(?:link\.bytelix\.com|link\.amazon|amzn\.(?:to|eu)|(?:www\.)?amazon\.[a-z.]+|"
+    r"s\.click\.aliexpress\.com|[a-z]+\.aliexpress\.com)/\S+)",
+    re.IGNORECASE,
+)
+_NON_SHOP_URL_PATTERN = re.compile(r"whatsapp\.com|t\.me/|telegram\.me|instagram\.com", re.IGNORECASE)
 
 
 def detect_platform(url: Optional[str]) -> str:
@@ -161,11 +170,18 @@ class Offer:
     # Promos sin descuento sobre un producto concreto ("2x1", "3x2",
     # "PROMO"): el renderer muestra esta etiqueta en lugar de "-NN%".
     promo_label: Optional[str] = None
+    # "personal" (la administradora enseña algo que se ha comprado, con
+    # enlace) o "clienta" (reseña de una clienta, normalmente sin enlace).
+    review_kind: Optional[str] = None
 
 
 def extract_enlace_url(text: str) -> Optional[str]:
     """Devuelve la URL del enlace de afiliado ("ENLACE --> ...") del mensaje, si hay una."""
-    match = _ENLACE_URL_PATTERN.search(text)
+    for match in _ENLACE_URL_PATTERN.finditer(text):
+        url = match.group(1).strip()
+        if not _NON_SHOP_URL_PATTERN.search(url):
+            return url
+    match = _AFFILIATE_URL_PATTERN.search(text)
     return match.group(1).strip() if match else None
 
 
@@ -370,6 +386,14 @@ _GENERIC_PROMO_PATTERN = re.compile(
 _SELF_PROMO_PATTERN = re.compile(r"whatsapp\.com/channel|s[ií]guenos\s+(?:tambi[eé]n\s+)?en", re.IGNORECASE)
 
 
+# Frases de la administradora enseñando su propia compra.
+_PERSONAL_REVIEW_PATTERN = re.compile(
+    r"\b(?:me\s+he\s+comprado|lo\s+he\s+pedido|me\s+ha\s+llegado|me\s+lo\s+he|he\s+cogido|he\s+pedido|"
+    r"ya\s+lo\s+tengo|paquetitos?\s+de\s+hoy|mi\s+compra)",
+    re.IGNORECASE,
+)
+
+
 def detect_promo_label(text: str) -> Optional[str]:
     """Etiqueta para promos que no son un descuento sobre un único producto:
     "2x1", "3x2", "2ª UNIDAD" o "PROMO" (cupones, "VER PROMO"...). None si
@@ -525,6 +549,7 @@ def filter_offers(
         if msg.photo_file_id and not has_descuento_line and _SELF_PROMO_PATTERN.search(text):
             continue  # "síguenos en WhatsApp/Telegram": no es una oferta
         promo_label = None
+        review_kind = None
         if not has_descuento_line:
             promo_label = detect_promo_label(text)
         is_customer_review = bool(msg.photo_file_id) and not has_descuento_line and promo_label is None
@@ -544,7 +569,8 @@ def filter_offers(
                 is_second_unit = True
                 promo_label = None if discount else "2ª UNIDAD"
         elif is_customer_review:
-            title = "Reseña de clienta"
+            review_kind = "personal" if (enlace_url or _PERSONAL_REVIEW_PATTERN.search(text)) else "clienta"
+            title = "Reseña personal" if review_kind == "personal" else "Reseña de clienta"
             size = None
             review_quote = _extract_review_quote(text_for_title)
             if discount is None:
@@ -580,6 +606,7 @@ def filter_offers(
                 personal_note=personal_note,
                 preview_image_url=msg.preview_url,
                 promo_label=promo_label,
+                review_kind=review_kind,
             )
         )
     return offers

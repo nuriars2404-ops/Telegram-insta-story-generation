@@ -357,7 +357,7 @@ def render_offer(offer: Offer, render_config: dict, photo_path: Optional[Path] =
         box_w = width - 2 * margin
         box_h = _draw_boxed_note(
             draw, margin, y, box_w,
-            "RESEÑA DE CLIENTA",
+            None,  # el título ya dice "Reseña personal" / "Reseña de clienta"
             f'"{offer.review_quote}"',
             f_review_label, f_review_body,
             bg="#FFE9B3", text_color="#7A4B00",

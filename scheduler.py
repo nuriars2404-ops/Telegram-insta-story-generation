@@ -209,17 +209,23 @@ async def _retry_pending_photos(config: dict) -> None:
     _save_pending_photos(pending_path, still_pending)
 
 
+def channel_ready(offer: Offer) -> bool:
+    """Solo pasa al canal de Muse lo que tiene enlace de tienda, o las
+    reseñas de clientas (que normalmente no llevan enlace)."""
+    if offer.affiliate_url:
+        return True
+    return bool(offer.is_customer_review and offer.review_kind == "clienta")
+
+
 def _offer_caption(offer: Offer) -> str:
     """Texto que acompaña a cada oferta: el mismo para el chat privado y
-    para el canal (título, descuento, precio y enlace final)."""
+    para el canal (título, etiqueta/descuento, precio y enlace final)."""
     link_line = offer.affiliate_url or "(sin enlace)"
-    if offer.promo_label:
-        badge = offer.promo_label
-    elif offer.is_customer_review and not offer.discount_percent:
-        badge = "Reseña de clienta"
-    else:
-        badge = f"-{offer.discount_percent}%"
-    return f"{offer.title}\n{badge}  ·  {offer.final_price or ''}\n{link_line}"
+    if offer.is_customer_review and not offer.discount_percent and not offer.promo_label:
+        return f"{offer.title}\n{link_line}"
+    badge = offer.promo_label or f"-{offer.discount_percent}%"
+    middle = f"{badge}  ·  {offer.final_price}" if offer.final_price else badge
+    return f"{offer.title}\n{middle}\n{link_line}"
 
 
 async def _retry_pending_channel(config: dict) -> None:
@@ -287,8 +293,16 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
                 logger.exception("No se pudo enviar la imagen de la oferta %s por Telegram", offer.message_id)
 
         # Copia idéntica en el canal privado (si está configurado). Va
-        # después del chat privado y nunca lanza excepciones.
-        await channel_delivery.deliver(config, offer, image_path, caption)
+        # después del chat privado y nunca lanza excepciones. Lo que llega
+        # al canal lo publica Muse tal cual: sin enlace de tienda no se
+        # manda (salvo reseñas de clientas, que normalmente no lo llevan).
+        if channel_ready(offer):
+            await channel_delivery.deliver(config, offer, image_path, caption)
+        elif channel_delivery.channel_id_from_config(config) and delivery_chat_id:
+            try:
+                await _reply(bot_token, delivery_chat_id, f"⚠️ Sin enlace: «{offer.title[:60]}» NO se ha enviado al canal de Muse.")
+            except Exception:
+                logger.exception("No se pudo avisar de la oferta sin enlace %s", offer.message_id)
 
         # Si no se consiguió foto pero había algo de donde sacarla (foto
         # subida o enlace de afiliado), se reintenta en el siguiente ciclo
