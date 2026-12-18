@@ -12,7 +12,24 @@ import asyncio
 from scheduler import load_config, run_pipeline_oneoff_async
 
 
+def _sync_with_remote() -> None:
+    """GitHub Actions descarga el repo tal como estaba al LANZAR la
+    ejecución. Si otra revisión terminó mientras esta esperaba en cola,
+    su state.json (lo ya enviado) no estaría aquí y se repetirían
+    ofertas. Por eso se trae lo último del repo antes de empezar."""
+    import subprocess
+
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True, timeout=60)
+        if subprocess.run(["git", "merge", "-q", "--ff-only", "origin/main"], timeout=60).returncode != 0:
+            subprocess.run(["git", "reset", "-q", "--hard", "origin/main"], check=True, timeout=60)
+        print("Estado sincronizado con lo último del repo.")
+    except Exception as exc:  # noqa: BLE001
+        print(f"Aviso: no se pudo sincronizar con el repo ({exc}).")
+
+
 def main() -> None:
+    _sync_with_remote()
     config = load_config()
     count = asyncio.run(run_pipeline_oneoff_async(config))
     print(f"Ofertas nuevas generadas y enviadas: {count}")

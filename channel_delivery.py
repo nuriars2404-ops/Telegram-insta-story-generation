@@ -67,11 +67,13 @@ def load_state(path: Path) -> dict:
     data.setdefault("enviadas", [])
     data.setdefault("pendientes", [])
     data.setdefault("mensajes", {})  # id de oferta -> message_id en el canal
+    data.setdefault("urls", [])  # enlaces ya publicados (mismo producto repetido)
     return data
 
 
 def save_state(path: Path, state: dict) -> None:
     state["enviadas"] = state["enviadas"][-_SENT_IDS_KEEP:]
+    state["urls"] = state.get("urls", [])[-_SENT_IDS_KEEP:]
     msgs = state.get("mensajes", {})
     if len(msgs) > 500:
         state["mensajes"] = dict(list(msgs.items())[-500:])
@@ -141,11 +143,19 @@ async def deliver(config: dict, offer, image_path: Path, caption: str) -> None:
         if key in state["enviadas"]:
             logger.info("Canal: la oferta %s ya estaba publicada, no se repite", key)
             return
+        url = getattr(offer, "affiliate_url", None)
+        if url and url in state["urls"]:
+            logger.info("Canal: el enlace de la oferta %s ya se publicó con otra oferta, no se repite", key)
+            state["enviadas"].append(key)
+            save_state(path, state)
+            return
 
         result = await _send_with_retries(config["telegram_bot_token"], channel_id, image_path, caption, key)
         state = load_state(path)
         if result in ("enviada", "dudosa"):
             state["enviadas"].append(key)
+            if url:
+                state["urls"].append(url)
             if result == "enviada" and _LAST_SENT_ID.get("id"):
                 state["mensajes"][str(key)] = _LAST_SENT_ID["id"]
             state["pendientes"] = [p for p in state["pendientes"] if p["key"] != key]

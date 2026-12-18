@@ -318,6 +318,7 @@ _BARE_VALUE_LINE_PATTERN = re.compile(
 # "1450g" o "48 rollos").
 _LETTER_SIZE_PATTERN = re.compile(r"^(X{0,3}S|M|L|X{1,3}L)$", re.IGNORECASE)
 _LABELED_SIZE_PATTERN = re.compile(r"^tallas?\s*:?\s*([A-Za-z0-9./-]+)$", re.IGNORECASE)
+_EU_SIZE_PATTERN = re.compile(r"^(?:EU\s*(\d{2}(?:[.,]5)?(?:\s*(?:1/3|2/3))?)|(\d{2}(?:[.,]5)?(?:\s*(?:1/3|2/3))?)\s*EU)$", re.IGNORECASE)
 
 
 def extract_size_from_title(title: str) -> tuple[str, Optional[str]]:
@@ -335,8 +336,11 @@ def extract_size_from_title(title: str) -> tuple[str, Optional[str]]:
         size = last.upper()
     else:
         labeled = _LABELED_SIZE_PATTERN.match(last)
+        eu = _EU_SIZE_PATTERN.match(last)
         if labeled:
             size = labeled.group(1).upper()
+        elif eu:
+            size = (eu.group(1) or eu.group(2)).replace(".", ",")
 
     if size is None:
         return title, None

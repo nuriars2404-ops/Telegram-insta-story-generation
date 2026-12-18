@@ -321,17 +321,15 @@ def render_offer(offer: Offer, render_config: dict, photo_path: Optional[Path] =
         draw.text((margin + cpad_x - cbox[0], y + cpad_y - cbox[1]), code_text, font=f_code, fill=colors["red"])
         y += code_h + 26
 
-    # --- Título del producto, con barra roja lateral (máx. 2 líneas legibles) ---
-    f_name = fonts["bold"](44)
-    max_w = width - 2 * margin
-    all_lines = _wrap_text(draw, offer.title, f_name, max_w)
-    lines = all_lines[:2]
-    if len(all_lines) > 2 and lines:
-        last = lines[-1]
-        while last and draw.textlength(last + "…", font=f_name) > max_w:
-            last = last[:-1].rstrip()
-        lines[-1] = (last + "…") if last else "…"
-    line_h = 58
+    # --- Título del producto, con barra roja lateral. Nunca se corta:
+    # si no cabe en 2 líneas se reduce la letra (hasta 3 líneas). ---
+    max_w = width - 2 * margin - 26
+    for font_px, max_lines in ((44, 2), (38, 2), (38, 3), (32, 3), (28, 4)):
+        f_name = fonts["bold"](font_px)
+        lines = _wrap_text(draw, offer.title, f_name, max_w)
+        if len(lines) <= max_lines:
+            break
+    line_h = int(font_px * 1.32)
     if lines:
         draw.rectangle([margin, y + 6, margin + 8, y + 6 + (len(lines) * line_h - 14)], fill=colors["red"])
     tx = margin + 26
@@ -342,8 +340,8 @@ def render_offer(offer: Offer, render_config: dict, photo_path: Optional[Path] =
 
     # --- Talla, si se detectó, aparte del título ---
     if offer.size:
-        f_size = fonts["bold"](44)
-        size_text = f"Talla: {offer.size}"
+        f_size = fonts["bold"](48)
+        size_text = f"Talla {offer.size}"
         sbox = draw.textbbox((0, 0), size_text, font=f_size)
         draw.text((tx, y + 4 - sbox[1]), size_text, font=f_size, fill=colors["gray"])
         y += (sbox[3] - sbox[1]) + 24

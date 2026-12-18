@@ -95,6 +95,12 @@ def _max_processed_message_id(links_path: Path) -> int:
     return max_id
 
 
+def _processed_offer_ids(links_path: Path) -> set[int]:
+    if not links_path.exists():
+        return set()
+    return {int(m) for m in re.findall(r"offer_(\d+)_", links_path.read_text(encoding="utf-8"))}
+
+
 def append_offer_link(links_path: Path, image_path: Path, offer) -> None:
     """Añade una línea a `output/enlaces.txt` con el enlace de afiliado de
     cada oferta generada, para poder añadirlo manualmente al publicar la
@@ -233,7 +239,8 @@ def _offer_caption(offer: Offer) -> str:
         return f"{offer.title}\n{link_line}"
     badge = offer.promo_label or f"-{offer.discount_percent}%"
     middle = f"{badge}  ·  {offer.final_price}" if offer.final_price else badge
-    return f"{offer.title}\n{middle}\n{link_line}"
+    title = f"{offer.title} · Talla {offer.size}" if offer.size else offer.title
+    return f"{title}\n{middle}\n{link_line}"
 
 
 async def _retry_pending_channel(config: dict) -> None:
@@ -273,6 +280,13 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
         min_discount_percent_aliexpress=min_discount_aliexpress,
     )
     logger.info("Ofertas con descuento >= %d%% (AliExpress >= %s%%): %d", min_discount, min_discount_aliexpress, len(offers))
+    # El canal original edita a menudo sus mensajes y cada edición llega
+    # como un update nuevo: una oferta ya enviada no se vuelve a enviar.
+    already = _processed_offer_ids(links_path) | {int(k) for k in offer_editor._load_all(config).get("ofertas", {})}
+    skipped = [o.message_id for o in offers if int(o.message_id) in already]
+    if skipped:
+        logger.info("Ya enviadas antes (ediciones del canal), no se repiten: %s", skipped)
+    offers = [o for o in offers if int(o.message_id) not in already]
     if not offers:
         return 0
 
