@@ -33,6 +33,11 @@ telegram_delivery_chat_id: ${TELEGRAM_DELIVERY_CHAT_ID}
 # sin invitación nadie puede entrar). Vacío = apagado.
 telegram_offers_channel_id: "-1005751193291"
 
+# Cola del Worker de Cloudflare (webhook/): Telegram entrega ahí cada
+# update al instante y el Worker arranca la revisión. Con el webhook
+# activo getUpdates no funciona, así que se leen los updates de aquí.
+updates_queue_url: "https://superchollazos-telegram-webhook.nuria-rs2404-79d.workers.dev"
+
 # --- Programación (horarios locales) -----------------------
 # Solo se usa cuando `python scheduler.py` corre de forma continua (p.ej.
 # en tu Mac). En GitHub Actions el cron vive en el workflow, no aquí.
