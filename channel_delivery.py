@@ -68,6 +68,7 @@ def load_state(path: Path) -> dict:
     data.setdefault("enviadas", [])
     data.setdefault("pendientes", [])
     data.setdefault("mensajes", {})  # id de oferta -> message_id en el canal
+    data.setdefault("documentos", {})  # id de oferta -> message_id del PNG original
     # Enlaces publicados en las últimas horas: {"url": ..., "t": epoch}.
     # Solo evitan repetir el MISMO anuncio el mismo día; si el canal
     # original vuelve a sacar el producto otro día, se publica de nuevo.
@@ -107,7 +108,25 @@ async def _send_once(bot_token: str, channel_id: str, image_path: Path, caption:
                 photo=f,
                 caption=caption[:1024],
             )
-    _LAST_SENT_ID["id"] = msg.message_id
+        _LAST_SENT_ID["id"] = msg.message_id
+        _LAST_SENT_ID.pop("doc", None)
+        # La vista pública del canal reduce las fotos a 450x800 y Telegram
+        # las comprime: justo debajo va el PNG original 1080x1920, con el
+        # mismo texto. (Telegram no deja juntar foto y archivo en un mismo
+        # grupo.) Si falla, la foto ya está publicada y no se repite.
+        try:
+            with open(image_path, "rb") as f:
+                doc = await bot.send_document(
+                    chat_id=channel_id,
+                    document=f,
+                    filename=Path(image_path).name,
+                    caption=caption[:1024],
+                    reply_to_message_id=msg.message_id,
+                    disable_content_type_detection=True,
+                )
+            _LAST_SENT_ID["doc"] = doc.message_id
+        except Exception:
+            logger.exception("Canal: la foto se publicó pero el PNG original no")
 
 
 async def _send_with_retries(bot_token: str, channel_id: str, image_path: Path, caption: str, key: int) -> str:
@@ -170,6 +189,8 @@ async def deliver(config: dict, offer, image_path: Path, caption: str) -> None:
                 state["urls"].append({"url": url, "t": time.time()})
             if result == "enviada" and _LAST_SENT_ID.get("id"):
                 state["mensajes"][str(key)] = _LAST_SENT_ID["id"]
+                if _LAST_SENT_ID.get("doc"):
+                    state["documentos"][str(key)] = _LAST_SENT_ID["doc"]
             state["pendientes"] = [p for p in state["pendientes"] if p["key"] != key]
             logger.info("Canal: oferta %s %s", key, "publicada" if result == "enviada" else "marcada como enviada (timeout)")
         elif not any(p["key"] == key for p in state["pendientes"]):
@@ -241,6 +262,12 @@ async def edit_published(config: dict, key: int, image_path: Path, caption: str)
         from bot import edit_document
 
         await edit_document(config["telegram_bot_token"], channel_id, msg_id, image_path, caption, as_photo=True)
+        doc_id = load_state(state_path(config))["documentos"].get(str(int(key)))
+        if doc_id:
+            try:
+                await edit_document(config["telegram_bot_token"], channel_id, doc_id, image_path, caption)
+            except Exception:
+                logger.exception("Canal: no se pudo cambiar el PNG original de la oferta %s", key)
         return True
     except Exception:
         logger.exception("Canal: no se pudo editar la oferta %s", key)
@@ -267,7 +294,14 @@ async def remove_published(config: dict, key: int) -> str:
         bot = Bot(token=config["telegram_bot_token"])
         async with bot:
             await bot.delete_message(chat_id=channel_id, message_id=msg_id)
+            doc_id = state["documentos"].get(str(key))
+            if doc_id:
+                try:
+                    await bot.delete_message(chat_id=channel_id, message_id=doc_id)
+                except Exception:
+                    logger.exception("Canal: no se pudo borrar el PNG original de la oferta %s", key)
         state["mensajes"].pop(str(key), None)
+        state["documentos"].pop(str(key), None)
         save_state(path, state)
         return "borrada"
     except Exception:
