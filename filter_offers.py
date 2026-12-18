@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from typing import Optional
 
 from bot import TelegramMessage
+from short_title import short_title
 
 # Símbolo de porcentaje: admite tanto "%" como la variante de ancho
 # completo "％" que algunos canales de ofertas usan por estética.
@@ -561,6 +562,7 @@ def filter_offers(
         text_for_title, personal_note = extract_personal_note(text)
         if promo_label is not None:
             title, size = extract_size_from_title(_promo_title(text_for_title, promo_label))
+            title = short_title(title)
             review_quote = None
             if discount is None:
                 discount = 0
@@ -577,6 +579,7 @@ def filter_offers(
                 discount = 0
         else:
             title, size = extract_size_from_title(build_title(text_for_title))
+            title = short_title(title)
             review_quote = None
 
         offers.append(
