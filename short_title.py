@@ -62,6 +62,9 @@ def _feature_from(seg: str, already: set[str]) -> str:
     feat = " ".join(words).strip(" ,.-–|:")
     if not feat or feat.lower() in _GENERIC_FEATURES or len(feat) < 2:
         return ""
+    # Una unidad suelta ("cm", "ml") o restos sin palabras no son característica.
+    if not re.search(r"[^\W\d_]{3,}", feat) and not _SPECS.search(feat):
+        return ""
     return feat
 
 
