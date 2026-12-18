@@ -44,6 +44,7 @@ from bot import (
     StateStore,
     TelegramMessage,
     _message_matches_group,
+    crop_channel_preview_photo,
     download_photo,
     fetch_link_preview_photo,
     fetch_new_messages,
@@ -139,9 +140,19 @@ async def _fetch_offer_photo(offer: Offer, bot_token: str, photos_dir: Path) -> 
         except Exception:
             logger.exception("No se pudo descargar la foto de la oferta %s", offer.message_id)
 
-    if photo_path is None and offer.source_url:
+    # Si el único "enlace" es la propia imagen del canal (con precio y
+    # logos), no se usa entera: se pasa directamente al recorte de abajo.
+    if photo_path is None and offer.source_url and offer.source_url != offer.preview_image_url:
         photo_path = await asyncio.to_thread(
             fetch_link_preview_photo, offer.source_url, photos_dir / f"{offer.message_id}.jpg"
+        )
+
+    # Respaldo: Amazon bloquea muchísimo desde GitHub Actions (503), así
+    # que si no hay foto limpia se recorta la zona del producto de la
+    # imagen que publica el propio canal (sin precio ni logos).
+    if photo_path is None and offer.preview_image_url:
+        photo_path = await asyncio.to_thread(
+            crop_channel_preview_photo, offer.preview_image_url, photos_dir / f"{offer.message_id}_canal.jpg"
         )
     return photo_path
 

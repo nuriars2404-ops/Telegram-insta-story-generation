@@ -241,7 +241,9 @@ def fetch_link_preview_photo(url: str, dest_path: Path) -> Optional[Path]:
     """
     dest_path = Path(dest_path)
     last_error: Optional[Exception] = None
-    backoffs = [2, 5, 10]
+    # Un reintento corto: si Amazon sigue bloqueando, se usa el recorte de
+    # la imagen del canal (crop_channel_preview_photo) en vez de esperar.
+    backoffs = [3]
     for attempt in range(len(backoffs) + 1):
         try:
             resp = requests.get(url, headers=_BROWSER_HEADERS, timeout=10, allow_redirects=True)
@@ -284,3 +286,108 @@ def fetch_link_preview_photo(url: str, dest_path: Path) -> Optional[Path]:
 
     logger.warning("No se pudo obtener la vista previa del enlace %s: %s", url, last_error)
     return None
+
+
+# Plantilla fija de las imágenes que publica el canal (img.bytelix.com,
+# 800x666): franja blanca entre dos líneas rojas en diagonal, con la foto
+# del producto a la izquierda y el precio/logo de la tienda a la derecha.
+_PREVIEW_W, _PREVIEW_H = 800, 666
+_PRODUCT_MAX_X = 470  # a partir de aquí empieza el bloque del precio
+
+
+def _preview_band(x: float) -> tuple[float, float]:
+    """Límites (arriba, abajo) de la franja blanca en la columna x."""
+    top = 147 - 0.0705 * x
+    bottom = 651 - 0.068 * x
+    return top, bottom
+
+
+def _looks_like_channel_template(im) -> bool:
+    def is_red(p):
+        return p[0] > 150 and p[1] < 80 and p[2] < 80
+
+    for x in (5, 200, 460):
+        top, bottom = _preview_band(x)
+        if not any(is_red(im.getpixel((x, int(top) + d))) for d in range(-3, 4)):
+            return False
+        if not any(is_red(im.getpixel((x, int(bottom) + d))) for d in range(-3, 4)):
+            return False
+    return True
+
+
+def crop_channel_preview_photo(image_url: str, dest_path: Path) -> Optional[Path]:
+    """Respaldo cuando Amazon/AliExpress bloquean la descarga de la foto
+    limpia (muy habitual desde GitHub Actions): descarga la imagen que el
+    canal fija como vista previa y recorta SOLO la zona del producto,
+    dejando fuera precio, logo de la tienda y barras de marca. Si la imagen
+    no tiene la plantilla esperada, no se usa (mejor sin foto que con el
+    cartel de otro)."""
+    from io import BytesIO
+
+    from PIL import Image
+
+    try:
+        resp = requests.get(image_url, headers=_BROWSER_HEADERS, timeout=15)
+        resp.raise_for_status()
+        im = Image.open(BytesIO(resp.content)).convert("RGB")
+    except Exception as exc:
+        logger.warning("No se pudo descargar la imagen del canal %s: %s", image_url, exc)
+        return None
+
+    if im.size != (_PREVIEW_W, _PREVIEW_H):
+        if abs(im.size[0] / im.size[1] - _PREVIEW_W / _PREVIEW_H) > 0.02:
+            logger.info("Imagen del canal con otro formato (%s), no se recorta", im.size)
+            return None
+        im = im.resize((_PREVIEW_W, _PREVIEW_H), Image.LANCZOS)
+    if not _looks_like_channel_template(im):
+        logger.info("Imagen del canal sin la plantilla esperada, no se recorta: %s", image_url)
+        return None
+
+    px = im.load()
+
+    def column_has_ink(x: int) -> bool:
+        top, bottom = _preview_band(x)
+        return any(min(px[x, y]) < 232 for y in range(int(top) + 6, int(bottom) - 5))
+
+    # El producto termina en el primer hueco blanco (>= 6 columnas) antes
+    # del precio; así no se cuela ningún número del precio en el recorte.
+    ink = [column_has_ink(x) for x in range(_PREVIEW_W // 2 + 140)]
+    cut = _PRODUCT_MAX_X
+    for x in range(200, len(ink) - 6):
+        if any(ink[:x]) and not any(ink[x:x + 6]):
+            cut = x
+            break
+
+    # Caja del producto: píxeles no blancos dentro de la franja blanca.
+    min_x, min_y, max_x, max_y = cut, _PREVIEW_H, -1, -1
+    for x in range(0, cut):
+        top, bottom = _preview_band(x)
+        for y in range(int(top) + 6, int(bottom) - 5):
+            p = px[x, y]
+            if min(p) < 232:
+                if x < min_x: min_x = x
+                if x > max_x: max_x = x
+                if y < min_y: min_y = y
+                if y > max_y: max_y = y
+    if max_x - min_x < 60 or max_y - min_y < 60:
+        logger.info("No se encontró el producto en la imagen del canal %s", image_url)
+        return None
+
+    pad = 8
+    box = (max(min_x - pad, 0), max(min_y - pad, 0), min(max_x + pad, cut), min(max_y + pad, _PREVIEW_H))
+    crop = im.crop(box)
+    # Lo que quede fuera de la franja (esquinas de las diagonales) se
+    # pinta de blanco para que no asomen trozos de las líneas rojas.
+    cpx = crop.load()
+    for cx in range(crop.size[0]):
+        top, bottom = _preview_band(cx + box[0])
+        for cy in range(crop.size[1]):
+            y = cy + box[1]
+            if y <= top + 5 or y >= bottom - 4:
+                cpx[cx, cy] = (255, 255, 255)
+
+    dest_path = Path(dest_path)
+    dest_path.parent.mkdir(parents=True, exist_ok=True)
+    crop.save(dest_path, "JPEG", quality=95)
+    logger.info("Foto recortada de la imagen del canal (%dx%d)", *crop.size)
+    return dest_path

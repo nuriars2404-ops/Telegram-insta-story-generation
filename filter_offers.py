@@ -153,6 +153,11 @@ class Offer:
     # en vez de generarse como si fuera un producto nuevo.
     is_customer_review: bool = False
     review_quote: Optional[str] = None
+    # Imagen de vista previa que fija el canal (p.ej. img.bytelix.com): foto
+    # del producto dentro de su plantilla con precio. Solo se usa de
+    # respaldo, recortando la zona del producto, cuando Amazon/AliExpress
+    # no dejan descargar la foto limpia (ver bot.crop_channel_preview_photo).
+    preview_image_url: Optional[str] = None
 
 
 def extract_enlace_url(text: str) -> Optional[str]:
@@ -507,6 +512,7 @@ def filter_offers(
                 # hay "ENLACE -->" en el texto).
                 affiliate_url=enlace_url,
                 personal_note=personal_note,
+                preview_image_url=msg.preview_url,
             )
         )
     return offers
