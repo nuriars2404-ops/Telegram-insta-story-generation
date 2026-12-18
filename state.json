@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83333928,
+  "last_update_id": 83333929,
   "canal": {
     "enviadas": [
       238236,
@@ -29,7 +29,7 @@
         "promo_label": "PROMO",
         "review_kind": null
       },
-      "has_photo": false,
+      "has_photo": true,
       "foto_manual": null
     }
   }
