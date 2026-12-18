@@ -6,5 +6,31 @@
       238239
     ],
     "pendientes": []
+  },
+  "ofertas": {
+    "900002": {
+      "offer": {
+        "message_id": 900002,
+        "title": "PRUEBA (sin enlace, no va a Muse) — Reloj mujer",
+        "discount_percent": 0,
+        "text": "",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": null,
+        "size": null,
+        "affiliate_url": null,
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/18/1f9f5874eb83.jpg",
+        "promo_label": "PROMO",
+        "review_kind": null
+      },
+      "has_photo": false,
+      "foto_manual": null
+    }
   }
 }
