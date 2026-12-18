@@ -26,6 +26,7 @@ import asyncio
 import dataclasses
 import json
 import logging
+import time
 from pathlib import Path
 from typing import Optional
 
@@ -67,13 +68,22 @@ def load_state(path: Path) -> dict:
     data.setdefault("enviadas", [])
     data.setdefault("pendientes", [])
     data.setdefault("mensajes", {})  # id de oferta -> message_id en el canal
-    data.setdefault("urls", [])  # enlaces ya publicados (mismo producto repetido)
+    # Enlaces publicados en las últimas horas: {"url": ..., "t": epoch}.
+    # Solo evitan repetir el MISMO anuncio el mismo día; si el canal
+    # original vuelve a sacar el producto otro día, se publica de nuevo.
+    now = time.time()
+    data["urls"] = [
+        u for u in (
+            {"url": x, "t": now} if isinstance(x, str) else x for x in data.get("urls", [])
+        )
+        if now - u.get("t", 0) < _URL_WINDOW_S
+    ]
     return data
 
 
 def save_state(path: Path, state: dict) -> None:
     state["enviadas"] = state["enviadas"][-_SENT_IDS_KEEP:]
-    state["urls"] = state.get("urls", [])[-_SENT_IDS_KEEP:]
+    state["urls"] = [u for u in state.get("urls", []) if time.time() - u.get("t", 0) < _URL_WINDOW_S]
     msgs = state.get("mensajes", {})
     if len(msgs) > 500:
         state["mensajes"] = dict(list(msgs.items())[-500:])
@@ -83,6 +93,7 @@ def save_state(path: Path, state: dict) -> None:
 
 
 _LAST_SENT_ID: dict = {}
+_URL_WINDOW_S = 12 * 3600  # 12 h
 
 
 async def _send_once(bot_token: str, channel_id: str, image_path: Path, caption: str) -> None:
@@ -145,7 +156,7 @@ async def deliver(config: dict, offer, image_path: Path, caption: str) -> None:
             logger.info("Canal: la oferta %s ya estaba publicada, no se repite", key)
             return
         url = getattr(offer, "affiliate_url", None)
-        if url and url in state["urls"]:
+        if url and any(u["url"] == url for u in state["urls"]):
             logger.info("Canal: el enlace de la oferta %s ya se publicó con otra oferta, no se repite", key)
             state["enviadas"].append(key)
             save_state(path, state)
@@ -156,7 +167,7 @@ async def deliver(config: dict, offer, image_path: Path, caption: str) -> None:
         if result in ("enviada", "dudosa"):
             state["enviadas"].append(key)
             if url:
-                state["urls"].append(url)
+                state["urls"].append({"url": url, "t": time.time()})
             if result == "enviada" and _LAST_SENT_ID.get("id"):
                 state["mensajes"][str(key)] = _LAST_SENT_ID["id"]
             state["pendientes"] = [p for p in state["pendientes"] if p["key"] != key]
