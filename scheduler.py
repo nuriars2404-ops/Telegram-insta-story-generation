@@ -184,8 +184,21 @@ def photo_quality_note(photo_path: Optional[Path]) -> str:
         return ""
     if side >= _GOOD_PHOTO_PX:
         return ""
-    return (f"\n\n📷 Foto pequeña ({side}px): puede verse poco nítida. "
-            "Si tienes una mejor, respóndeme a esta oferta con la foto.")
+    return (f"\n\n📷 Foto pequeña ({side}px): NO se publica en el canal de Muse hasta "
+            "que me respondas a esta oferta con una foto mejor.")
+
+
+def photo_is_good(photo_path: Optional[Path]) -> bool:
+    """La foto es lo bastante grande para que Muse la publique nítida."""
+    if photo_path is None:
+        return False
+    try:
+        from PIL import Image
+
+        with Image.open(photo_path) as im:
+            return max(im.size) >= _GOOD_PHOTO_PX
+    except Exception:
+        return False
 
 
 _GOOD_PHOTO_PX = 700
@@ -227,13 +240,13 @@ async def _retry_pending_photos(config: dict) -> None:
                 try:
                     await send_photo(
                         bot_token, delivery_chat_id, image_path,
-                        caption="(foto conseguida tras reintento)\n" + caption,
+                        caption="(foto conseguida tras reintento)\n" + caption + photo_quality_note(photo_path),
                         reply_markup=offer_keyboard(offer.message_id),
                     )
                     logger.info("Oferta %s reenviada con foto tras reintento", offer.message_id)
                 except Exception:
                     logger.exception("No se pudo reenviar la oferta %s corregida", offer.message_id)
-            if channel_ready(offer):
+            if channel_ready(offer) and photo_is_good(photo_path):
                 await channel_delivery.deliver(config, offer, image_path, caption)
             continue
 
@@ -356,7 +369,11 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
         if not has_photo:
             pass
         elif channel_ready(offer):
-            await channel_delivery.deliver(config, offer, image_path, caption)
+            # Foto pequeña: espera a que llegue una mejor (respuesta con foto).
+            if photo_is_good(photo_path):
+                await channel_delivery.deliver(config, offer, image_path, caption)
+            else:
+                logger.info("Oferta %s: foto pequeña, no va al canal hasta tener una mejor", offer.message_id)
         elif channel_delivery.channel_id_from_config(config) and delivery_chat_id:
             try:
                 await _reply(bot_token, delivery_chat_id, f"⚠️ Sin enlace: «{offer.title[:60]}» NO se ha enviado al canal de Muse.")

@@ -244,7 +244,7 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
     # Importes aquí para evitar el ciclo scheduler <-> offer_editor.
     from bot import download_photo, edit_document, offer_keyboard
     from renderer import render_offer
-    from scheduler import _fetch_offer_photo, _offer_caption, _reply, channel_ready
+    from scheduler import _fetch_offer_photo, _offer_caption, _reply, channel_ready, photo_is_good, photo_quality_note
 
     owner = str(config.get("telegram_delivery_chat_id") or "")
     bot_token = config["telegram_bot_token"]
@@ -349,6 +349,8 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
             remember(config, offer, has_photo, manual_photo, msg_id=cmd["message_id"])
 
             private_caption = caption if has_photo else _no_photo_caption(caption)
+            if has_photo and not manual_photo:
+                private_caption += photo_quality_note(photo_path)
             try:
                 await edit_document(bot_token, chat_id, cmd["message_id"], image_path, private_caption, offer_keyboard(offer_id))
             except Exception:
@@ -363,9 +365,12 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
                         channel_note = "También cambiada en el canal de Muse."
                     else:
                         channel_note = "⚠️ En el canal de Muse no he podido cambiarla."
-                elif has_photo and channel_ready(offer):
+                elif has_photo and channel_ready(offer) and (manual_photo or photo_is_good(photo_path)):
+                    # Una foto que mandas tú se acepta siempre.
                     await channel_delivery.deliver(config, offer, image_path, caption)
                     channel_note = "Enviada al canal de Muse."
+                elif has_photo and channel_ready(offer):
+                    channel_note = "📷 La foto sigue siendo pequeña: no va al canal de Muse hasta que me mandes una mejor."
                 elif not has_photo:
                     channel_note = "Sigue sin foto: respóndeme a la oferta con una foto del producto."
 
