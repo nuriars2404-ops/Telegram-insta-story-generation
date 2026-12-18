@@ -31,7 +31,7 @@ telegram_delivery_chat_id: ${TELEGRAM_DELIVERY_CHAT_ID}
 # bot lector la recoja. El bot tiene que ser administrador del canal con
 # permiso para publicar. ID numérico tipo -1001234567890 (no es secreto:
 # sin invitación nadie puede entrar). Vacío = apagado.
-telegram_offers_channel_id: ""
+telegram_offers_channel_id: "-1005751193291"
 
 # --- Programación (horarios locales) -----------------------
 # Solo se usa cuando `python scheduler.py` corre de forma continua (p.ej.
