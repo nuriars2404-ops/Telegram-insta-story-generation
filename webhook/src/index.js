@@ -131,14 +131,13 @@ async function handleAmazonImage(request, env, url) {
   if (!env.AMAZON_CREDENTIAL_ID || !env.AMAZON_CREDENTIAL_SECRET) return Response.json({ error: "nokeys" }, { status: 503 });
   let token;
   try { token = await getAmazonToken(env); } catch (e) { return Response.json({ error: String(e.message || e) }, { status: 502 }); }
-  const resp = await fetch("https://creatorsapi.amazon/catalog/v1/getItems", {
+  const ask = (resources) => fetch("https://creatorsapi.amazon/catalog/v1/getItems", {
     method: "POST",
     headers: { "Authorization": `Bearer ${token}`, "Content-Type": "application/json", "x-marketplace": "www.amazon.es" },
-    body: JSON.stringify({
-      itemIds: [asin], itemIdType: "ASIN", marketplace: "www.amazon.es", partnerTag: tag,
-      resources: ["images.primary.large", "images.primary.medium"],
-    }),
+    body: JSON.stringify({ itemIds: [asin], itemIdType: "ASIN", marketplace: "www.amazon.es", partnerTag: tag, resources }),
   });
+  // La API solo admite large/medium (máx. 500 px); hiRes da error.
+  const resp = await ask(["images.primary.large", "images.primary.medium"]);
   const data = await resp.json().catch(() => ({}));
   const items = (data.itemsResult || data.itemResults || {}).items || [];
   const item = items.find((i) => (i.asin || "").toUpperCase() === asin) || items[0];
