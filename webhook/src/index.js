@@ -203,8 +203,32 @@ export default {
       return new Response("ok", { status: 200 });
     }
 
-    // 3. /start o /revisar en el chat privado.
+    // 3. Respuesta a una oferta en el chat privado = corrección.
     const message = update.message;
+    if (message && message.chat && message.chat.type === "private" && message.reply_to_message) {
+      await sendTelegram("sendMessage", token, {
+        chat_id: message.chat.id,
+        reply_to_message_id: message.message_id,
+        text: "✏️ Recibido, la corrijo y te la cambio en 1-2 min.",
+      });
+      ctx.waitUntil(triggerGithubWorkflow(env));
+      return new Response("ok", { status: 200 });
+    }
+
+    // 4. /start, /revisar o /ayuda en el chat privado.
+    if (message && typeof message.text === "string" && /^\/(ayuda|help)$/.test(message.text.trim())) {
+      await sendTelegram("sendMessage", token, {
+        chat_id: message.chat.id,
+        text:
+          "Bajo cada oferta tienes 🔄 Rehacer y 🗑 Quitar del canal.\n\n" +
+          "Para corregirla, respóndeme a su mensaje con líneas como:\n" +
+          "• título: …\n• etiqueta: 2x1 / 3x2 / PROMO / sin etiqueta\n• descuento: 50\n" +
+          "• precio: 9,99€ · antes: 19,99€\n• enlace: https://…\n" +
+          "• es reseña personal / es reseña de clienta / no es reseña\n" +
+          "O respóndele con una foto para usarla como foto del producto.",
+      });
+      return new Response("ok", { status: 200 });
+    }
     if (message && typeof message.text === "string") {
       const text = message.text.trim();
       if (text === "/start" || text === "/revisar") {
@@ -220,6 +244,15 @@ export default {
     }
 
     const callback = update.callback_query;
+    if (callback && /^(rehacer|quitar):\d+$/.test(callback.data || "")) {
+      const quitar = callback.data.startsWith("quitar");
+      await sendTelegram("answerCallbackQuery", token, {
+        callback_query_id: callback.id,
+        text: quitar ? "Quitándola del canal… (1-2 min)" : "Rehaciéndola… (1-2 min)",
+      });
+      ctx.waitUntil(triggerGithubWorkflow(env));
+      return new Response("ok", { status: 200 });
+    }
     if (callback && callback.data === "revisar") {
       await sendTelegram("answerCallbackQuery", token, {
         callback_query_id: callback.id,

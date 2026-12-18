@@ -48,9 +48,11 @@ from bot import (
     download_photo,
     fetch_link_preview_photo,
     fetch_new_messages,
+    offer_keyboard,
     send_photo,
 )
 import channel_delivery
+import offer_editor
 from filter_offers import Offer, filter_offers
 from renderer import render_offer
 
@@ -183,18 +185,24 @@ async def _retry_pending_photos(config: dict) -> None:
         photo_path = await _fetch_offer_photo(offer, bot_token, photos_dir)
 
         if photo_path is not None:
+            item_store = offer_editor.recall(config, offer.message_id)
+            if item_store and item_store.get("has_photo"):
+                continue  # ya se rehízo a mano con foto
             image_path = render_offer(offer, render_config, photo_path=photo_path)
+            caption = _offer_caption(offer)
+            offer_editor.remember(config, offer, True)
             if delivery_chat_id:
                 try:
-                    link_line = offer.affiliate_url or "(sin enlace)"
-                    caption = (
-                        f"{offer.title}\n-{offer.discount_percent}%  ·  {offer.final_price or ''}\n"
-                        f"(foto añadida tras reintento)\n{link_line}"
+                    await send_photo(
+                        bot_token, delivery_chat_id, image_path,
+                        caption="(foto conseguida tras reintento)\n" + caption,
+                        reply_markup=offer_keyboard(offer.message_id),
                     )
-                    await send_photo(bot_token, delivery_chat_id, image_path, caption=caption)
                     logger.info("Oferta %s reenviada con foto tras reintento", offer.message_id)
                 except Exception:
                     logger.exception("No se pudo reenviar la oferta %s corregida", offer.message_id)
+            if channel_ready(offer):
+                await channel_delivery.deliver(config, offer, image_path, caption)
             continue
 
         item["attempts"] = item.get("attempts", 0) + 1
@@ -286,17 +294,26 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
         append_offer_link(links_path, image_path, offer)
 
         caption = _offer_caption(offer)
+        has_photo = photo_path is not None
+        offer_editor.remember(config, offer, has_photo)
         if delivery_chat_id:
             try:
-                await send_photo(bot_token, delivery_chat_id, image_path, caption=caption)
+                private_caption = caption if has_photo else offer_editor._no_photo_caption(caption)
+                await send_photo(
+                    bot_token, delivery_chat_id, image_path,
+                    caption=private_caption, reply_markup=offer_keyboard(offer.message_id),
+                )
             except Exception:
                 logger.exception("No se pudo enviar la imagen de la oferta %s por Telegram", offer.message_id)
 
         # Copia idéntica en el canal privado (si está configurado). Va
         # después del chat privado y nunca lanza excepciones. Lo que llega
-        # al canal lo publica Muse tal cual: sin enlace de tienda no se
-        # manda (salvo reseñas de clientas, que normalmente no lo llevan).
-        if channel_ready(offer):
+        # al canal lo publica Muse tal cual: sin enlace de tienda o sin foto
+        # no se manda (salvo reseñas de clientas, que normalmente no llevan
+        # enlace). Las que se quedan sin foto se mandan cuando se rehacen.
+        if not has_photo:
+            pass
+        elif channel_ready(offer):
             await channel_delivery.deliver(config, offer, image_path, caption)
         elif channel_delivery.channel_id_from_config(config) and delivery_chat_id:
             try:
@@ -399,6 +416,13 @@ async def run_pipeline_oneoff_async(config: dict) -> int:
     except Exception:
         logger.exception("Error ejecutando el pipeline de generación de ofertas")
         count = 0
+
+    # Botones Rehacer/Quitar y correcciones respondiendo a una oferta.
+    from bot import PENDING_COMMANDS
+
+    if PENDING_COMMANDS:
+        await offer_editor.process_commands(config, list(PENDING_COMMANDS))
+        PENDING_COMMANDS.clear()
 
     # Si alguien pulsó "Revisar ofertas ahora", se le contesta siempre,
     # haya o no ofertas (antes parecía que el botón no hacía nada).

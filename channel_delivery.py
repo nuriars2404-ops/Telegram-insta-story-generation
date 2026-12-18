@@ -66,26 +66,34 @@ def load_state(path: Path) -> dict:
     data = full.get("canal") or {}
     data.setdefault("enviadas", [])
     data.setdefault("pendientes", [])
+    data.setdefault("mensajes", {})  # id de oferta -> message_id en el canal
     return data
 
 
 def save_state(path: Path, state: dict) -> None:
     state["enviadas"] = state["enviadas"][-_SENT_IDS_KEEP:]
+    msgs = state.get("mensajes", {})
+    if len(msgs) > 500:
+        state["mensajes"] = dict(list(msgs.items())[-500:])
     full = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     full["canal"] = state
     path.write_text(json.dumps(full, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+_LAST_SENT_ID: dict = {}
 
 
 async def _send_once(bot_token: str, channel_id: str, image_path: Path, caption: str) -> None:
     bot = Bot(token=bot_token)
     async with bot:
         with open(image_path, "rb") as f:
-            await bot.send_document(
+            msg = await bot.send_document(
                 chat_id=channel_id,
                 document=f,
                 filename=Path(image_path).name,
                 caption=caption[:1024],
             )
+    _LAST_SENT_ID["id"] = msg.message_id
 
 
 async def _send_with_retries(bot_token: str, channel_id: str, image_path: Path, caption: str, key: int) -> str:
@@ -138,6 +146,8 @@ async def deliver(config: dict, offer, image_path: Path, caption: str) -> None:
         state = load_state(path)
         if result in ("enviada", "dudosa"):
             state["enviadas"].append(key)
+            if result == "enviada" and _LAST_SENT_ID.get("id"):
+                state["mensajes"][str(key)] = _LAST_SENT_ID["id"]
             state["pendientes"] = [p for p in state["pendientes"] if p["key"] != key]
             logger.info("Canal: oferta %s %s", key, "publicada" if result == "enviada" else "marcada como enviada (timeout)")
         elif not any(p["key"] == key for p in state["pendientes"]):
@@ -179,6 +189,8 @@ async def retry_pending(config: dict, render_pending) -> None:
                 result = await _send_with_retries(config["telegram_bot_token"], channel_id, image_path, item["caption"], key)
             if result in ("enviada", "dudosa"):
                 state["enviadas"].append(key)
+                if result == "enviada" and _LAST_SENT_ID.get("id"):
+                    state["mensajes"][str(key)] = _LAST_SENT_ID["id"]
                 logger.info("Canal: oferta pendiente %s publicada", key)
                 continue
             item["runs"] = item.get("runs", 0) + 1
@@ -190,3 +202,53 @@ async def retry_pending(config: dict, render_pending) -> None:
         save_state(path, state)
     except Exception:
         logger.exception("Canal: fallo reintentando pendientes; el chat privado no se ve afectado")
+
+
+def is_published(config: dict, key: int) -> bool:
+    return int(key) in load_state(state_path(config))["enviadas"]
+
+
+async def edit_published(config: dict, key: int, image_path: Path, caption: str) -> bool:
+    """Sustituye la imagen y el texto de una oferta ya publicada en el
+    canal. Devuelve False si no se sabe qué mensaje es o Telegram lo rechaza."""
+    channel_id = channel_id_from_config(config)
+    msg_id = load_state(state_path(config))["mensajes"].get(str(int(key)))
+    if not channel_id or not msg_id:
+        return False
+    try:
+        from bot import edit_document
+
+        await edit_document(config["telegram_bot_token"], channel_id, msg_id, image_path, caption)
+        return True
+    except Exception:
+        logger.exception("Canal: no se pudo editar la oferta %s", key)
+        return False
+
+
+async def remove_published(config: dict, key: int) -> str:
+    """Borra del canal una oferta publicada y la marca para no volver a
+    mandarla. Devuelve "borrada", "no_estaba" o "error"."""
+    channel_id = channel_id_from_config(config)
+    path = state_path(config)
+    state = load_state(path)
+    key = int(key)
+    msg_id = state["mensajes"].get(str(key))
+    state["pendientes"] = [p for p in state["pendientes"] if p["key"] != key]
+    if key not in state["enviadas"]:
+        state["enviadas"].append(key)  # así no se publica más tarde
+        save_state(path, state)
+        return "no_estaba"
+    if not channel_id or not msg_id:
+        save_state(path, state)
+        return "error"
+    try:
+        bot = Bot(token=config["telegram_bot_token"])
+        async with bot:
+            await bot.delete_message(chat_id=channel_id, message_id=msg_id)
+        state["mensajes"].pop(str(key), None)
+        save_state(path, state)
+        return "borrada"
+    except Exception:
+        logger.exception("Canal: no se pudo borrar la oferta %s", key)
+        save_state(path, state)
+        return "error"

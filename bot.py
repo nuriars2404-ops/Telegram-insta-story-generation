@@ -100,6 +100,10 @@ def _fetch_queue(queue_url: str, bot_token: str, offset: int) -> list[dict]:
 
 # Chats que han pedido una revisión manual en esta ejecución (ver arriba).
 MANUAL_REVIEW_CHATS: set[int] = set()
+# Órdenes sobre ofertas ya enviadas (botones Rehacer/Quitar y respuestas
+# con correcciones), recogidas de la cola y procesadas por offer_editor.
+PENDING_COMMANDS: list[dict] = []
+_OFFER_FILENAME_ID = re.compile(r"offer_(\d+)_")
 
 
 async def fetch_new_messages(
@@ -150,6 +154,32 @@ async def fetch_new_messages(
             cq = getattr(update, "callback_query", None)
             if cq is not None and cq.data == "revisar" and cq.message is not None:
                 MANUAL_REVIEW_CHATS.add(cq.message.chat_id)
+                continue
+            if cq is not None and cq.message is not None and re.match(r"^(rehacer|quitar):\d+$", cq.data or ""):
+                kind, offer_id = cq.data.split(":")
+                PENDING_COMMANDS.append({
+                    "kind": kind, "offer_id": int(offer_id),
+                    "chat_id": cq.message.chat_id, "message_id": cq.message.message_id,
+                })
+                continue
+
+            # Respuesta en el chat privado a una oferta enviada: corrección.
+            pm = update.message
+            if pm is not None and pm.chat.type == "private" and pm.reply_to_message is not None:
+                ref = pm.reply_to_message
+                fname = ref.document.file_name if ref.document else ""
+                m_id = _OFFER_FILENAME_ID.search(fname or "")
+                if m_id:
+                    photo_id = None
+                    if pm.photo:
+                        photo_id = pm.photo[-1].file_id
+                    elif pm.document and (pm.document.mime_type or "").startswith("image/"):
+                        photo_id = pm.document.file_id
+                    PENDING_COMMANDS.append({
+                        "kind": "corregir", "offer_id": int(m_id.group(1)),
+                        "chat_id": pm.chat_id, "message_id": ref.message_id,
+                        "text": pm.text or pm.caption or "", "photo_file_id": photo_id,
+                    })
                 continue
 
             msg = update.message or update.channel_post or update.edited_message or update.edited_channel_post
@@ -227,14 +257,47 @@ async def download_photo(bot_token: str, file_id: str, dest_path: Path) -> Path:
     return dest_path
 
 
-async def send_photo(bot_token: str, chat_id: int | str, image_path: Path, caption: str = "") -> None:
+def offer_keyboard(offer_id: int):
+    """Botones bajo cada oferta del chat privado (los gestiona el Worker,
+    que arranca la revisión; GitHub Actions hace el trabajo)."""
+    from telegram import InlineKeyboardButton, InlineKeyboardMarkup
+
+    return InlineKeyboardMarkup([[
+        InlineKeyboardButton("🔄 Rehacer", callback_data=f"rehacer:{offer_id}"),
+        InlineKeyboardButton("🗑 Quitar del canal", callback_data=f"quitar:{offer_id}"),
+    ]])
+
+
+async def send_photo(
+    bot_token: str, chat_id: int | str, image_path: Path, caption: str = "", reply_markup=None
+) -> Optional[int]:
     """Envía una imagen generada al chat indicado (p.ej. tu chat privado
     con el bot), como documento para no perder calidad por la compresión
-    que Telegram aplica a las fotos normales."""
+    que Telegram aplica a las fotos normales. Devuelve el message_id."""
     bot = Bot(token=bot_token)
     async with bot:
         with open(image_path, "rb") as f:
-            await bot.send_document(chat_id=chat_id, document=f, filename=Path(image_path).name, caption=caption[:1024])
+            msg = await bot.send_document(
+                chat_id=chat_id, document=f, filename=Path(image_path).name,
+                caption=caption[:1024], reply_markup=reply_markup,
+            )
+    return msg.message_id
+
+
+async def edit_document(
+    bot_token: str, chat_id: int | str, message_id: int, image_path: Path, caption: str, reply_markup=None
+) -> None:
+    """Cambia en su sitio la imagen y el texto de un mensaje ya enviado."""
+    from telegram import InputMediaDocument
+
+    bot = Bot(token=bot_token)
+    async with bot:
+        with open(image_path, "rb") as f:
+            await bot.edit_message_media(
+                chat_id=chat_id, message_id=message_id,
+                media=InputMediaDocument(f, filename=Path(image_path).name, caption=caption[:1024]),
+                reply_markup=reply_markup,
+            )
 
 
 _OG_IMAGE_PATTERN = re.compile(
