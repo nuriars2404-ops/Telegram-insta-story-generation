@@ -22,7 +22,8 @@
       238212,
       238235,
       238245,
-      238246
+      238246,
+      238247
     ],
     "pendientes": [],
     "mensajes": {
@@ -38,7 +39,8 @@
       "238210": 70,
       "238235": 71,
       "238245": 74,
-      "238246": 75
+      "238246": 75,
+      "238247": 76
     },
     "urls": [
       {
@@ -108,6 +110,10 @@
       {
         "url": "https://link.bytelix.com/OAw3A",
         "t": 1797626442.9974241
+      },
+      {
+        "url": "https://t.me/superchollazosysorteos/238247",
+        "t": 1797636323.340193
       }
     ],
     "documentos": {}
@@ -637,6 +643,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6507
+    },
+    "238247": {
+      "offer": {
+        "message_id": 238247,
+        "title": "Sorteo especial Navidad: tele de 65\"",
+        "discount_percent": 0,
+        "text": "SORTEO ESPECIAL NAVIDAD\n\nY es que la Navidad es mejor con superchollazosysorteos!\n\n¿Quieres ganar una tele de 65\"? \n\nPueeees... vamos con un nuevo sorteo en Telegram!!! \n\n\nÚnete a nuestros 5 canales principales para poder participar y a nuestro nuevo Instagram\n\nhttps://www.instagram.com/superchollazos_y_sorteos\n\nComparte este sorteo con tus contactos, POR CADA AMIGO INVITADO UNA PARTICIPACIÓN EXTRA, A MÁS COMPARTES MÁS POSIBILIDADES DE RESULTAR GANADOR 😊\n\nIMPORTANTE: para poder participar necesitáis tener un nombre de usuario o alias en Telegram (ajustes -> nombre de usuario)\n\n⏰ Finaliza el 27 de Diciembre a las 22:00",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "size": null,
+        "affiliate_url": "https://t.me/superchollazosysorteos/238247",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "promo_label": "SORTEO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6510
     }
   }
 }
