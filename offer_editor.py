@@ -365,7 +365,7 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
             if channel_delivery.channel_id_from_config(config):
                 if channel_delivery.is_published(config, offer_id):
                     if await channel_delivery.edit_published(config, offer_id, image_path, caption):
-                        channel_note = "También cambiada en el canal de Muse."
+                        channel_note = "También cambiada en el canal de Muse (publicada de nuevo para que Muse la vea)."
                     else:
                         channel_note = "⚠️ En el canal de Muse no he podido cambiarla."
                 elif has_photo and channel_ready(offer) and (manual_photo or photo_is_good(photo_path)):

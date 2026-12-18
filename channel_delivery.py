@@ -237,25 +237,38 @@ def is_published(config: dict, key: int) -> bool:
 
 
 async def edit_published(config: dict, key: int, image_path: Path, caption: str) -> bool:
-    """Sustituye la imagen y el texto de una oferta ya publicada en el
-    canal. Devuelve False si no se sabe qué mensaje es o Telegram lo rechaza."""
+    """Cambia una oferta ya publicada en el canal: la publica como mensaje
+    NUEVO (para que el lector de Muse la reciba como publicación nueva) y
+    después borra la versión anterior. Devuelve False si no se pudo."""
     channel_id = channel_id_from_config(config)
-    msg_id = load_state(state_path(config))["mensajes"].get(str(int(key)))
-    if not channel_id or not msg_id:
+    path = state_path(config)
+    key = int(key)
+    old_ids = [i for i in (load_state(path)["mensajes"].get(str(key)), load_state(path)["documentos"].get(str(key))) if i]
+    if not channel_id:
         return False
     try:
-        from bot import edit_document
-
-        await edit_document(config["telegram_bot_token"], channel_id, msg_id, image_path, caption)
-        doc_id = load_state(state_path(config))["documentos"].get(str(int(key)))
-        if doc_id:
-            try:
-                await edit_document(config["telegram_bot_token"], channel_id, doc_id, image_path, caption)
-            except Exception:
-                logger.exception("Canal: no se pudo cambiar el PNG original de la oferta %s", key)
+        _LAST_SENT_ID.pop("id", None)
+        result = await _send_with_retries(config["telegram_bot_token"], channel_id, image_path, caption, key)
+        if result != "enviada" or not _LAST_SENT_ID.get("id"):
+            logger.warning("Canal: no se pudo republicar la oferta %s (%s)", key, result)
+            return False
+        state = load_state(path)
+        state["mensajes"][str(key)] = _LAST_SENT_ID["id"]
+        state["documentos"].pop(str(key), None)
+        if key not in state["enviadas"]:
+            state["enviadas"].append(key)
+        save_state(path, state)
+        bot = Bot(token=config["telegram_bot_token"])
+        async with bot:
+            for old in old_ids:
+                try:
+                    await bot.delete_message(chat_id=channel_id, message_id=old)
+                except Exception:
+                    logger.exception("Canal: no se pudo borrar la versión anterior de la oferta %s", key)
+        logger.info("Canal: oferta %s republicada como mensaje nuevo", key)
         return True
     except Exception:
-        logger.exception("Canal: no se pudo editar la oferta %s", key)
+        logger.exception("Canal: no se pudo republicar la oferta %s", key)
         return False
 
 
