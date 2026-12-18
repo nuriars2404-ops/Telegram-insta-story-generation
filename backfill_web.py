@@ -57,6 +57,8 @@ def _html_to_text(fragment: str) -> str:
 
 # Vista previa de enlace que fija el canal (normalmente la imagen de
 # img.bytelix.com con la foto del producto en su plantilla).
+# Foto subida en el propio mensaje (promos sin producto concreto).
+_PHOTO_WRAP_PATTERN = re.compile(r"tgme_widget_message_photo_wrap[^>]*background-image:url\('(https://[^']+)'\)")
 _PREVIEW_HREF_PATTERN = re.compile(r'class="tgme_widget_message_link_preview" href="([^"]+)"')
 
 
@@ -103,6 +105,7 @@ def fetch_messages_since(username: str, min_message_id: int, max_pages: int = 30
             if not text:
                 continue
             preview_match = _PREVIEW_HREF_PATTERN.search(block)
+            own_photo = _PHOTO_WRAP_PATTERN.search(block)
             time_match = _TIME_PATTERN.search(block)
             msg_date = (
                 datetime.fromisoformat(time_match.group(1)) if time_match else datetime.now(timezone.utc)
@@ -113,7 +116,10 @@ def fetch_messages_since(username: str, min_message_id: int, max_pages: int = 30
                 text=text,
                 photo_file_id=None,
                 media_group_id=None,
-                preview_url=html_module.unescape(preview_match.group(1)) if preview_match else None,
+                preview_url=(
+                    html_module.unescape(preview_match.group(1)) if preview_match
+                    else own_photo.group(1) if own_photo else None
+                ),
             )
 
         oldest_on_page = min(ids_on_page)

@@ -403,6 +403,11 @@ def fetch_link_preview_photo(url: str, dest_path: Path) -> Optional[Path]:
                 else:
                     logger.info("Sin imagen de producto en la vista previa de %s", url)
                     return None
+                if "/images/G/" in image_url or "amazon_logo" in image_url.lower():
+                    # Logo genérico de Amazon (páginas de tienda/promo): no es
+                    # una foto de producto.
+                    logger.info("La vista previa de %s es el logo de Amazon, se descarta", url)
+                    return None
                 image_resp = requests.get(image_url, headers=_BROWSER_HEADERS, timeout=15)
                 image_resp.raise_for_status()
                 image_bytes = image_resp.content

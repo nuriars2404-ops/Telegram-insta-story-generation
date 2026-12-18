@@ -31,27 +31,72 @@
       "238178": 31,
       "238186": 32,
       "238187": 33,
-      "238191": 34,
+      "238191": 42,
       "238204": 35,
       "238210": 36,
       "238235": 39
     },
     "urls": [
-      "https://link.bytelix.com/bI9rS",
-      "https://s.click.aliexpress.com/e/_c3mGLf93",
-      "https://link.bytelix.com/av8uK",
-      "https://link.bytelix.com/YMgCr",
-      "https://link.bytelix.com/2dH9o",
-      "https://link.bytelix.com/6Na76",
-      "https://link.bytelix.com/PoeVs",
-      "https://link.bytelix.com/jvHmg",
-      "https://link.bytelix.com/6hnOY",
-      "https://link.bytelix.com/Myc1E",
-      "https://link.amazon/B00rcYWBD",
-      "https://link.bytelix.com/1TjM4",
-      "https://link.bytelix.com/HhrhJ",
-      "https://link.bytelix.com/gIjz7",
-      "https://link.bytelix.com/CizRD"
+      {
+        "url": "https://link.bytelix.com/bI9rS",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3mGLf93",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/av8uK",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/YMgCr",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/2dH9o",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/6Na76",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/PoeVs",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/jvHmg",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/6hnOY",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/Myc1E",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.amazon/B00rcYWBD",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/1TjM4",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/HhrhJ",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/gIjz7",
+        "t": 1797622263.755589
+      },
+      {
+        "url": "https://link.bytelix.com/CizRD",
+        "t": 1797622263.755589
+      }
     ]
   },
   "ofertas": {
@@ -380,31 +425,6 @@
       "foto_manual": null,
       "msg_privado": 6415
     },
-    "238191": {
-      "offer": {
-        "message_id": 238191,
-        "title": "¡ESTA NAVIDAD REGALA ALEXA!",
-        "discount_percent": 0,
-        "text": "🎄🎁 ¡ESTA NAVIDAD, REGALA ALEXA! 🎁🎄\n¿Todavía no sabes qué regalar? ¡Nosotras te damos unas cuantas ideas! 😍\n🔊 Echo Dot\n📺 Echo Show\n⏰ Echo Spot\n📱 Tablets Alexa\n💙 Y muchos modelos más...\n¡Hay ofertas para todos los gustos y bolsillos! 🤑\n🎅 Aprovecha para adelantar tus regalos navideños y conseguir tu Alexa favorita a precio de chollo.\n🔥 ¡Corre a echar un vistazo, que las ofertas vuelan!\nOs dejo todas las ofertas aqui recogiditas!!\n\nENLACE --> https://link.amazon/B00rcYWBD",
-        "original_price": null,
-        "final_price": null,
-        "photo_file_id": null,
-        "coupon_code": null,
-        "source_url": "https://link.amazon/B00rcYWBD",
-        "size": null,
-        "affiliate_url": "https://link.amazon/B00rcYWBD",
-        "is_second_unit": false,
-        "personal_note": null,
-        "is_customer_review": false,
-        "review_quote": null,
-        "preview_image_url": null,
-        "promo_label": "PROMO",
-        "review_kind": null
-      },
-      "has_photo": true,
-      "foto_manual": null,
-      "msg_privado": 6416
-    },
     "238204": {
       "offer": {
         "message_id": 238204,
@@ -529,6 +549,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6391
+    },
+    "238191": {
+      "offer": {
+        "message_id": 238191,
+        "title": "¡ESTA NAVIDAD REGALA ALEXA!",
+        "discount_percent": 0,
+        "text": "🎄🎁 ¡ESTA NAVIDAD, REGALA ALEXA! 🎁🎄\n¿Todavía no sabes qué regalar? ¡Nosotras te damos unas cuantas ideas! 😍\n🔊 Echo Dot\n📺 Echo Show\n⏰ Echo Spot\n📱 Tablets Alexa\n💙 Y muchos modelos más...\n¡Hay ofertas para todos los gustos y bolsillos! 🤑\n🎅 Aprovecha para adelantar tus regalos navideños y conseguir tu Alexa favorita a precio de chollo.\n🔥 ¡Corre a echar un vistazo, que las ofertas vuelan!\nOs dejo todas las ofertas aqui recogiditas!!\n\nENLACE --> https://link.amazon/B00rcYWBD",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.amazon/B00rcYWBD",
+        "size": null,
+        "affiliate_url": "https://link.amazon/B00rcYWBD",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://cdn4.telesco.pe/file/P8pCzG_aRXtwbt3hbGWeugfSKL8hwfxNTfAKY-mBDrrkv819E5_DxAeYKDfu465RYQkex8eECk4xaqiGNoUZ5I8S8n_2g-agw86oHJumd-atjjfnq8pN1jmlSCAseBLGydEz4xzcf_iia2kl-fzMShKLSwYsca9IgpaOjYqDF-90icdYRHwd9JTcXWcVoNjNBpaYGM2tzJKwrxKiq5o347BtWOSyt5whwF88D3G69N3rFC0kRhbLDJFZt_TsEXuAq2wS--wwlWwUZILolQAoxEfE4AvJt15KKWYCR7SSOJ14dmtiyJfDJsYfByMj6ZfnOs3KJfo8kq3NHI_gCIYAKQ.jpg",
+        "promo_label": "PROMO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6416
     }
   }
 }

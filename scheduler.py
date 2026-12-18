@@ -162,7 +162,33 @@ async def _fetch_offer_photo(offer: Offer, bot_token: str, photos_dir: Path) -> 
         photo_path = await asyncio.to_thread(
             crop_channel_preview_photo, offer.preview_image_url, photos_dir / f"{offer.message_id}_canal.jpg"
         )
+    # Foto propia del mensaje del canal (promos con imagen, sin plantilla).
+    if photo_path is None and offer.preview_image_url and "telesco.pe" in offer.preview_image_url:
+        photo_path = await asyncio.to_thread(
+            fetch_link_preview_photo, offer.preview_image_url, photos_dir / f"{offer.message_id}_propia.jpg"
+        )
     return photo_path
+
+
+def photo_quality_note(photo_path: Optional[Path]) -> str:
+    """Aviso para el chat privado si la foto conseguida es pequeña (se
+    vería borrosa en la historia)."""
+    if photo_path is None:
+        return ""
+    try:
+        from PIL import Image
+
+        with Image.open(photo_path) as im:
+            side = max(im.size)
+    except Exception:
+        return ""
+    if side >= _GOOD_PHOTO_PX:
+        return ""
+    return (f"\n\n📷 Foto pequeña ({side}px): puede verse poco nítida. "
+            "Si tienes una mejor, respóndeme a esta oferta con la foto.")
+
+
+_GOOD_PHOTO_PX = 700
 
 
 async def _retry_pending_photos(config: dict) -> None:
@@ -313,6 +339,7 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
         if delivery_chat_id:
             try:
                 private_caption = caption if has_photo else offer_editor._no_photo_caption(caption)
+                private_caption += photo_quality_note(photo_path)
                 sent_id = await send_photo(
                     bot_token, delivery_chat_id, image_path,
                     caption=private_caption, reply_markup=offer_keyboard(offer.message_id),

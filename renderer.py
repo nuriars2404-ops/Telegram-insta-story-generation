@@ -52,6 +52,9 @@ _FONT_FALLBACKS: dict[str, list[tuple[str, Optional[int]]]] = {
 _missing_font_warned: set[str] = set()
 
 
+_MAX_UPSCALE = 1.6
+
+
 def _load_font(custom_path: Optional[str], size: int, weight: str = "bold") -> ImageFont.ImageFont:
     """Carga la fuente configurada (Outfit/Work Sans); si no existe, cae a
     una fuente del sistema visualmente próxima, avisando una sola vez."""
@@ -394,10 +397,19 @@ def render_offer(offer: Offer, render_config: dict, photo_path: Optional[Path] =
             product = _crop_to_content(product)
 
             ratio = min(available_w / product.width, available_h / product.height)
+            # Una foto pequeña estirada a todo el ancho se ve borrosa: como
+            # mucho se amplía 1,6x (y se le da un poco de nitidez).
+            ratio = min(ratio, _MAX_UPSCALE)
             new_size = (max(1, int(product.width * ratio)), max(1, int(product.height * ratio)))
             product_resized = product.resize(new_size, Image.LANCZOS)
+            if ratio > 1.05:
+                from PIL import ImageFilter
+
+                product_resized = product_resized.filter(ImageFilter.UnsharpMask(radius=1.6, percent=70, threshold=2))
             paste_x = margin + (available_w - new_size[0]) // 2
-            canvas.paste(product_resized, (paste_x, y))
+            capped = ratio == _MAX_UPSCALE
+            paste_y = y + (max(0, (available_h - new_size[1]) // 3) if capped else 0)
+            canvas.paste(product_resized, (paste_x, paste_y))
         except Exception:
             logger.exception("No se pudo procesar la imagen de producto %s", photo_path)
 
