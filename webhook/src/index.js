@@ -83,6 +83,81 @@ async function handleQueue(request, env, url) {
   });
 }
 
+// --- Bot "Control revisa" (bot aparte, solo para pedir revisiones) ---
+// Su webhook apunta a /control. Secrets: CONTROL_BOT_TOKEN y
+// CONTROL_WEBHOOK_SECRET. No mete nada en la cola de ofertas: solo
+// arranca la revisión y, al terminar, GitHub Actions le pasa el
+// resultado por /notify para contestar.
+async function handleControlBot(request, env) {
+  if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.CONTROL_WEBHOOK_SECRET) {
+    return new Response("forbidden", { status: 403 });
+  }
+  const update = await request.json().catch(() => null);
+  if (!update) return new Response("ok", { status: 200 });
+  const token = env.CONTROL_BOT_TOKEN;
+
+  const message = update.message;
+  if (message && typeof message.text === "string") {
+    const text = message.text.trim();
+    if (text === "/start" || text === "/revisar" || text.toLowerCase() === "revisa") {
+      await sendTelegram("sendMessage", token, {
+        chat_id: message.chat.id,
+        text: "Hola 👋 Pulsa el botón para revisar el canal de ofertas ahora mismo.",
+        reply_markup: {
+          inline_keyboard: [[{ text: "🔍 Revisar ofertas ahora", callback_data: "revisar" }]],
+        },
+      });
+    }
+    return new Response("ok", { status: 200 });
+  }
+
+  const callback = update.callback_query;
+  if (callback && callback.data === "revisar") {
+    await sendTelegram("answerCallbackQuery", token, {
+      callback_query_id: callback.id,
+      text: "Revisando...",
+    });
+    const chatId = callback.message.chat.id;
+    await env.DB.prepare(
+      "INSERT OR REPLACE INTO pending_notify (chat_id, requested_at) VALUES (?, ?)"
+    )
+      .bind(chatId, Date.now())
+      .run();
+    const status = await triggerGithubWorkflow(env);
+    await sendTelegram("sendMessage", token, {
+      chat_id: chatId,
+      text:
+        status === 204
+          ? "🔄 Revisando el canal de ofertas... te aviso al terminar (1-2 min)."
+          : `⚠️ No se pudo arrancar la revisión (GitHub respondió ${status}).`,
+    });
+  }
+  return new Response("ok", { status: 200 });
+}
+
+// GitHub Actions llama aquí al terminar cada revisión con el resumen; se
+// reenvía (con el bot Control revisa) a quien lo estuviera esperando.
+async function handleNotify(request, env) {
+  const expected = await sha256Hex(`queue:${env.TELEGRAM_BOT_TOKEN}`);
+  if (request.method !== "POST" || request.headers.get("X-Queue-Key") !== expected) {
+    return new Response("forbidden", { status: 403 });
+  }
+  const body = await request.json().catch(() => ({}));
+  const text = String(body.text || "").slice(0, 1000);
+  const { results } = await env.DB.prepare("SELECT chat_id FROM pending_notify").all();
+  let sent = 0;
+  if (text && env.CONTROL_BOT_TOKEN) {
+    for (const r of results) {
+      await sendTelegram("sendMessage", env.CONTROL_BOT_TOKEN, { chat_id: r.chat_id, text });
+      sent++;
+    }
+    await env.DB.prepare("DELETE FROM pending_notify").run();
+  }
+  return new Response(JSON.stringify({ ok: true, sent }), {
+    headers: { "content-type": "application/json" },
+  });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -92,6 +167,13 @@ export default {
     }
     if (request.method !== "POST") {
       return new Response("ok", { status: 200 });
+    }
+
+    if (url.pathname === "/control") {
+      return handleControlBot(request, env);
+    }
+    if (url.pathname === "/notify") {
+      return handleNotify(request, env);
     }
 
     // Verifica que la petición viene realmente de Telegram.

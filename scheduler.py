@@ -404,15 +404,35 @@ async def run_pipeline_oneoff_async(config: dict) -> int:
     # haya o no ofertas (antes parecía que el botón no hacía nada).
     from bot import MANUAL_REVIEW_CHATS
 
-    if MANUAL_REVIEW_CHATS:
-        min_discount = config.get("filters", {}).get("min_discount_percent", 50)
-        if count:
-            text = f"✅ Listo: {count} oferta(s) nueva(s) enviada(s)."
-        else:
-            text = (
-                f"✅ Revisado. No hay ofertas nuevas que cumplan el filtro "
-                f"(Amazon {min_discount} % o más; AliExpress todas)."
+    min_discount = config.get("filters", {}).get("min_discount_percent", 50)
+    if count:
+        text = f"✅ Listo: {count} oferta(s) nueva(s) enviada(s)."
+    else:
+        text = (
+            f"✅ Revisado. No hay ofertas nuevas que cumplan el filtro "
+            f"(Amazon {min_discount} % o más; AliExpress todas)."
+        )
+    # Quien lo pidiera desde el bot "Control revisa" recibe el resultado a
+    # través del Worker (que es quien tiene el token de ese bot).
+    queue_url = config.get("updates_queue_url")
+    if queue_url:
+        try:
+            import hashlib
+
+            import requests
+
+            key = hashlib.sha256(f"queue:{bot_token}".encode()).hexdigest()
+            await asyncio.to_thread(
+                requests.post,
+                queue_url.rstrip("/") + "/notify",
+                json={"text": text},
+                headers={"X-Queue-Key": key},
+                timeout=20,
             )
+        except Exception:
+            logger.exception("No se pudo avisar del resultado a Control revisa")
+
+    if MANUAL_REVIEW_CHATS:
         for chat_id in MANUAL_REVIEW_CHATS:
             try:
                 await _reply(bot_token, chat_id, text)
