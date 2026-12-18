@@ -388,6 +388,31 @@ _GENERIC_PROMO_PATTERN = re.compile(
     r"|descuento\s+extra|\d{1,2}\s*%\s*extra|las\s+ofertas|todas\s+las\s+ofertas",
     re.IGNORECASE,
 )
+# Sorteos del canal ("SORTEO ESPECIAL NAVIDAD", "nuevo sorteo"). \b evita
+# que cuente el nombre del canal (superchollazosysorteos, _y_sorteos).
+_SORTEO_PATTERN = re.compile(r"\bsorteo\b", re.IGNORECASE)
+_SORTEO_PRIZE_PATTERN = re.compile(r"\bganar\s+([^?!\n]{3,40})", re.IGNORECASE)
+
+
+def _sorteo_title(text: str) -> str:
+    """'Sorteo especial Navidad: tele de 65"' a partir del texto."""
+    first = ""
+    for line in text.splitlines():
+        clean = re.sub(r"\s+", " ", _EMOJI_PATTERN.sub("", line)).strip(" !¡")
+        if clean:
+            first = clean
+            break
+    if not _SORTEO_PATTERN.search(first):
+        first = "Sorteo"
+    first = first[:1].upper() + first[1:].lower()
+    first = re.sub(r"\bnavidad\b", "Navidad", first)
+    m = _SORTEO_PRIZE_PATTERN.search(text)
+    if m:
+        prize = re.sub(r"^(?:un[ao]?|el|la)\s+", "", m.group(1).strip()).rstrip(" .")
+        return f"{first}: {prize}"
+    return first
+
+
 _SELF_PROMO_PATTERN = re.compile(r"whatsapp\.com/channel|s[ií]guenos\s+(?:tambi[eé]n\s+)?en", re.IGNORECASE)
 
 
@@ -551,11 +576,14 @@ def filter_offers(
         # Mensajes con foto y sin línea "DESCUENTO: NN%": antes TODOS se
         # tomaban por reseñas de clienta, pero muchos son promos (2x1, 3x2,
         # 2ª unidad, "VER PROMO", cupones) o autopromoción del canal.
-        if msg.photo_file_id and not has_descuento_line and _SELF_PROMO_PATTERN.search(text):
+        is_sorteo = not has_descuento_line and bool(_SORTEO_PATTERN.search(text))
+        if msg.photo_file_id and not has_descuento_line and not is_sorteo and _SELF_PROMO_PATTERN.search(text):
             continue  # "síguenos en WhatsApp/Telegram": no es una oferta
         promo_label = None
         review_kind = None
-        if not has_descuento_line:
+        if is_sorteo:
+            promo_label = "SORTEO"
+        elif not has_descuento_line:
             promo_label = detect_promo_label(text)
         is_customer_review = bool(msg.photo_file_id) and not has_descuento_line and promo_label is None
         if promo_label is None and not is_customer_review and (discount is None or discount < threshold):
@@ -564,7 +592,9 @@ def filter_offers(
         photo_file_id = msg.photo_file_id
 
         text_for_title, personal_note = extract_personal_note(text)
-        if promo_label is not None:
+        if is_sorteo:
+            title, size, review_quote, discount = _sorteo_title(text), None, None, 0
+        elif promo_label is not None:
             title, size = extract_size_from_title(_promo_title(text_for_title, promo_label))
             title = short_title(title)
             review_quote = None

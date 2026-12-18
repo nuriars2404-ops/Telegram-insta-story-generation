@@ -160,6 +160,19 @@ async def _fetch_offer_photo(offer: Offer, bot_token: str, photos_dir: Path) -> 
     Amazon/AliExpress no da una foto limpia, la oferta se genera sin foto en
     vez de usar esa versión con marca."""
     photo_path = None
+    # Sorteo: el cartel del canal se usa entero (lleva premio, fecha y
+    # cómo participar), sin recortes ni búsquedas en Amazon.
+    if offer.promo_label == "SORTEO":
+        if offer.photo_file_id:
+            try:
+                return await download_photo(bot_token, offer.photo_file_id, photos_dir / f"{offer.message_id}.jpg")
+            except Exception:
+                logger.exception("No se pudo descargar la foto del sorteo %s", offer.message_id)
+        if offer.preview_image_url:
+            return await asyncio.to_thread(
+                fetch_link_preview_photo, offer.preview_image_url, photos_dir / f"{offer.message_id}_sorteo.jpg"
+            )
+        return None
     if offer.photo_file_id:
         try:
             photo_path = await download_photo(
@@ -359,6 +372,16 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
         min_discount_percent_aliexpress=min_discount_aliexpress,
     )
     logger.info("Ofertas con descuento >= %d%% (AliExpress >= %s%%): %d", min_discount, min_discount_aliexpress, len(offers))
+    # Los sorteos no llevan enlace de tienda: se enlaza la publicación del
+    # canal, donde se explica cómo participar.
+    for o in offers:
+        if o.promo_label == "SORTEO" and not o.affiliate_url:
+            try:
+                from backfill_web import _group_username
+
+                o.affiliate_url = f"https://t.me/{_group_username(config['telegram_group_id'])}/{o.message_id}"
+            except Exception:
+                logger.exception("No se pudo formar el enlace del sorteo %s", o.message_id)
     # El canal original edita a menudo sus mensajes y cada edición llega
     # como un update nuevo: una oferta ya enviada no se vuelve a enviar.
     already = _processed_offer_ids(links_path) | {int(k) for k in offer_editor._load_all(config).get("ofertas", {})}
