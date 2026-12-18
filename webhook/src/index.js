@@ -88,6 +88,66 @@ async function handleQueue(request, env, url) {
 // CONTROL_WEBHOOK_SECRET. No mete nada en la cola de ofertas: solo
 // arranca la revisión y, al terminar, GitHub Actions le pasa el
 // resultado por /notify para contestar.
+
+// GET /amazon-image?asin=XXXX&tag=yyy-21 -> {"image": url} con la API
+// oficial de Amazon Afiliados (Creators API). Las claves son secretos
+// del Worker (AMAZON_CREDENTIAL_ID / AMAZON_CREDENTIAL_SECRET).
+let amazonToken = null; // {token, until, endpoint}
+const AMAZON_TOKEN_ENDPOINTS = [
+  "https://api.amazon.co.uk/auth/o2/token", // 3.2 Europa (España)
+  "https://api.amazon.com/auth/o2/token",   // 3.1 Norteamérica
+  "https://api.amazon.co.jp/auth/o2/token", // 3.3 Lejano Oriente
+];
+async function getAmazonToken(env) {
+  if (amazonToken && Date.now() < amazonToken.until) return amazonToken.token;
+  let lastError = "";
+  const order = amazonToken ? [amazonToken.endpoint, ...AMAZON_TOKEN_ENDPOINTS] : AMAZON_TOKEN_ENDPOINTS;
+  for (const endpoint of order) {
+    const resp = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        grant_type: "client_credentials",
+        client_id: env.AMAZON_CREDENTIAL_ID,
+        client_secret: env.AMAZON_CREDENTIAL_SECRET,
+        scope: "creatorsapi::default",
+      }),
+    });
+    const data = await resp.json().catch(() => ({}));
+    if (resp.ok && data.access_token) {
+      amazonToken = { token: data.access_token, until: Date.now() + ((data.expires_in || 3600) - 300) * 1000, endpoint };
+      return amazonToken.token;
+    }
+    lastError = data.error || String(resp.status);
+  }
+  throw new Error("token: " + lastError);
+}
+async function handleAmazonImage(request, env, url) {
+  const expected = await sha256Hex(`queue:${env.TELEGRAM_BOT_TOKEN}`);
+  if (request.headers.get("X-Queue-Key") !== expected) return new Response("forbidden", { status: 403 });
+  const asin = (url.searchParams.get("asin") || "").toUpperCase();
+  const tag = url.searchParams.get("tag") || env.AMAZON_PARTNER_TAG || "";
+  if (!/^[A-Z0-9]{10}$/.test(asin) || !tag) return Response.json({ error: "params" }, { status: 400 });
+  if (!env.AMAZON_CREDENTIAL_ID || !env.AMAZON_CREDENTIAL_SECRET) return Response.json({ error: "nokeys" }, { status: 503 });
+  let token;
+  try { token = await getAmazonToken(env); } catch (e) { return Response.json({ error: String(e.message || e) }, { status: 502 }); }
+  const resp = await fetch("https://creatorsapi.amazon/catalog/v1/getItems", {
+    method: "POST",
+    headers: { "Authorization": `Bearer ${token}`, "Content-Type": "application/json", "x-marketplace": "www.amazon.es" },
+    body: JSON.stringify({
+      itemIds: [asin], itemIdType: "ASIN", marketplace: "www.amazon.es", partnerTag: tag,
+      resources: ["images.primary.large", "images.primary.medium"],
+    }),
+  });
+  const data = await resp.json().catch(() => ({}));
+  const items = (data.itemsResult || data.itemResults || {}).items || [];
+  const item = items.find((i) => (i.asin || "").toUpperCase() === asin) || items[0];
+  const primary = item && item.images && item.images.primary;
+  const img = primary && ((primary.hiRes && primary.hiRes.url) || (primary.large && primary.large.url) || (primary.medium && primary.medium.url));
+  if (!img) return Response.json({ error: "noimage", status: resp.status, detail: JSON.stringify(data.errors || data).slice(0, 300) });
+  return Response.json({ image: img });
+}
+
 async function handleControlBot(request, env) {
   if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.CONTROL_WEBHOOK_SECRET) {
     return new Response("forbidden", { status: 403 });
@@ -164,6 +224,9 @@ export default {
 
     if (request.method === "GET" && url.pathname === "/queue") {
       return handleQueue(request, env, url);
+    }
+    if (request.method === "GET" && url.pathname === "/amazon-image") {
+      return handleAmazonImage(request, env, url);
     }
     if (request.method !== "POST") {
       return new Response("ok", { status: 200 });

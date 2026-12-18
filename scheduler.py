@@ -46,6 +46,7 @@ from bot import (
     _message_matches_group,
     crop_channel_preview_photo,
     download_photo,
+    fetch_amazon_api_photo,
     fetch_link_preview_photo,
     fetch_new_messages,
     offer_keyboard,
@@ -76,9 +77,27 @@ CONFIG_PATH = Path(__file__).parent / "config.yaml"
 _pending_messages: list[TelegramMessage] = []
 
 
+_API_CONFIG: dict = {}
+
+
+def _set_api_config(config: dict) -> None:
+    import hashlib
+
+    worker = config.get("updates_queue_url")
+    token = config.get("telegram_bot_token") or ""
+    if worker and token:
+        _API_CONFIG.update(
+            worker=worker,
+            key=hashlib.sha256(f"queue:{token}".encode()).hexdigest(),
+            tag=config.get("amazon_partner_tag"),
+        )
+
+
 def load_config() -> dict:
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
-        return yaml.safe_load(f)
+        config = yaml.safe_load(f)
+    _set_api_config(config)
+    return config
 
 
 def _max_processed_message_id(links_path: Path) -> int:
@@ -147,6 +166,14 @@ async def _fetch_offer_photo(offer: Offer, bot_token: str, photos_dir: Path) -> 
             )
         except Exception:
             logger.exception("No se pudo descargar la foto de la oferta %s", offer.message_id)
+
+    # Ofertas de Amazon: foto oficial a tamaño original con la API de
+    # Amazon Afiliados (no la bloquea, a diferencia de abrir la ficha).
+    if photo_path is None and offer.affiliate_url and _API_CONFIG.get("worker"):
+        photo_path = await asyncio.to_thread(
+            fetch_amazon_api_photo, offer.affiliate_url, _API_CONFIG["worker"], _API_CONFIG["key"],
+            photos_dir / f"{offer.message_id}_amazon.jpg", _API_CONFIG.get("tag"),
+        )
 
     # Si el único "enlace" es la propia imagen del canal (con precio y
     # logos), no se usa entera: se pasa directamente al recorte de abajo.

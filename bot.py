@@ -533,3 +533,67 @@ def crop_channel_preview_photo(image_url: str, dest_path: Path) -> Optional[Path
     crop.save(dest_path, "JPEG", quality=95)
     logger.info("Foto recortada de la imagen del canal (%dx%d)", *crop.size)
     return dest_path
+
+_ASIN_IN_URL = re.compile(r"/(?:dp|gp/product|gp/aw/d|d)/([A-Z0-9]{10})(?:[/?]|$)", re.I)
+_TAG_IN_URL = re.compile(r"[?&]tag=([\w-]+)")
+
+
+def resolve_amazon_asin(url: str) -> tuple[Optional[str], Optional[str]]:
+    """Saca el ASIN (código de producto) y la etiqueta de afiliado de un
+    enlace de oferta. Los acortadores (link.bytelix, amzn.to...) solo se
+    consultan para leer a dónde redirigen, sin abrir la ficha de Amazon."""
+    current = url
+    for _ in range(4):
+        m = _ASIN_IN_URL.search(current)
+        if m and "amazon." in current:
+            tag = _TAG_IN_URL.search(current)
+            return m.group(1).upper(), tag.group(1) if tag else None
+        if "amazon." in current and "/dp/" not in current:
+            pass
+        try:
+            resp = requests.get(current, allow_redirects=False, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
+        except Exception:
+            return None, None
+        nxt = resp.headers.get("location")
+        if not nxt:
+            return None, None
+        current = requests.compat.urljoin(current, nxt)
+    return None, None
+
+
+def fetch_amazon_api_photo(url: str, worker_url: str, queue_key: str, dest_path: Path,
+                           default_tag: Optional[str] = None) -> Optional[Path]:
+    """Foto oficial del producto con la API de Amazon Afiliados (a través
+    del Worker, que guarda las claves). Se descarga a tamaño original."""
+    if not worker_url or not url:
+        return None
+    asin, tag = resolve_amazon_asin(url)
+    if not asin:
+        return None
+    try:
+        resp = requests.get(
+            worker_url.rstrip("/") + "/amazon-image",
+            params={"asin": asin, "tag": tag or default_tag or ""},
+            headers={"X-Queue-Key": queue_key}, timeout=25,
+        )
+        data = resp.json()
+    except Exception as exc:
+        logger.warning("API de Amazon: sin respuesta para %s: %s", asin, exc)
+        return None
+    image_url = data.get("image")
+    if not image_url:
+        logger.info("API de Amazon: sin foto para %s (%s)", asin, data)
+        return None
+    for candidate in (_clean_amazon_image_url(image_url), image_url):
+        try:
+            img = requests.get(candidate, timeout=20)
+            img.raise_for_status()
+            if not img.headers.get("content-type", "").startswith("image/"):
+                continue
+            dest_path.parent.mkdir(parents=True, exist_ok=True)
+            dest_path.write_bytes(img.content)
+            logger.info("Foto oficial de Amazon para %s", asin)
+            return dest_path
+        except Exception as exc:
+            logger.warning("No se pudo descargar la foto oficial %s: %s", candidate, exc)
+    return None
