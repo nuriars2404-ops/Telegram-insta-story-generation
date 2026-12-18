@@ -188,6 +188,20 @@ async def fetch_new_messages(
                         "text": pm.text or pm.caption or "", "photo_file_id": photo_id,
                     })
                 continue
+            # Mensaje suelto (sin responder a nada) en el chat privado: se
+            # aplica a la última oferta enviada. offer_id 0 = "la última".
+            if (
+                pm is not None and pm.chat.type == "private" and pm.reply_to_message is None
+                and not (pm.text or "").strip().startswith("/")
+                and ((pm.text or "").strip() or pm.photo)
+            ):
+                PENDING_COMMANDS.append({
+                    "kind": "corregir", "offer_id": 0,
+                    "chat_id": pm.chat_id, "message_id": None,
+                    "text": pm.text or pm.caption or "",
+                    "photo_file_id": pm.photo[-1].file_id if pm.photo else None,
+                })
+                continue
 
             msg = update.message or update.channel_post or update.edited_message or update.edited_channel_post
             update_kind = (

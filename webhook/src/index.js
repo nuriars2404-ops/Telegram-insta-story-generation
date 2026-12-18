@@ -215,6 +215,21 @@ export default {
       return new Response("ok", { status: 200 });
     }
 
+    // 3b. Mensaje suelto (sin responder) en el chat privado = corrección
+    //     de la última oferta enviada.
+    if (
+      message && message.chat && message.chat.type === "private" && !message.reply_to_message &&
+      ((typeof message.text === "string" && message.text.trim() && !message.text.trim().startsWith("/")) || message.photo)
+    ) {
+      await sendTelegram("sendMessage", token, {
+        chat_id: message.chat.id,
+        reply_to_message_id: message.message_id,
+        text: "✏️ Recibido. Lo aplico a la última oferta que te mandé (si era otra, respóndeme directamente a esa oferta). En 1-2 min te la cambio.",
+      });
+      ctx.waitUntil(triggerGithubWorkflow(env));
+      return new Response("ok", { status: 200 });
+    }
+
     // 4. /start, /revisar o /ayuda en el chat privado.
     if (message && typeof message.text === "string" && /^\/(ayuda|help)$/.test(message.text.trim())) {
       await sendTelegram("sendMessage", token, {

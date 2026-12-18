@@ -35,7 +35,7 @@ logger = logging.getLogger("offer_editor")
 _KEEP = 400
 
 HELP_TEXT = (
-    "Para corregir una oferta, respóndeme a su mensaje con una o varias líneas:\n"
+    "Para corregir una oferta, respóndeme a su mensaje (o escríbeme sin responder y lo aplico a la última oferta) con una o varias líneas:\n"
     "• título: …\n"
     "• etiqueta: 2x1 / 3x2 / PROMO / sin etiqueta\n"
     "• descuento: 50\n"
@@ -257,6 +257,13 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
             logger.warning("Orden ignorada de un chat desconocido")
             continue
         offer_id = cmd["offer_id"]
+        if offer_id == 0:
+            latest = _latest_sent(config)
+            if latest is None:
+                await _reply(bot_token, chat_id, "⚠️ No encuentro ninguna oferta reciente a la que aplicarlo.")
+                continue
+            offer_id, last_msg = latest
+            cmd = dict(cmd, offer_id=offer_id, message_id=last_msg, ultima=True)
         try:
             if cmd["kind"] == "quitar":
                 result = await channel_delivery.remove_published(config, offer_id)
@@ -363,6 +370,8 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
                     channel_note = "Sigue sin foto: respóndeme a la oferta con una foto del producto."
 
             summary = "✅ Rehecha" + (": " + ", ".join(notes) if notes else "") + "."
+            if cmd.get("ultima"):
+                summary = f"(Aplicado a la última oferta: {offer.title})\n" + summary
             if channel_note:
                 summary += "\n" + channel_note
             await _reply(bot_token, chat_id, summary)
@@ -372,6 +381,16 @@ async def process_commands(config: dict, commands: list[dict]) -> None:
                 await _reply(bot_token, chat_id, "⚠️ Algo ha fallado al rehacer esa oferta.")
             except Exception:
                 pass
+
+
+def _latest_sent(config: dict) -> Optional[tuple[int, int]]:
+    """La última oferta enviada al chat privado (la de mensaje más reciente)."""
+    best = None
+    for key, item in _load_all(config).get("ofertas", {}).items():
+        msg = item.get("msg_privado")
+        if msg and (best is None or msg > best[1]):
+            best = (int(key), int(msg))
+    return best
 
 
 def _remember_msg(config: dict, offer_id: int, message_id: int) -> None:
