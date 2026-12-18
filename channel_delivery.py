@@ -98,35 +98,20 @@ _URL_WINDOW_S = 12 * 3600  # 12 h
 
 
 async def _send_once(bot_token: str, channel_id: str, image_path: Path, caption: str) -> None:
+    """Publica la oferta en el canal como UN solo mensaje: el PNG original
+    1080x1920 como documento (sin la compresión de las fotos de Telegram),
+    con el texto completo. Muse usa solo este PNG."""
     bot = Bot(token=bot_token)
     async with bot:
         with open(image_path, "rb") as f:
-            # Como foto (no como archivo): así el bot lector de Muse la
-            # recibe en message.photo y la descarga directamente.
-            msg = await bot.send_photo(
+            msg = await bot.send_document(
                 chat_id=channel_id,
-                photo=f,
+                document=f,
+                filename=Path(image_path).name,
                 caption=caption[:1024],
+                disable_content_type_detection=True,
             )
-        _LAST_SENT_ID["id"] = msg.message_id
-        _LAST_SENT_ID.pop("doc", None)
-        # La vista pública del canal reduce las fotos a 450x800 y Telegram
-        # las comprime: justo debajo va el PNG original 1080x1920, con el
-        # mismo texto. (Telegram no deja juntar foto y archivo en un mismo
-        # grupo.) Si falla, la foto ya está publicada y no se repite.
-        try:
-            with open(image_path, "rb") as f:
-                doc = await bot.send_document(
-                    chat_id=channel_id,
-                    document=f,
-                    filename=Path(image_path).name,
-                    caption=caption[:1024],
-                    reply_to_message_id=msg.message_id,
-                    disable_content_type_detection=True,
-                )
-            _LAST_SENT_ID["doc"] = doc.message_id
-        except Exception:
-            logger.exception("Canal: la foto se publicó pero el PNG original no")
+    _LAST_SENT_ID["id"] = msg.message_id
 
 
 async def _send_with_retries(bot_token: str, channel_id: str, image_path: Path, caption: str, key: int) -> str:
@@ -261,7 +246,7 @@ async def edit_published(config: dict, key: int, image_path: Path, caption: str)
     try:
         from bot import edit_document
 
-        await edit_document(config["telegram_bot_token"], channel_id, msg_id, image_path, caption, as_photo=True)
+        await edit_document(config["telegram_bot_token"], channel_id, msg_id, image_path, caption)
         doc_id = load_state(state_path(config))["documentos"].get(str(int(key)))
         if doc_id:
             try:
