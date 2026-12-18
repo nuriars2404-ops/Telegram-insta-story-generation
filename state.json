@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83333929,
+  "last_update_id": 83333930,
   "canal": {
     "enviadas": [
       238236,
@@ -15,7 +15,7 @@
         "discount_percent": 0,
         "text": "",
         "original_price": null,
-        "final_price": null,
+        "final_price": "19,99€",
         "photo_file_id": null,
         "coupon_code": null,
         "source_url": null,
