@@ -49,6 +49,7 @@ from bot import (
     fetch_new_messages,
     send_photo,
 )
+import channel_delivery
 from filter_offers import Offer, filter_offers
 from renderer import render_offer
 
@@ -197,6 +198,28 @@ async def _retry_pending_photos(config: dict) -> None:
     _save_pending_photos(pending_path, still_pending)
 
 
+def _offer_caption(offer: Offer) -> str:
+    """Texto que acompaña a cada oferta: el mismo para el chat privado y
+    para el canal (título, descuento, precio y enlace final)."""
+    link_line = offer.affiliate_url or "(sin enlace)"
+    return f"{offer.title}\n-{offer.discount_percent}%  ·  {offer.final_price or ''}\n{link_line}"
+
+
+async def _retry_pending_channel(config: dict) -> None:
+    """Reintenta publicar en el canal las ofertas que fallaron en
+    ejecuciones anteriores, regenerando su imagen igual que la primera vez."""
+    bot_token = config["telegram_bot_token"]
+    render_config = config.get("render", {})
+    photos_dir = Path(render_config.get("output_dir", "output")) / "tmp_photos"
+
+    async def render_pending(offer_dict: dict) -> Path:
+        offer = Offer(**offer_dict)
+        photo_path = await _fetch_offer_photo(offer, bot_token, photos_dir)
+        return render_offer(offer, render_config, photo_path=photo_path)
+
+    await channel_delivery.retry_pending(config, render_pending)
+
+
 async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int:
     """Filtra `messages` y genera una imagen por cada oferta válida.
     Devuelve el número de ofertas generadas."""
@@ -211,6 +234,7 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
     links_path = output_dir / "enlaces.txt"
 
     await _retry_pending_photos(config)
+    await _retry_pending_channel(config)
 
     offers = filter_offers(
         messages,
@@ -238,13 +262,16 @@ async def _generate_offers(messages: list[TelegramMessage], config: dict) -> int
         image_path = render_offer(offer, render_config, photo_path=photo_path)
         append_offer_link(links_path, image_path, offer)
 
+        caption = _offer_caption(offer)
         if delivery_chat_id:
             try:
-                link_line = offer.affiliate_url or "(sin enlace)"
-                caption = f"{offer.title}\n-{offer.discount_percent}%  ·  {offer.final_price or ''}\n{link_line}"
                 await send_photo(bot_token, delivery_chat_id, image_path, caption=caption)
             except Exception:
                 logger.exception("No se pudo enviar la imagen de la oferta %s por Telegram", offer.message_id)
+
+        # Copia idéntica en el canal privado (si está configurado). Va
+        # después del chat privado y nunca lanza excepciones.
+        await channel_delivery.deliver(config, offer, image_path, caption)
 
         # Si no se consiguió foto pero había algo de donde sacarla (foto
         # subida o enlace de afiliado), se reintenta en el siguiente ciclo
