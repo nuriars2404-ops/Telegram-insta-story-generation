@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83333942,
+  "last_update_id": 83333943,
   "canal": {
     "enviadas": [
       238236,
@@ -600,6 +600,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6506
+    },
+    "238246": {
+      "offer": {
+        "message_id": 238246,
+        "title": "Playshoes Set de baño con protección UV de Manga Larga",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 20,50 €\n❌ EL PRECIO MÁS BAJO DE LOS ÚLTIMOS 30 DÍAS:: 40,99€\n\n🔥 Playshoes Set de baño con protección UV de Manga Larga\n\nENLACE --> https://link.bytelix.com/OAw3A\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": null,
+        "final_price": "20,50 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/OAw3A",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/OAw3A",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/18/0591728ba8fb.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6507
     }
   }
 }
