@@ -1,11 +1,17 @@
 {
-  "last_update_id": 83333930,
+  "last_update_id": 83333939,
   "canal": {
     "enviadas": [
       238236,
-      238239
+      238239,
+      238215,
+      238243
     ],
-    "pendientes": []
+    "pendientes": [],
+    "mensajes": {
+      "238215": 5,
+      "238243": 6
+    }
   },
   "ofertas": {
     "900002": {
@@ -32,6 +38,81 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6381
+    },
+    "238215": {
+      "offer": {
+        "message_id": 238215,
+        "title": "Zapatillas Vans Ward Platform",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 32,00 €\n❌ Precio recomendado: 80,00€\n\n🔥 Vans Ward Platform, Zapatillas Mujer, Canvas Black White, 40 EU\n\nENLACE --> https://link.bytelix.com/RYrQI\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "80,00€",
+        "final_price": "32,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/RYrQI",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/RYrQI",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/18/01bd7e9ae646.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6389
+    },
+    "238236": {
+      "offer": {
+        "message_id": 238236,
+        "title": "Reloj Inteligente Mujer-3 Correas",
+        "discount_percent": 72,
+        "text": "💸 DESCUENTO: 72%\n✅ Precio: 35,99 €\n❌ EL PRECIO MÁS BAJO DE LOS ÚLTIMOS 30 DÍAS:: 129,99€\n\n🔥 Reloj Inteligente Mujer-3 Correas, Llamadas Bluetooth Asistente IA, Whatsapp Notificaciones,1.85\" HD Smartwatch Mujer con Pulsómetro/SpO2/Estrés/Monitor de Sueño,120+Modos Deportes para iPhone Android\n\nENLACE --> https://link.bytelix.com/VFbEm\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": null,
+        "final_price": "35,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/VFbEm",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/VFbEm",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/18/1f9f5874eb83.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6390
+    },
+    "238243": {
+      "offer": {
+        "message_id": 238243,
+        "title": "Utur Al-Yaqut Ruh Eau de Parfum Para mujer 30",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 67%\n✅ Precio: 3,94 €\n❌ PRECIO MEDIANO:: 11,90€\n\n🔥 Utur Al-Yaqut Ruh Eau de Parfum Para mujer 30 ml\n\nENLACE --> https://link.bytelix.com/8LXeJ\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "11,90€",
+        "final_price": "3,94 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/8LXeJ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/8LXeJ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/18/17712c28dfa0.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6391
     }
   }
 }
