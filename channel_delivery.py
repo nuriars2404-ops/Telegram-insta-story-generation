@@ -89,10 +89,11 @@ async def _send_once(bot_token: str, channel_id: str, image_path: Path, caption:
     bot = Bot(token=bot_token)
     async with bot:
         with open(image_path, "rb") as f:
-            msg = await bot.send_document(
+            # Como foto (no como archivo): así el bot lector de Muse la
+            # recibe en message.photo y la descarga directamente.
+            msg = await bot.send_photo(
                 chat_id=channel_id,
-                document=f,
-                filename=Path(image_path).name,
+                photo=f,
                 caption=caption[:1024],
             )
     _LAST_SENT_ID["id"] = msg.message_id
@@ -228,7 +229,7 @@ async def edit_published(config: dict, key: int, image_path: Path, caption: str)
     try:
         from bot import edit_document
 
-        await edit_document(config["telegram_bot_token"], channel_id, msg_id, image_path, caption)
+        await edit_document(config["telegram_bot_token"], channel_id, msg_id, image_path, caption, as_photo=True)
         return True
     except Exception:
         logger.exception("Canal: no se pudo editar la oferta %s", key)

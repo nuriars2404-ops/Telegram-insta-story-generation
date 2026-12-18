@@ -138,31 +138,6 @@
       "foto_manual": null,
       "msg_privado": 6390
     },
-    "238243": {
-      "offer": {
-        "message_id": 238243,
-        "title": "Utur Al-Yaqut Ruh Eau de Parfum Para mujer 30",
-        "discount_percent": 67,
-        "text": "💸 DESCUENTO: 67%\n✅ Precio: 3,94 €\n❌ PRECIO MEDIANO:: 11,90€\n\n🔥 Utur Al-Yaqut Ruh Eau de Parfum Para mujer 30 ml\n\nENLACE --> https://link.bytelix.com/8LXeJ\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
-        "original_price": "11,90€",
-        "final_price": "3,94 €",
-        "photo_file_id": null,
-        "coupon_code": null,
-        "source_url": "https://link.bytelix.com/8LXeJ",
-        "size": null,
-        "affiliate_url": "https://link.bytelix.com/8LXeJ",
-        "is_second_unit": false,
-        "personal_note": null,
-        "is_customer_review": false,
-        "review_quote": null,
-        "preview_image_url": "https://img.bytelix.com/images/2026/12/18/17712c28dfa0.jpg",
-        "promo_label": null,
-        "review_kind": null
-      },
-      "has_photo": true,
-      "foto_manual": null,
-      "msg_privado": 6391
-    },
     "238144": {
       "offer": {
         "message_id": 238144,
@@ -537,6 +512,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6420
+    },
+    "238243": {
+      "offer": {
+        "message_id": 238243,
+        "title": "Utur Al-Yaqut Ruh Eau de Parfum Para mujer 30 ml",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 67%\n✅ Precio: 3,94 €\n❌ PRECIO MEDIANO:: 11,90€\n\n🔥 Utur Al-Yaqut Ruh Eau de Parfum Para mujer 30 ml\n\nENLACE --> https://link.bytelix.com/8LXeJ\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "11,90€",
+        "final_price": "3,94 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/8LXeJ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/8LXeJ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/18/17712c28dfa0.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6391
     }
   }
 }

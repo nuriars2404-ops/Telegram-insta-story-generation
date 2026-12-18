@@ -306,17 +306,21 @@ async def send_photo(
 
 
 async def edit_document(
-    bot_token: str, chat_id: int | str, message_id: int, image_path: Path, caption: str, reply_markup=None
+    bot_token: str, chat_id: int | str, message_id: int, image_path: Path, caption: str, reply_markup=None,
+    as_photo: bool = False,
 ) -> None:
     """Cambia en su sitio la imagen y el texto de un mensaje ya enviado."""
-    from telegram import InputMediaDocument
+    from telegram import InputMediaDocument, InputMediaPhoto
 
     bot = Bot(token=bot_token)
     async with bot:
         with open(image_path, "rb") as f:
             await bot.edit_message_media(
                 chat_id=chat_id, message_id=message_id,
-                media=InputMediaDocument(f, filename=Path(image_path).name, caption=caption[:1024]),
+                media=(
+                    InputMediaPhoto(f, caption=caption[:1024]) if as_photo
+                    else InputMediaDocument(f, filename=Path(image_path).name, caption=caption[:1024])
+                ),
                 reply_markup=reply_markup,
             )
 
