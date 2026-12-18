@@ -53,6 +53,7 @@ from bot import (
     send_photo,
 )
 import channel_delivery
+from upscale import is_ai_upscaled, upscale_photo
 import offer_editor
 from filter_offers import Offer, filter_offers
 from renderer import render_offer
@@ -167,20 +168,24 @@ async def _fetch_offer_photo(offer: Offer, bot_token: str, photos_dir: Path) -> 
         except Exception:
             logger.exception("No se pudo descargar la foto de la oferta %s", offer.message_id)
 
-    # Ofertas de Amazon: foto oficial a tamaño original con la API de
-    # Amazon Afiliados (no la bloquea, a diferencia de abrir la ficha).
-    if photo_path is None and offer.affiliate_url and _API_CONFIG.get("worker"):
-        photo_path = await asyncio.to_thread(
-            fetch_amazon_api_photo, offer.affiliate_url, _API_CONFIG["worker"], _API_CONFIG["key"],
-            photos_dir / f"{offer.message_id}_amazon.jpg", _API_CONFIG.get("tag"),
-        )
-
     # Si el único "enlace" es la propia imagen del canal (con precio y
     # logos), no se usa entera: se pasa directamente al recorte de abajo.
     if photo_path is None and offer.source_url and offer.source_url != offer.preview_image_url:
         photo_path = await asyncio.to_thread(
             fetch_link_preview_photo, offer.source_url, photos_dir / f"{offer.message_id}.jpg"
         )
+
+    # Si no hay foto original grande (Amazon bloquea la ficha desde
+    # GitHub): foto oficial de la API de Amazon Afiliados (500 px) ampliada
+    # con inteligencia artificial (ver upscale.py).
+    if not photo_is_good(photo_path) and offer.affiliate_url and _API_CONFIG.get("worker"):
+        api_photo = await asyncio.to_thread(
+            fetch_amazon_api_photo, offer.affiliate_url, _API_CONFIG["worker"], _API_CONFIG["key"],
+            photos_dir / f"{offer.message_id}_amazon.jpg", _API_CONFIG.get("tag"),
+        )
+        if api_photo is not None:
+            bigger = await asyncio.to_thread(upscale_photo, api_photo)
+            photo_path = bigger or (photo_path or api_photo)
 
     # Respaldo: Amazon bloquea muchísimo desde GitHub Actions (503), así
     # que si no hay foto limpia se recorta la zona del producto de la
@@ -210,6 +215,9 @@ def photo_quality_note(photo_path: Optional[Path]) -> str:
     except Exception:
         return ""
     if side >= _GOOD_PHOTO_PX:
+        if is_ai_upscaled(photo_path):
+            return ("\n\n🪄 Foto oficial de Amazon ampliada con IA. Si no te gusta, "
+                    "respóndeme a esta oferta con otra foto y la cambio también en el canal.")
         return ""
     return (f"\n\n📷 Foto pequeña ({side}px): NO se publica en el canal de Muse hasta "
             "que me respondas a esta oferta con una foto mejor.")

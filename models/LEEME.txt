@@ -1,0 +1,4 @@
+realesr-general-x4v3.onnx: modelo Real-ESRGAN "general x4 v3" (xinntao/Real-ESRGAN,
+licencia BSD-3-Clause) exportado a ONNX. SHA256:
+AAA2B465D2258BDCC30D51076BC358DA00D1595D2FA05697979E782F97DE325A
+Se usa en upscale.py para ampliar las fotos oficiales de Amazon (500 px).
