@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334012,
+  "last_update_id": 83334013,
   "canal": {
     "enviadas": [
       238236,
@@ -30,7 +30,8 @@
       238282,
       238288,
       238292,
-      238298
+      238298,
+      238300
     ],
     "pendientes": [],
     "mensajes": {
@@ -54,13 +55,10 @@
       "238282": 81,
       "238288": 82,
       "238292": 83,
-      "238298": 84
+      "238298": 84,
+      "238300": 85
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/TFCiy",
-        "t": 1797663701.3890235
-      },
       {
         "url": "https://link.bytelix.com/UtVtz",
         "t": 1797665502.767779
@@ -84,6 +82,10 @@
       {
         "url": "https://link.bytelix.com/KBHrG",
         "t": 1797706822.6383286
+      },
+      {
+        "url": "https://link.bytelix.com/PGV1H",
+        "t": 1797707072.2864225
       }
     ],
     "documentos": {}
@@ -813,6 +815,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6518
+    },
+    "238300": {
+      "offer": {
+        "message_id": 238300,
+        "title": "STARBOX Animals Series 1 Mystery Blind Box Collectible de ZURU",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 8,99 €\n❌ Precio recomendado: 17,99€\n\n🔥 STARBOX (SAD BABY) Animals Series 1 Mystery Blind Box Collectible de ZURU | Apertura inmersiva, Figuras Vinyl Tamano Palma, 8 para coleccionar + 1 Super RARA (1-de-128), Capibara, Unicornio y mas\n\nENLACE --> https://link.bytelix.com/PGV1H\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "17,99€",
+        "final_price": "8,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/PGV1H",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/PGV1H",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/84396d267a52.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6519
     }
   }
 }
