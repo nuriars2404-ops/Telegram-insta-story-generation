@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334035,
+  "last_update_id": 83334036,
   "canal": {
     "enviadas": [
       238236,
@@ -40,7 +40,8 @@
       238310,
       238313,
       238317,
-      238318
+      238318,
+      238322
     ],
     "pendientes": [],
     "mensajes": {
@@ -74,7 +75,8 @@
       "238310": 91,
       "238313": 92,
       "238317": 93,
-      "238318": 94
+      "238318": 94,
+      "238322": 95
     },
     "urls": [
       {
@@ -136,6 +138,10 @@
       {
         "url": "https://link.bytelix.com/HnqOq",
         "t": 1797710688.8686843
+      },
+      {
+        "url": "https://link.bytelix.com/UrgXU",
+        "t": 1797711327.108636
       }
     ],
     "documentos": {}
@@ -1115,6 +1121,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6528
+    },
+    "238322": {
+      "offer": {
+        "message_id": 238322,
+        "title": "Zapatillas de Estar por Casa para Niñas Niños Invierno, Rosa",
+        "discount_percent": 57,
+        "text": "💸 DESCUENTO: 57%\n✅ Precio: 11,99 €\n❌ Precio recomendado: 27,99€\n\n🔥 Zapatillas de Estar por Casa para Niñas Niños Invierno Zapatillas Interior Casa Caliente Pantuflas Suave Algodón, Rosa, 36-37 EU (Fabricante: 37-38)\n\nENLACE --> https://link.bytelix.com/UrgXU\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "27,99€",
+        "final_price": "11,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/UrgXU",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/UrgXU",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/02fe1a998ba1.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6529
     }
   }
 }
