@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83333955,
+  "last_update_id": 83333957,
   "canal": {
     "enviadas": [
       238236,
@@ -24,7 +24,8 @@
       238245,
       238246,
       238247,
-      238252
+      238252,
+      238253
     ],
     "pendientes": [],
     "mensajes": {
@@ -42,69 +43,10 @@
       "238245": 74,
       "238246": 75,
       "238247": 77,
-      "238252": 78
+      "238252": 78,
+      "238253": 79
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/bI9rS",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3mGLf93",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/av8uK",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/YMgCr",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/2dH9o",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/6Na76",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/PoeVs",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/jvHmg",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/6hnOY",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/Myc1E",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.amazon/B00rcYWBD",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/1TjM4",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/HhrhJ",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/gIjz7",
-        "t": 1797622263.755589
-      },
-      {
-        "url": "https://link.bytelix.com/CizRD",
-        "t": 1797622263.755589
-      },
       {
         "url": "https://link.bytelix.com/iOzXd",
         "t": 1797626439.379671
@@ -120,6 +62,10 @@
       {
         "url": "https://link.bytelix.com/TFCiy",
         "t": 1797663701.3890235
+      },
+      {
+        "url": "https://link.bytelix.com/UtVtz",
+        "t": 1797665502.767779
       }
     ],
     "documentos": {}
@@ -699,6 +645,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6512
+    },
+    "238253": {
+      "offer": {
+        "message_id": 238253,
+        "title": "Ring Cámara exterior 2K, batería, Fácil instalación",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 49,99 €\n❌ PRECIO RECOMENDADO:: 99,99€\n\n🔥 Ring Cámara exterior 2K (Outdoor Camera 2K, última gen.) | con batería, Fácil instalación, Vídeo Retinal 2K de gran angular, Zoom de hasta 6 aumentos y visión nocturna\n\nENLACE --> https://link.bytelix.com/UtVtz\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "99,99€",
+        "final_price": "49,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/UtVtz",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/UtVtz",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/7aadc23ddfce.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6513
     }
   }
 }
