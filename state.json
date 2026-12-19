@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83333996,
+  "last_update_id": 83333997,
   "canal": {
     "enviadas": [
       238236,
@@ -27,7 +27,8 @@
       238252,
       238253,
       238256,
-      238282
+      238282,
+      238288
     ],
     "pendientes": [],
     "mensajes": {
@@ -48,7 +49,8 @@
       "238252": 78,
       "238253": 79,
       "238256": 80,
-      "238282": 81
+      "238282": 81,
+      "238288": 82
     },
     "urls": [
       {
@@ -66,6 +68,10 @@
       {
         "url": "https://link.bytelix.com/csuXu",
         "t": 1797687100.81298
+      },
+      {
+        "url": "https://link.bytelix.com/b5Nkl",
+        "t": 1797699721.6927822
       }
     ],
     "documentos": {}
@@ -720,6 +726,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6515
+    },
+    "238288": {
+      "offer": {
+        "message_id": 238288,
+        "title": "New Balance 480 Zapatillas de Gimnasio",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 50,00 €\n❌ PRECIO RECOMENDADO:: 100,00€\n\n🔥 New Balance 480 Zapatillas de Gimnasio\n\nENLACE --> https://link.bytelix.com/b5Nkl\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "100,00€",
+        "final_price": "50,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/b5Nkl",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/b5Nkl",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/6b4db287856e.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6516
     }
   }
 }
