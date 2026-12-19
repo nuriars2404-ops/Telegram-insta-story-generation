@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334019,
+  "last_update_id": 83334022,
   "canal": {
     "enviadas": [
       238236,
@@ -34,7 +34,9 @@
       238300,
       238301,
       238302,
-      238306
+      238306,
+      238308,
+      238309
     ],
     "pendientes": [],
     "mensajes": {
@@ -62,13 +64,11 @@
       "238300": 85,
       "238301": 86,
       "238302": 87,
-      "238306": 88
+      "238306": 88,
+      "238308": 89,
+      "238309": 90
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/UtVtz",
-        "t": 1797665502.767779
-      },
       {
         "url": "https://t.me/superchollazosysorteos/238256",
         "t": 1797670883.957729
@@ -104,6 +104,14 @@
       {
         "url": "https://link.bytelix.com/tK2MA",
         "t": 1797708489.7998998
+      },
+      {
+        "url": "https://link.bytelix.com/4rMKt",
+        "t": 1797708755.1919668
+      },
+      {
+        "url": "https://link.bytelix.com/dWbYN",
+        "t": 1797708770.708923
       }
     ],
     "documentos": {}
@@ -933,6 +941,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6522
+    },
+    "238308": {
+      "offer": {
+        "message_id": 238308,
+        "title": "OHO Sport Open‑Ear Smart Glasses, 12H Playtime, Music Playback",
+        "discount_percent": 73,
+        "text": "💸 DESCUENTO: 73%\n✅ Precio: 18,32 €\n❌ Antes: 66,95€\n\n🔥 OHO Sport Open‑Ear Smart Glasses, Impact‑Resistant Bluetooth Sunglasses | 12H Playtime, Hands‑Free Calling, Music Playback, Voice Control, Lightweight & All‑Day Comfort for Cycling, Hiking & Running\n\nENLACE --> https://link.bytelix.com/4rMKt\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "66,95€",
+        "final_price": "18,32 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/4rMKt",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/4rMKt",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/d02c359216a6.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6523
+    },
+    "238309": {
+      "offer": {
+        "message_id": 238309,
+        "title": "OhO Sunshine Gafas de sol Bluetooth, control de voz",
+        "discount_percent": 72,
+        "text": "💸 DESCUENTO: 72%\n✅ Precio: 15,47 €\n❌ Precio mediano 54,90€\n\n🔥 OhO Sunshine - Gafas de sol Bluetooth, control de voz, estilo de oreja abierta, gafas inteligentes para escuchar música y llamadas, volumen hacia arriba y hacia abajo, IP44, negro\n\nENLACE --> https://link.bytelix.com/dWbYN\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "54,90€",
+        "final_price": "15,47 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/dWbYN",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/dWbYN",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/1ce7fabcd537.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6524
     }
   }
 }
