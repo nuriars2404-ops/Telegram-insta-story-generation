@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334030,
+  "last_update_id": 83334031,
   "canal": {
     "enviadas": [
       238236,
@@ -38,7 +38,8 @@
       238308,
       238309,
       238310,
-      238313
+      238313,
+      238317
     ],
     "pendientes": [],
     "mensajes": {
@@ -70,7 +71,8 @@
       "238308": 89,
       "238309": 90,
       "238310": 91,
-      "238313": 92
+      "238313": 92,
+      "238317": 93
     },
     "urls": [
       {
@@ -124,6 +126,10 @@
       {
         "url": "https://link.bytelix.com/zwmDy",
         "t": 1797710354.2944171
+      },
+      {
+        "url": "https://link.bytelix.com/7ZvY4",
+        "t": 1797710626.286585
       }
     ],
     "documentos": {}
@@ -1053,6 +1059,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6526
+    },
+    "238317": {
+      "offer": {
+        "message_id": 238317,
+        "title": "Skechers Mujer Uno Shimmer Away zapatilla de deporte",
+        "discount_percent": 56,
+        "text": "💸 DESCUENTO: 56%\n✅ Precio: 39,70 €\n❌ Precio recomendado: 89,95€\n\n🔥 Skechers Mujer Uno Shimmer Away zapatilla de deporte, Black Durabuck, 39 EU\n\nENLACE --> https://link.bytelix.com/7ZvY4\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "89,95€",
+        "final_price": "39,70 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/7ZvY4",
+        "size": "39",
+        "affiliate_url": "https://link.bytelix.com/7ZvY4",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/b4ca5c5d52ca.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6527
     }
   }
 }
