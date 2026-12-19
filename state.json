@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83333990,
+  "last_update_id": 83333991,
   "canal": {
     "enviadas": [
       238236,
@@ -26,7 +26,8 @@
       238247,
       238252,
       238253,
-      238256
+      238256,
+      238282
     ],
     "pendientes": [],
     "mensajes": {
@@ -46,13 +47,10 @@
       "238247": 77,
       "238252": 78,
       "238253": 79,
-      "238256": 80
+      "238256": 80,
+      "238282": 81
     },
     "urls": [
-      {
-        "url": "https://t.me/superchollazosysorteos/238247",
-        "t": 1797636934.419442
-      },
       {
         "url": "https://link.bytelix.com/TFCiy",
         "t": 1797663701.3890235
@@ -64,6 +62,10 @@
       {
         "url": "https://t.me/superchollazosysorteos/238256",
         "t": 1797670883.957729
+      },
+      {
+        "url": "https://link.bytelix.com/csuXu",
+        "t": 1797687100.81298
       }
     ],
     "documentos": {}
@@ -693,6 +695,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6514
+    },
+    "238282": {
+      "offer": {
+        "message_id": 238282,
+        "title": "Ring Intercom Audio, Transmisión de audio, Fácil instalación",
+        "discount_percent": 63,
+        "text": "💸 DESCUENTO: 63%\n✅ Precio: 29,99 €\n❌ PRECIO RECOMENDADO:: 79,99€\n\n🔥 Ring Intercom Audio | Haz que tu interfono sea más inteligente, Transmisión de audio, llaves virtuales y acceso a distancia, Fácil instalación\n\nENLACE --> https://link.bytelix.com/csuXu\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "79,99€",
+        "final_price": "29,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/csuXu",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/csuXu",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/1e844c43c9ac.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6515
     }
   }
 }
