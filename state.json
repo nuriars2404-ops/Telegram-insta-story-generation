@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334004,
+  "last_update_id": 83334005,
   "canal": {
     "enviadas": [
       238236,
@@ -28,7 +28,8 @@
       238253,
       238256,
       238282,
-      238288
+      238288,
+      238292
     ],
     "pendientes": [],
     "mensajes": {
@@ -50,7 +51,8 @@
       "238253": 79,
       "238256": 80,
       "238282": 81,
-      "238288": 82
+      "238288": 82,
+      "238292": 83
     },
     "urls": [
       {
@@ -72,6 +74,10 @@
       {
         "url": "https://link.bytelix.com/b5Nkl",
         "t": 1797699721.6927822
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3JiYqb3",
+        "t": 1797704701.2097101
       }
     ],
     "documentos": {}
@@ -751,6 +757,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6516
+    },
+    "238292": {
+      "offer": {
+        "message_id": 238292,
+        "title": "LONCHAS DE JAMON CURADO GRAN RESERVA ESPUÑA 1K + QUESO",
+        "discount_percent": 22,
+        "text": "💸 DESCUENTO: 11% + CÓDIGO\n✅ Precio: 14,03 €\n❌ Antes: 17,99€\n🍀 Código: MES02\n\n🔥 LONCHAS DE JAMON CURADO GRAN RESERVA ESPUÑA 1K + QUESO DE REGALO\n\nENLACE --> https://s.click.aliexpress.com/e/_c3JiYqb3",
+        "original_price": "17,99€",
+        "final_price": "14,03 €",
+        "photo_file_id": null,
+        "coupon_code": "MES02",
+        "source_url": "https://s.click.aliexpress.com/e/_c3JiYqb3",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3JiYqb3",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/d7eea47cce2d.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6517
     }
   }
 }
