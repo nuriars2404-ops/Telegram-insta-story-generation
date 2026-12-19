@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334010,
+  "last_update_id": 83334011,
   "canal": {
     "enviadas": [
       238236,
@@ -29,7 +29,8 @@
       238256,
       238282,
       238288,
-      238292
+      238292,
+      238298
     ],
     "pendientes": [],
     "mensajes": {
@@ -52,7 +53,8 @@
       "238256": 80,
       "238282": 81,
       "238288": 82,
-      "238292": 83
+      "238292": 83,
+      "238298": 84
     },
     "urls": [
       {
@@ -78,6 +80,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3JiYqb3",
         "t": 1797704701.2097101
+      },
+      {
+        "url": "https://link.bytelix.com/KBHrG",
+        "t": 1797706822.6383286
       }
     ],
     "documentos": {}
@@ -782,6 +788,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6517
+    },
+    "238298": {
+      "offer": {
+        "message_id": 238298,
+        "title": "Orbegozo KT 5002 Hervidor de Agua Eléctrico, 1 Litro",
+        "discount_percent": 62,
+        "text": "💸 DESCUENTO: 62%\n✅ Precio: 5,52 €\n❌ Precio recomendado: 14,50€\n\n🔥 Orbegozo KT 5002 Hervidor de Agua Eléctrico, 1 Litro, 750-900 W | Libre de BPA, jarra extraíble, filtro en la tapa, protección contra sobrecalentamiento, resistencia sumergida, blanco\n\nENLACE --> https://link.bytelix.com/KBHrG\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "14,50€",
+        "final_price": "5,52 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/KBHrG",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/KBHrG",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/40c12bc5841b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6518
     }
   }
 }
