@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334022,
+  "last_update_id": 83334023,
   "canal": {
     "enviadas": [
       238236,
@@ -36,7 +36,8 @@
       238302,
       238306,
       238308,
-      238309
+      238309,
+      238310
     ],
     "pendientes": [],
     "mensajes": {
@@ -66,7 +67,8 @@
       "238302": 87,
       "238306": 88,
       "238308": 89,
-      "238309": 90
+      "238309": 90,
+      "238310": 91
     },
     "urls": [
       {
@@ -112,6 +114,10 @@
       {
         "url": "https://link.bytelix.com/dWbYN",
         "t": 1797708770.708923
+      },
+      {
+        "url": "https://link.bytelix.com/AQUIj",
+        "t": 1797708853.9983714
       }
     ],
     "documentos": {}
@@ -991,6 +997,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6524
+    },
+    "238310": {
+      "offer": {
+        "message_id": 238310,
+        "title": "Monster High Clawdeen Wolf Muñeca con Cachorro Lobo",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 16,69 €\n❌ Precio recomendado: 34,99€\n\n🔥 Monster High Clawdeen Wolf Muñeca con Cachorro Lobo | Hombre Lobo en Chaqueta Morada y Falda Peluda con Mascota Luna y 7 Accesorios como Libro, Croissant y Bolso, JHK30\n\nENLACE --> https://link.bytelix.com/AQUIj\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "34,99€",
+        "final_price": "16,69 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/AQUIj",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/AQUIj",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/e3310b0411a7.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6525
     }
   }
 }
