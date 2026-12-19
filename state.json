@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334014,
+  "last_update_id": 83334015,
   "canal": {
     "enviadas": [
       238236,
@@ -32,7 +32,8 @@
       238292,
       238298,
       238300,
-      238301
+      238301,
+      238302
     ],
     "pendientes": [],
     "mensajes": {
@@ -58,7 +59,8 @@
       "238292": 83,
       "238298": 84,
       "238300": 85,
-      "238301": 86
+      "238301": 86,
+      "238302": 87
     },
     "urls": [
       {
@@ -92,6 +94,10 @@
       {
         "url": "https://link.bytelix.com/7gZmS",
         "t": 1797707403.5558684
+      },
+      {
+        "url": "https://link.bytelix.com/J3q3c",
+        "t": 1797707505.8284883
       }
     ],
     "documentos": {}
@@ -871,6 +877,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6520
+    },
+    "238302": {
+      "offer": {
+        "message_id": 238302,
+        "title": "Rolife Nanci Bear Colorful Chocolate Cute Bears Blind Box",
+        "discount_percent": 56,
+        "text": "💸 DESCUENTO: 56%\n✅ Precio: 11,80 €\n❌ Precio recomendado: 26,99€\n\n🔥 Rolife Nanci Bear Colorful Chocolate Cute Bears Blind Box Peluche | Osito de peluche precioso en tono de chocolate para abrazar y decorar, un regalo encantador para niñas y coleccionistas.\n\nENLACE --> https://link.bytelix.com/J3q3c\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "26,99€",
+        "final_price": "11,80 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/J3q3c",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/J3q3c",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/fba941f015fa.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6521
     }
   }
 }
