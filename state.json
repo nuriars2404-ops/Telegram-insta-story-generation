@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334031,
+  "last_update_id": 83334032,
   "canal": {
     "enviadas": [
       238236,
@@ -39,7 +39,8 @@
       238309,
       238310,
       238313,
-      238317
+      238317,
+      238318
     ],
     "pendientes": [],
     "mensajes": {
@@ -72,7 +73,8 @@
       "238309": 90,
       "238310": 91,
       "238313": 92,
-      "238317": 93
+      "238317": 93,
+      "238318": 94
     },
     "urls": [
       {
@@ -130,6 +132,10 @@
       {
         "url": "https://link.bytelix.com/7ZvY4",
         "t": 1797710626.286585
+      },
+      {
+        "url": "https://link.bytelix.com/HnqOq",
+        "t": 1797710688.8686843
       }
     ],
     "documentos": {}
@@ -1084,6 +1090,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6527
+    },
+    "238318": {
+      "offer": {
+        "message_id": 238318,
+        "title": "Helly Hansen Hombres Chaqueta Dubliner, Azul Marino",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 63,91 €\n❌ Precio recomendado: 135,00€\n\n🔥 Helly Hansen Hombres Chaqueta Dubliner, Azul Marino, L\n\nENLACE --> https://link.bytelix.com/HnqOq\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "135,00€",
+        "final_price": "63,91 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/HnqOq",
+        "size": "L",
+        "affiliate_url": "https://link.bytelix.com/HnqOq",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/a103d1b4db5c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6528
     }
   }
 }
