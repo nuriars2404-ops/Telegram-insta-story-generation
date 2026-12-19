@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83333954,
+  "last_update_id": 83333955,
   "canal": {
     "enviadas": [
       238236,
@@ -23,7 +23,8 @@
       238235,
       238245,
       238246,
-      238247
+      238247,
+      238252
     ],
     "pendientes": [],
     "mensajes": {
@@ -40,7 +41,8 @@
       "238235": 71,
       "238245": 74,
       "238246": 75,
-      "238247": 77
+      "238247": 77,
+      "238252": 78
     },
     "urls": [
       {
@@ -114,6 +116,10 @@
       {
         "url": "https://t.me/superchollazosysorteos/238247",
         "t": 1797636934.419442
+      },
+      {
+        "url": "https://link.bytelix.com/TFCiy",
+        "t": 1797663701.3890235
       }
     ],
     "documentos": {}
@@ -668,6 +674,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6510
+    },
+    "238252": {
+      "offer": {
+        "message_id": 238252,
+        "title": "Suonie Plata Amor Corazón 26 Letra Inicial Alfabeto A-Z",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 5,92 €\n❌ PRECIO RECOMENDADO:: 11,99€\n\n🔥 Suonie Plata Amor Corazón 26 Letra Inicial Alfabeto A-Z Pulsera Joyería Regalo Ajustable Para Hija Hijo Hermanas Amigos Madre Colega Amante Cumpleaños Navidad (L)\n\nENLACE --> https://link.bytelix.com/TFCiy\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "11,99€",
+        "final_price": "5,92 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/TFCiy",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/TFCiy",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/19/0f3fdb96efdf.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6512
     }
   }
 }
