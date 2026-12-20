@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334090,
+  "last_update_id": 83334091,
   "canal": {
     "enviadas": [
       238236,
@@ -48,7 +48,8 @@
       238347,
       238351,
       238357,
-      238371
+      238371,
+      238372
     ],
     "pendientes": [],
     "mensajes": {
@@ -90,7 +91,8 @@
       "238347": 99,
       "238351": 100,
       "238357": 101,
-      "238371": 102
+      "238371": 102,
+      "238372": 103
     },
     "urls": [
       {
@@ -116,6 +118,10 @@
       {
         "url": "https://link.bytelix.com/f9hBS",
         "t": 1797769330.952586
+      },
+      {
+        "url": "https://link.bytelix.com/89Jvh",
+        "t": 1797769370.5630908
       }
     ],
     "documentos": {}
@@ -1295,6 +1301,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6536
+    },
+    "238372": {
+      "offer": {
+        "message_id": 238372,
+        "title": "POP Funko Animation, Netflix Netflix KPOP Demon Hunters, Mira",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 8,00 €\n❌ Precio recomendado: 16,00€\n\n🔥 POP Funko Animation: Netflix Netflix KPOP Demon Hunters - Mira | Merchandising Oficial - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños\n\nENLACE --> https://link.bytelix.com/89Jvh\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "16,00€",
+        "final_price": "8,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/89Jvh",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/89Jvh",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/20/1d3bd45025d9.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6537
     }
   }
 }
