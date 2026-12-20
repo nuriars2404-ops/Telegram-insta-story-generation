@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334069,
+  "last_update_id": 83334070,
   "canal": {
     "enviadas": [
       238236,
@@ -45,7 +45,8 @@
       238332,
       238341,
       238344,
-      238347
+      238347,
+      238351
     ],
     "pendientes": [],
     "mensajes": {
@@ -84,7 +85,8 @@
       "238332": 96,
       "238341": 97,
       "238344": 98,
-      "238347": 99
+      "238347": 99,
+      "238351": 100
     },
     "urls": [
       {
@@ -98,6 +100,10 @@
       {
         "url": "https://link.bytelix.com/960Lk",
         "t": 1797763914.6945615
+      },
+      {
+        "url": "https://link.bytelix.com/bvTFQ",
+        "t": 1797764751.8057866
       }
     ],
     "documentos": {}
@@ -1202,6 +1208,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6533
+    },
+    "238351": {
+      "offer": {
+        "message_id": 238351,
+        "title": "Auriculares HUAWEI FreeBuds SE 5 MAX, Blanco, 80h Batería",
+        "discount_percent": 54,
+        "text": "💸 DESCUENTO: 41% + CÓDIGO 10€\n✅ Precio: 36,49 €\n❌ Precio recomendado: 79,00€\n🍀 Código: HUAWEIFB10\n\n🔥 HUAWEI FreeBuds SE 5 MAX, Blanco, Auriculares Cancelación Ruido,80h Batería | IP55, In-Ear Auriculares Inalámbricos Bluetooth, 52dB ANC, Hi-Res, Cross-OS y Dual Conexión, Llamada Clara, Carga Rápida\n\nENLACE --> https://link.bytelix.com/bvTFQ\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "79,00€",
+        "final_price": "36,49 €",
+        "photo_file_id": null,
+        "coupon_code": "HUAWEIFB10",
+        "source_url": "https://link.bytelix.com/bvTFQ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/bvTFQ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/20/f0409fb35994.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6534
     }
   }
 }
