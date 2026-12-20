@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334089,
+  "last_update_id": 83334090,
   "canal": {
     "enviadas": [
       238236,
@@ -47,7 +47,8 @@
       238344,
       238347,
       238351,
-      238357
+      238357,
+      238371
     ],
     "pendientes": [],
     "mensajes": {
@@ -88,7 +89,8 @@
       "238344": 98,
       "238347": 99,
       "238351": 100,
-      "238357": 101
+      "238357": 101,
+      "238371": 102
     },
     "urls": [
       {
@@ -110,6 +112,10 @@
       {
         "url": "https://link.bytelix.com/3RlRp",
         "t": 1797766306.179932
+      },
+      {
+        "url": "https://link.bytelix.com/f9hBS",
+        "t": 1797769330.952586
       }
     ],
     "documentos": {}
@@ -1264,6 +1270,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6535
+    },
+    "238371": {
+      "offer": {
+        "message_id": 238371,
+        "title": "Juego Bizak Las Guerreras KPOP Prueba o Verdad, Retos, +8 Años",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 14,67 €\n❌ Precio recomendado: 29,98€\n\n🔥 Bizak Las Guerreras KPOP Prueba o Verdad, Juego de Mesa Inspirado en el Fenómeno K-Pop Demon Hunters, Retos, Preguntas y Pruebas para Fiestas con Amigas, +8 Años (64013153)\n\nENLACE --> https://link.bytelix.com/f9hBS\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "29,98€",
+        "final_price": "14,67 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/f9hBS",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/f9hBS",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/20/c29f0b6c6afd.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6536
     }
   }
 }
