@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334075,
+  "last_update_id": 83334076,
   "canal": {
     "enviadas": [
       238236,
@@ -46,7 +46,8 @@
       238341,
       238344,
       238347,
-      238351
+      238351,
+      238357
     ],
     "pendientes": [],
     "mensajes": {
@@ -86,7 +87,8 @@
       "238341": 97,
       "238344": 98,
       "238347": 99,
-      "238351": 100
+      "238351": 100,
+      "238357": 101
     },
     "urls": [
       {
@@ -104,6 +106,10 @@
       {
         "url": "https://link.bytelix.com/bvTFQ",
         "t": 1797764751.8057866
+      },
+      {
+        "url": "https://link.bytelix.com/3RlRp",
+        "t": 1797766306.179932
       }
     ],
     "documentos": {}
@@ -1233,6 +1239,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6534
+    },
+    "238357": {
+      "offer": {
+        "message_id": 238357,
+        "title": "M6082-00",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 40,09 €\n❌ EL PRECIO MÁS BAJO DE LOS ÚLTIMOS 30 DÍAS:: 85,45€\n\n🔥 M6082-00\n\nENLACE --> https://link.bytelix.com/3RlRp\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": null,
+        "final_price": "40,09 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/3RlRp",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/3RlRp",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/20/cd9af7d40018.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6535
     }
   }
 }
