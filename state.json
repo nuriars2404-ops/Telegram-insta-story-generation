@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334091,
+  "last_update_id": 83334092,
   "canal": {
     "enviadas": [
       238236,
@@ -49,7 +49,8 @@
       238351,
       238357,
       238371,
-      238372
+      238372,
+      238373
     ],
     "pendientes": [],
     "mensajes": {
@@ -92,7 +93,8 @@
       "238351": 100,
       "238357": 101,
       "238371": 102,
-      "238372": 103
+      "238372": 103,
+      "238373": 104
     },
     "urls": [
       {
@@ -122,6 +124,10 @@
       {
         "url": "https://link.bytelix.com/89Jvh",
         "t": 1797769370.5630908
+      },
+      {
+        "url": "https://link.bytelix.com/l2ir2",
+        "t": 1797769402.16618
       }
     ],
     "documentos": {}
@@ -1326,6 +1332,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6537
+    },
+    "238373": {
+      "offer": {
+        "message_id": 238373,
+        "title": "POP Funko Animation, Netflix Netflix KPOP Demon Hunters, Zoey",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 8,00 €\n❌ Precio recomendado: 16,00€\n\n🔥 POP Funko Animation: Netflix Netflix KPOP Demon Hunters - Zoey | Merchandising Oficial - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños\n\nENLACE --> https://link.bytelix.com/l2ir2\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "16,00€",
+        "final_price": "8,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/l2ir2",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/l2ir2",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/20/b2df4c7af08f.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6538
     }
   }
 }
