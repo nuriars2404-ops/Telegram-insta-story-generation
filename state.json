@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334104,
+  "last_update_id": 83334105,
   "canal": {
     "enviadas": [
       238236,
@@ -50,7 +50,8 @@
       238357,
       238371,
       238372,
-      238373
+      238373,
+      238386
     ],
     "pendientes": [],
     "mensajes": {
@@ -94,7 +95,8 @@
       "238357": 101,
       "238371": 102,
       "238372": 103,
-      "238373": 104
+      "238373": 104,
+      "238386": 105
     },
     "urls": [
       {
@@ -128,6 +130,10 @@
       {
         "url": "https://link.bytelix.com/l2ir2",
         "t": 1797769402.16618
+      },
+      {
+        "url": "https://link.bytelix.com/yUGRc",
+        "t": 1797775312.867823
       }
     ],
     "documentos": {}
@@ -1357,6 +1363,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6538
+    },
+    "238386": {
+      "offer": {
+        "message_id": 238386,
+        "title": "OPPO AIRVOOC Cargador Magnético 2 de 50W, Tec frío",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 59,99 €\n❌ PRECIO MEDIANO:: 129,00€\n\n🔥 OPPO AIRVOOC Cargador Magnético 2 de 50W, Qi2.2, Tec frío, Giratorio 360° | Carga magnética AIRVOOC 50W, gestión térmica multinivel Tec, 3 Modos conmutables, Soporte Giratorio 360°, Compatible Qi2.2\n\nENLACE --> https://link.bytelix.com/yUGRc\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "129,00€",
+        "final_price": "59,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/yUGRc",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/yUGRc",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/20/daeb7ad2c24a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6539
     }
   }
 }
