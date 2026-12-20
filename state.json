@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334058,
+  "last_update_id": 83334060,
   "canal": {
     "enviadas": [
       238236,
@@ -42,7 +42,8 @@
       238317,
       238318,
       238322,
-      238332
+      238332,
+      238341
     ],
     "pendientes": [],
     "mensajes": {
@@ -78,72 +79,17 @@
       "238317": 93,
       "238318": 94,
       "238322": 95,
-      "238332": 96
+      "238332": 96,
+      "238341": 97
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/csuXu",
-        "t": 1797687100.81298
-      },
-      {
-        "url": "https://link.bytelix.com/b5Nkl",
-        "t": 1797699721.6927822
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3JiYqb3",
-        "t": 1797704701.2097101
-      },
-      {
-        "url": "https://link.bytelix.com/KBHrG",
-        "t": 1797706822.6383286
-      },
-      {
-        "url": "https://link.bytelix.com/PGV1H",
-        "t": 1797707072.2864225
-      },
-      {
-        "url": "https://link.bytelix.com/7gZmS",
-        "t": 1797707403.5558684
-      },
-      {
-        "url": "https://link.bytelix.com/J3q3c",
-        "t": 1797707505.8284883
-      },
-      {
-        "url": "https://link.bytelix.com/tK2MA",
-        "t": 1797708489.7998998
-      },
-      {
-        "url": "https://link.bytelix.com/4rMKt",
-        "t": 1797708755.1919668
-      },
-      {
-        "url": "https://link.bytelix.com/dWbYN",
-        "t": 1797708770.708923
-      },
-      {
-        "url": "https://link.bytelix.com/AQUIj",
-        "t": 1797708853.9983714
-      },
-      {
-        "url": "https://link.bytelix.com/zwmDy",
-        "t": 1797710354.2944171
-      },
-      {
-        "url": "https://link.bytelix.com/7ZvY4",
-        "t": 1797710626.286585
-      },
-      {
-        "url": "https://link.bytelix.com/HnqOq",
-        "t": 1797710688.8686843
-      },
-      {
-        "url": "https://link.bytelix.com/UrgXU",
-        "t": 1797711327.108636
-      },
-      {
         "url": "https://t.me/superchollazosysorteos/238332",
         "t": 1797714088.7288795
+      },
+      {
+        "url": "https://t.me/superchollazosysorteos/238341",
+        "t": 1797757245.380148
       }
     ],
     "documentos": {}
@@ -1173,6 +1119,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6530
+    },
+    "238341": {
+      "offer": {
+        "message_id": 238341,
+        "title": "Sorteo especial Navidad: tele de 65\"",
+        "discount_percent": 0,
+        "text": "SORTEO ESPECIAL NAVIDAD\n\nY es que la Navidad es mejor con superchollazosysorteos!\n\n¿Quieres ganar una tele de 65\"? \n\nPueeees... vamos con un nuevo sorteo en Telegram!!! \n\n\nÚnete a nuestros 5 canales principales para poder participar y a nuestro nuevo Instagram\n\nhttps://www.instagram.com/superchollazos_y_sorteos\n\nComparte este sorteo con tus contactos, POR CADA AMIGO INVITADO UNA PARTICIPACIÓN EXTRA, A MÁS COMPARTES MÁS POSIBILIDADES DE RESULTAR GANADOR 😊\n\nIMPORTANTE: para poder participar necesitáis tener un nombre de usuario o alias en Telegram (ajustes -> nombre de usuario)\n\n⏰ Finaliza el 27 de Diciembre a las 22:00",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "size": null,
+        "affiliate_url": "https://t.me/superchollazosysorteos/238341",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "promo_label": "SORTEO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6531
     }
   }
 }
