@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334065,
+  "last_update_id": 83334066,
   "canal": {
     "enviadas": [
       238236,
@@ -44,7 +44,8 @@
       238322,
       238332,
       238341,
-      238344
+      238344,
+      238347
     ],
     "pendientes": [],
     "mensajes": {
@@ -82,7 +83,8 @@
       "238322": 95,
       "238332": 96,
       "238341": 97,
-      "238344": 98
+      "238344": 98,
+      "238347": 99
     },
     "urls": [
       {
@@ -92,6 +94,10 @@
       {
         "url": "https://link.amazon/A0grlYfVn",
         "t": 1797760062.1428127
+      },
+      {
+        "url": "https://link.bytelix.com/960Lk",
+        "t": 1797763914.6945615
       }
     ],
     "documentos": {}
@@ -1171,6 +1177,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6532
+    },
+    "238347": {
+      "offer": {
+        "message_id": 238347,
+        "title": "EA SPORTS FC 27, Edición Estándar PlayStation 5, Disco fisico",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 39,90 €\n❌ Precio recomendado: 79,99€\n\n🔥 EA SPORTS FC 27 - Edición Estándar PlayStation 5| Disco fisico | Videojuegos | Castellano\n\nENLACE --> https://link.bytelix.com/960Lk\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "79,99€",
+        "final_price": "39,90 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/960Lk",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/960Lk",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/20/2a148669012c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6533
     }
   }
 }
