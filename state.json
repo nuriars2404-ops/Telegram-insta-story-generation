@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334259,
+  "last_update_id": 83334261,
   "canal": {
     "enviadas": [
       238236,
@@ -77,7 +77,8 @@
       238506,
       238507,
       238512,
-      238515
+      238515,
+      238522
     ],
     "pendientes": [],
     "mensajes": {
@@ -148,7 +149,8 @@
       "238506": 129,
       "238507": 130,
       "238512": 131,
-      "238515": 132
+      "238515": 132,
+      "238522": 133
     },
     "urls": [
       {
@@ -250,6 +252,10 @@
       {
         "url": "https://link.bytelix.com/zr9NJ",
         "t": 1797874643.4779348
+      },
+      {
+        "url": "https://link.bytelix.com/cvMD1",
+        "t": 1797875745.3235962
       }
     ],
     "documentos": {}
@@ -2179,6 +2185,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6575
+    },
+    "238522": {
+      "offer": {
+        "message_id": 238522,
+        "title": "Barbie Muñeca y accesorios Party Unboxed, serie Fiesta Glam",
+        "discount_percent": 63,
+        "text": "💸 DESCUENTO: 63%\n✅ Precio: 9,99 €\n❌ Precio recomendado: 26,99€\n\n🔥 Barbie Muñeca y accesorios Party Unboxed, serie Fiesta Glam | con 10 sorpresas, incluida muñeca roja con purpurina y cambio de color\n\nENLACE --> https://link.bytelix.com/cvMD1\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "26,99€",
+        "final_price": "9,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/cvMD1",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/cvMD1",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/3333cb89483b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6576
     }
   }
 }
