@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334172,
+  "last_update_id": 83334173,
   "canal": {
     "enviadas": [
       238236,
@@ -61,7 +61,8 @@
       238417,
       238420,
       238423,
-      238428
+      238428,
+      238440
     ],
     "pendientes": [],
     "mensajes": {
@@ -116,7 +117,8 @@
       "238417": 112,
       "238420": 114,
       "238423": 115,
-      "238428": 116
+      "238428": 116,
+      "238440": 117
     },
     "urls": [
       {
@@ -154,6 +156,10 @@
       {
         "url": "https://link.bytelix.com/HCucg",
         "t": 1797853323.7215273
+      },
+      {
+        "url": "https://link.bytelix.com/l4Zn2",
+        "t": 1797854444.1952758
       }
     ],
     "documentos": {}
@@ -1683,6 +1689,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6560
+    },
+    "238440": {
+      "offer": {
+        "message_id": 238440,
+        "title": "Got2b Glued Blasting Freeze, Fijación Ultrafuerte",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55% + CR\n✅ Precio: 3,24 €\n❌ Precio recomendado: 7,22€\n\n🔥 Got2b Glued Blasting Freeze, Laca Pelo de Fijación Extrema hasta 72h, 300ml | Fijación Ultrafuerte, Fija hasta el Próximo Lavado, Para Peinados Fuertes, No Deja Residuos, Fácil de Aplicar\n\nENLACE --> https://link.bytelix.com/l4Zn2\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "7,22€",
+        "final_price": "3,24 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/l4Zn2",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/l4Zn2",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/25d9f14d825a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6561
     }
   }
 }
