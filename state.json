@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334180,
+  "last_update_id": 83334181,
   "canal": {
     "enviadas": [
       238236,
@@ -62,7 +62,8 @@
       238420,
       238423,
       238428,
-      238440
+      238440,
+      238448
     ],
     "pendientes": [],
     "mensajes": {
@@ -118,7 +119,8 @@
       "238420": 114,
       "238423": 115,
       "238428": 116,
-      "238440": 117
+      "238440": 117,
+      "238448": 118
     },
     "urls": [
       {
@@ -160,6 +162,10 @@
       {
         "url": "https://link.bytelix.com/l4Zn2",
         "t": 1797854444.1952758
+      },
+      {
+        "url": "https://link.bytelix.com/hqJNv",
+        "t": 1797855361.6957932
       }
     ],
     "documentos": {}
@@ -1714,6 +1720,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6561
+    },
+    "238448": {
+      "offer": {
+        "message_id": 238448,
+        "title": "Pack Dove Men +Care Advanced Desodorante Roll-On Invisible Dry",
+        "discount_percent": 54,
+        "text": "💸 DESCUENTO: 54% + CR\n✅ Precio: 6,93 €\n❌ Precio mediano: 14,94€\n\n🔥 Dove Men +Care Advanced Desodorante Roll-On Invisible Dry Protección 72 horas Antitranspirante, 50 ml, pack de 6 Unidades\n\nENLACE --> https://link.bytelix.com/hqJNv\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "14,94€",
+        "final_price": "6,93 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/hqJNv",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/hqJNv",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/eb472aadf84f.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6562
     }
   }
 }
