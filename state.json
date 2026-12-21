@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334147,
+  "last_update_id": 83334149,
   "canal": {
     "enviadas": [
       238236,
@@ -108,7 +108,7 @@
       "238409": 107,
       "238413": 108,
       "238414": 109,
-      "238415": 110,
+      "238415": 113,
       "238416": 111,
       "238417": 112
     },
@@ -1491,31 +1491,6 @@
       "foto_manual": null,
       "msg_privado": 6543
     },
-    "238415": {
-      "offer": {
-        "message_id": 238415,
-        "title": "ONLY Coat ONLSEDONA Coat Dark Grey Melange XL Dark Grey, Midi",
-        "discount_percent": 57,
-        "text": "💸 DESCUENTO: 57%\n✅ Precio: 23,80 €\n❌ PRECIO RECOMENDADO:: 54,99€\n\n🔥 ONLY Coat ONLSEDONA Coat Dark Grey Melange XL Dark Grey Melange XL | Manga larga, Midi, Casual, Proceso normal a una temperatura máxima de 30°C\n\nENLACE --> https://link.bytelix.com/KcybT\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
-        "original_price": "54,99€",
-        "final_price": "23,80 €",
-        "photo_file_id": null,
-        "coupon_code": null,
-        "source_url": "https://link.bytelix.com/KcybT",
-        "size": null,
-        "affiliate_url": "https://link.bytelix.com/KcybT",
-        "is_second_unit": false,
-        "personal_note": null,
-        "is_customer_review": false,
-        "review_quote": null,
-        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/59d2b7819c38.jpg",
-        "promo_label": null,
-        "review_kind": null
-      },
-      "has_photo": true,
-      "foto_manual": null,
-      "msg_privado": 6544
-    },
     "238416": {
       "offer": {
         "message_id": 238416,
@@ -1565,6 +1540,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6551
+    },
+    "238415": {
+      "offer": {
+        "message_id": 238415,
+        "title": "ONLY Coat ONLSEDONA Coat Dark Grey Melange XL Dark Grey, Midi",
+        "discount_percent": 57,
+        "text": "💸 DESCUENTO: 57%\n✅ Precio: 23,80 €\n❌ PRECIO RECOMENDADO:: 54,99€\n\n🔥 ONLY Coat ONLSEDONA Coat Dark Grey Melange XL Dark Grey Melange XL | Manga larga, Midi, Casual, Proceso normal a una temperatura máxima de 30°C\n\nENLACE --> https://link.bytelix.com/KcybT\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "54,99€",
+        "final_price": "23,80 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/KcybT",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/KcybT",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/59d2b7819c38.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": "AgACAgQAAxkBAAIZmWspCYTYZ3wBwdLRYg-b7tSAy8_lAAJIEmsb_bhIUT3brvEP80DpAQADAgADeQADPQQ",
+      "msg_privado": 6544
     }
   }
 }
