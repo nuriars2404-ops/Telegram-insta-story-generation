@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334228,
+  "last_update_id": 83334230,
   "canal": {
     "enviadas": [
       238236,
@@ -71,7 +71,8 @@
       238480,
       238482,
       238485,
-      238490
+      238490,
+      238494
     ],
     "pendientes": [],
     "mensajes": {
@@ -136,7 +137,8 @@
       "238480": 123,
       "238482": 124,
       "238485": 125,
-      "238490": 126
+      "238490": 126,
+      "238494": 127
     },
     "urls": [
       {
@@ -214,6 +216,10 @@
       {
         "url": "https://link.bytelix.com/Jd0oy",
         "t": 1797860725.5760264
+      },
+      {
+        "url": "https://link.bytelix.com/QU5oR",
+        "t": 1797861696.7404613
       }
     ],
     "documentos": {}
@@ -1993,6 +1999,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6570
+    },
+    "238494": {
+      "offer": {
+        "message_id": 238494,
+        "title": "Perfume Elizabeth Taylor White Diamonds, Spray, Aroma Floral",
+        "discount_percent": 68,
+        "text": "💸 DESCUENTO: 68%\n✅ Precio: 18,67 €\n❌ PRECIO RECOMENDADO:: 58,31€\n\n🔥 Elizabeth Taylor - White Diamonds, Eau de Toilette para Mujer, en Spray, Aroma Floral, Perfume Rico y Lujoso, a base de Notas Vivificantes - 50 ml\n\nENLACE --> https://link.bytelix.com/QU5oR\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "58,31€",
+        "final_price": "18,67 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/QU5oR",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/QU5oR",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/dd739f1fa057.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": null
     }
   }
 }
