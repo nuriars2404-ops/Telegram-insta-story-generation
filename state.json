@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334187,
+  "last_update_id": 83334188,
   "canal": {
     "enviadas": [
       238236,
@@ -63,7 +63,8 @@
       238423,
       238428,
       238440,
-      238448
+      238448,
+      238454
     ],
     "pendientes": [],
     "mensajes": {
@@ -120,7 +121,8 @@
       "238423": 115,
       "238428": 116,
       "238440": 117,
-      "238448": 118
+      "238448": 118,
+      "238454": 119
     },
     "urls": [
       {
@@ -166,6 +168,10 @@
       {
         "url": "https://link.bytelix.com/hqJNv",
         "t": 1797855361.6957932
+      },
+      {
+        "url": "https://link.bytelix.com/YgEGj",
+        "t": 1797856229.9235
       }
     ],
     "documentos": {}
@@ -1745,6 +1751,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6562
+    },
+    "238454": {
+      "offer": {
+        "message_id": 238454,
+        "title": "Dove Advanced Care Aerosol Pepino 72h Pack Ahorro 200 ML x2",
+        "discount_percent": 0,
+        "text": "3❌2!\n\n\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo\n\n\n\n🔥 Dove Advanced Care Aerosol Pepino 72h Pack Ahorro 200 ML x2, Packaging May Vary\n\n\n\nENLACE --> https://link.bytelix.com/YgEGj\n\n\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6N2aykbyIZ7_nRQOK_EOzXb6NIo3XYAApQUaxtI9klRJsF9UX-0jBoBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/YgEGj",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/YgEGj",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6563
     }
   }
 }
