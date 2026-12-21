@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334277,
+  "last_update_id": 83334278,
   "canal": {
     "enviadas": [
       238236,
@@ -80,7 +80,8 @@
       238515,
       238522,
       238525,
-      238536
+      238536,
+      238539
     ],
     "pendientes": [],
     "mensajes": {
@@ -154,7 +155,8 @@
       "238515": 132,
       "238522": 133,
       "238525": 134,
-      "238536": 135
+      "238536": 135,
+      "238539": 136
     },
     "urls": [
       {
@@ -268,6 +270,10 @@
       {
         "url": "https://link.bytelix.com/cfJAK",
         "t": 1797877946.0705965
+      },
+      {
+        "url": "https://link.bytelix.com/lykYh",
+        "t": 1797878059.4666579
       }
     ],
     "documentos": {}
@@ -2272,6 +2278,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6578
+    },
+    "238539": {
+      "offer": {
+        "message_id": 238539,
+        "title": "Pepe Jeans Zapatillas para Hombres, Color Blanco, cómodas",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 33,03 €\n❌ Precio recomendado: 68,00€\n\n🔥 Pepe Jeans PMS30839 Zapatillas para Hombres, en Color Blanco, cómodas, Cordones y Piso de Goma Antideslizante Hombre Zapatillas Blanco 41\n\ntalla 41  y 43\n\nENLACE --> https://link.bytelix.com/lykYh\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "68,00€",
+        "final_price": "33,03 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/lykYh",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/lykYh",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/1195a86bf5c3.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6579
     }
   }
 }
