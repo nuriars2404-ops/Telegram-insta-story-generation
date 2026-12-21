@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334158,
+  "last_update_id": 83334160,
   "canal": {
     "enviadas": [
       238236,
@@ -60,7 +60,8 @@
       238416,
       238417,
       238420,
-      238423
+      238423,
+      238428
     ],
     "pendientes": [],
     "mensajes": {
@@ -114,7 +115,8 @@
       "238416": 111,
       "238417": 112,
       "238420": 114,
-      "238423": 115
+      "238423": 115,
+      "238428": 116
     },
     "urls": [
       {
@@ -148,6 +150,10 @@
       {
         "url": "https://link.bytelix.com/7sZHj",
         "t": 1797853128.4445798
+      },
+      {
+        "url": "https://link.bytelix.com/HCucg",
+        "t": 1797853323.7215273
       }
     ],
     "documentos": {}
@@ -1652,6 +1658,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6559
+    },
+    "238428": {
+      "offer": {
+        "message_id": 238428,
+        "title": "Maquina Boxeo Musical Pared con Guantes De Boxeo para Adulto",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 49,99 €\n❌ Precio recomendado: 99,99€\n\n🔥 Maquina Boxeo Musical Pared con Guantes De Boxeo para Adulto | 12 Velocidades y 12 Modos, Boxeo en Casa, Máquina de Boxeo para Niños, Montaje en Pared, Regalo\n\nENLACE --> https://link.bytelix.com/HCucg\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "99,99€",
+        "final_price": "49,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/HCucg",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/HCucg",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/4a20ca2a6e65.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6560
     }
   }
 }
