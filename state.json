@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334198,
+  "last_update_id": 83334199,
   "canal": {
     "enviadas": [
       238236,
@@ -65,7 +65,8 @@
       238440,
       238448,
       238454,
-      238461
+      238461,
+      238464
     ],
     "pendientes": [],
     "mensajes": {
@@ -124,7 +125,8 @@
       "238440": 117,
       "238448": 118,
       "238454": 119,
-      "238461": 120
+      "238461": 120,
+      "238464": 121
     },
     "urls": [
       {
@@ -178,6 +180,10 @@
       {
         "url": "https://link.bytelix.com/de4hx",
         "t": 1797856955.8842473
+      },
+      {
+        "url": "https://link.bytelix.com/1HJ4f",
+        "t": 1797857408.6253548
       }
     ],
     "documentos": {}
@@ -1807,6 +1813,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6564
+    },
+    "238464": {
+      "offer": {
+        "message_id": 238464,
+        "title": "Garnier SkinActive Agua Micelar Todo en Uno para Todo Tipo",
+        "discount_percent": 0,
+        "text": "3❌2!\n\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo\n\n\n🔥 Garnier SkinActive Agua Micelar Todo en Uno para Todo Tipo de Piel, 400ml | Limpieza 3 en 1, Limpia, Desmaquilla e Hidrata, Todo Tipo de Piel, Uso Diario, Aplicación Fácil, SkinActive\n\nENLACE --> https://link.bytelix.com/1HJ4f\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6OAaykgXMlT2tXYYWe4_zMln4Gyz3kAAr8UaxtI9klRnCTXDqwBseABAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/1HJ4f",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/1HJ4f",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6565
     }
   }
 }
