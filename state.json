@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334245,
+  "last_update_id": 83334246,
   "canal": {
     "enviadas": [
       238236,
@@ -74,7 +74,8 @@
       238490,
       238494,
       238505,
-      238506
+      238506,
+      238507
     ],
     "pendientes": [],
     "mensajes": {
@@ -142,7 +143,8 @@
       "238490": 126,
       "238494": 127,
       "238505": 128,
-      "238506": 129
+      "238506": 129,
+      "238507": 130
     },
     "urls": [
       {
@@ -232,6 +234,10 @@
       {
         "url": "https://link.bytelix.com/dWyOF",
         "t": 1797868904.1073637
+      },
+      {
+        "url": "https://link.bytelix.com/NisWx",
+        "t": 1797870708.0246053
       }
     ],
     "documentos": {}
@@ -2086,6 +2092,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6572
+    },
+    "238507": {
+      "offer": {
+        "message_id": 238507,
+        "title": "Reloj Inteligente Hombre Militar con Linterna LED",
+        "discount_percent": 76,
+        "text": "💸 DESCUENTO: 76%\n✅ Precio: 37,99 €\n❌ PRECIO RECOMENDADO:: 159,99€\n\n🔥 Reloj Inteligente Hombre Militar con Linterna LED, 660mAh Smartwatch Negro | Llamadas Bluetooth5.4, Monitor de Sueño/Pulsómetro,IP68, 1.43\" AMOLED Reloj Deportivo 160+Modos Deportivos para iOS Android\n\nENLACE --> https://link.bytelix.com/NisWx\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "159,99€",
+        "final_price": "37,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/NisWx",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/NisWx",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/d8c28fbbac77.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6573
     }
   }
 }
