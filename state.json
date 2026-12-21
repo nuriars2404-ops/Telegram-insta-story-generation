@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334290,
+  "last_update_id": 83334292,
   "canal": {
     "enviadas": [
       238236,
@@ -81,7 +81,8 @@
       238522,
       238525,
       238536,
-      238539
+      238539,
+      238550
     ],
     "pendientes": [],
     "mensajes": {
@@ -156,7 +157,8 @@
       "238522": 133,
       "238525": 134,
       "238536": 135,
-      "238539": 136
+      "238539": 136,
+      "238550": 137
     },
     "urls": [
       {
@@ -274,6 +276,10 @@
       {
         "url": "https://link.bytelix.com/lykYh",
         "t": 1797878059.4666579
+      },
+      {
+        "url": "https://link.bytelix.com/JaARf",
+        "t": 1797883306.9362764
       }
     ],
     "documentos": {}
@@ -2303,6 +2309,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6579
+    },
+    "238550": {
+      "offer": {
+        "message_id": 238550,
+        "title": "Jimi hendrix experience, smash hits vol, 2 batterie +cd",
+        "discount_percent": 54,
+        "text": "💸 DESCUENTO: 54%\n✅ Precio: 17,76 €\n❌ PRECIO RECOMENDADO:: 38,20€\n\n🔥 Jimi hendrix experience: smash hits vol. 2 batterie +cd: Drum Play-Along Volume 11\n\nENLACE --> https://link.bytelix.com/JaARf\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "38,20€",
+        "final_price": "17,76 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/JaARf",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/JaARf",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/f480900528e5.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6580
     }
   }
 }
