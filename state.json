@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334225,
+  "last_update_id": 83334226,
   "canal": {
     "enviadas": [
       238236,
@@ -70,7 +70,8 @@
       238466,
       238480,
       238482,
-      238485
+      238485,
+      238490
     ],
     "pendientes": [],
     "mensajes": {
@@ -134,7 +135,8 @@
       "238466": 122,
       "238480": 123,
       "238482": 124,
-      "238485": 125
+      "238485": 125,
+      "238490": 126
     },
     "urls": [
       {
@@ -208,6 +210,10 @@
       {
         "url": "https://link.bytelix.com/Kqzxh",
         "t": 1797860315.2190623
+      },
+      {
+        "url": "https://link.bytelix.com/Jd0oy",
+        "t": 1797860725.5760264
       }
     ],
     "documentos": {}
@@ -1962,6 +1968,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6569
+    },
+    "238490": {
+      "offer": {
+        "message_id": 238490,
+        "title": "Crocs Classic Lined Clog, Black/Black",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 18,10 €\n❌ Precio recomendado: 59,99€\n\n🔥 Crocs Classic Lined Clog, Unisex, 36-37 EU, Black/Black\n\nTALLA 36/37\n\nENLACE --> https://link.bytelix.com/Jd0oy\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "59,99€",
+        "final_price": "18,10 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Jd0oy",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Jd0oy",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/2af127cdde38.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6570
     }
   }
 }
