@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334149,
+  "last_update_id": 83334151,
   "canal": {
     "enviadas": [
       238236,
@@ -1565,6 +1565,31 @@
       "has_photo": true,
       "foto_manual": "AgACAgQAAxkBAAIZmWspCYTYZ3wBwdLRYg-b7tSAy8_lAAJIEmsb_bhIUT3brvEP80DpAQADAgADeQADPQQ",
       "msg_privado": 6544
+    },
+    "238418": {
+      "offer": {
+        "message_id": 238418,
+        "title": "Silla de gaming CON repozapiel Oficina Soporte Lumbar",
+        "discount_percent": 28,
+        "text": "💸 DESCUENTO: 28%\n✅ Precio: 71,99 €\n❌ Antes: 99,99€\n\n🔥 Silla de gaming CON repozapiel Oficina Soporte Lumbar Giratoria Escritorio Sillon Ruedas Despacho casa sillas profesional LOL ordenador WCG CON Reposapiés\n\nENLACE --> https://s.click.aliexpress.com/e/_c3bLOgCV",
+        "original_price": "99,99€",
+        "final_price": "71,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3bLOgCV",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3bLOgCV",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/21f3fc2d7f5c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6556
     }
   }
 }
