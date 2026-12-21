@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334146,
+  "last_update_id": 83334147,
   "canal": {
     "enviadas": [
       238236,
@@ -57,7 +57,8 @@
       238413,
       238414,
       238415,
-      238416
+      238416,
+      238417
     ],
     "pendientes": [],
     "mensajes": {
@@ -108,7 +109,8 @@
       "238413": 108,
       "238414": 109,
       "238415": 110,
-      "238416": 111
+      "238416": 111,
+      "238417": 112
     },
     "urls": [
       {
@@ -130,6 +132,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4qjeJ0v",
         "t": 1797851431.371232
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3OW5KQh",
+        "t": 1797851491.6870527
       }
     ],
     "documentos": {}
@@ -1534,6 +1540,31 @@
       "has_photo": true,
       "foto_manual": "AgACAgQAAxkBAAIZlGspCQ4mQn9FpHxmOj9U6YF7RPlrAAJHEmsb_bhIUSJXLzm0e3inAQADAgADeQADPQQ",
       "msg_privado": 6545
+    },
+    "238417": {
+      "offer": {
+        "message_id": 238417,
+        "title": "¡¡ NUEVOS CUPONES ALIEXPRESS !!",
+        "discount_percent": 0,
+        "text": "¡¡ NUEVOS CUPONES ALIEXPRESS !!\n\nVER PROMO --> https://s.click.aliexpress.com/e/_c3OW5KQh\n\n\n\nCUPONES: \n\nBDES02\n€2 de descuento en compras mínimas de €18\nBDES04\n€4 de descuento en compras mínimas de €35\nBDES06\n€6 de descuento en compras mínimas de €59\nBDES10\n€10 de descuento en compras mínimas de €99\nBDES15\n€15 de descuento en compras mínimas de €139\nBDES30\n€30 de descuento en compras mínimas de €269",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6NRaykJRe8YhidCsPVeylP2OYyHDJ4AAn4UaxtI9klRZ5jVvp0HLgsBAAMCAAN5AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3OW5KQh",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3OW5KQh",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "PROMO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6551
     }
   }
 }
