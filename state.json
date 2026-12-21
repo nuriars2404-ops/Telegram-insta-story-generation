@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334253,
+  "last_update_id": 83334254,
   "canal": {
     "enviadas": [
       238236,
@@ -76,7 +76,8 @@
       238505,
       238506,
       238507,
-      238512
+      238512,
+      238515
     ],
     "pendientes": [],
     "mensajes": {
@@ -146,7 +147,8 @@
       "238505": 128,
       "238506": 129,
       "238507": 130,
-      "238512": 131
+      "238512": 131,
+      "238515": 132
     },
     "urls": [
       {
@@ -244,6 +246,10 @@
       {
         "url": "https://link.bytelix.com/mGwja",
         "t": 1797874511.9996135
+      },
+      {
+        "url": "https://link.bytelix.com/zr9NJ",
+        "t": 1797874643.4779348
       }
     ],
     "documentos": {}
@@ -2148,6 +2154,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6574
+    },
+    "238515": {
+      "offer": {
+        "message_id": 238515,
+        "title": "Monster High Skulltimate Secrets Hauntlywood Mysteries",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 15,99 €\n❌ Precio recomendado: 39,99€\n\n🔥 Monster High Skulltimate Secrets Hauntlywood Mysteries Clawdeen Wolf Conjunto de muñeca y accesorios, con armario y más de 19 sorpresas con mucho glamour, incluida ropa de muñeca, JBG80\n\nENLACE --> https://link.bytelix.com/zr9NJ\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,99€",
+        "final_price": "15,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/zr9NJ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/zr9NJ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/46e58e42b01a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6575
     }
   }
 }
