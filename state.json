@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334217,
+  "last_update_id": 83334218,
   "canal": {
     "enviadas": [
       238236,
@@ -68,7 +68,8 @@
       238461,
       238464,
       238466,
-      238480
+      238480,
+      238482
     ],
     "pendientes": [],
     "mensajes": {
@@ -130,7 +131,8 @@
       "238461": 120,
       "238464": 121,
       "238466": 122,
-      "238480": 123
+      "238480": 123,
+      "238482": 124
     },
     "urls": [
       {
@@ -196,6 +198,10 @@
       {
         "url": "https://link.bytelix.com/F4dxJ",
         "t": 1797859908.346565
+      },
+      {
+        "url": "https://link.bytelix.com/fxJKG",
+        "t": 1797860086.2106073
       }
     ],
     "documentos": {}
@@ -1900,6 +1906,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6567
+    },
+    "238482": {
+      "offer": {
+        "message_id": 238482,
+        "title": "Zealza Irrigador Dental Portatil 13 DIY Modos Irrigador Bucal",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 19,89 €\n❌ Precio recomendado: 39,99€\n\n🔥 Zealza Irrigador Dental Portatil 13 DIY Modos Irrigador Bucal 5 Boquillas | Irrigador Dental Inalámbrico, 300ML Water Flosser, Impermeable IPX7, Ideal para Ortodoncia y Encías Sensibles, Casa y Viaje\n\nENLACE --> https://link.bytelix.com/fxJKG\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,99€",
+        "final_price": "19,89 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/fxJKG",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/fxJKG",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/776bd0d0b891.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6568
     }
   }
 }
