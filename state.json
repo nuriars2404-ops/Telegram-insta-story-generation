@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334151,
+  "last_update_id": 83334152,
   "canal": {
     "enviadas": [
       238236,
@@ -58,7 +58,8 @@
       238414,
       238415,
       238416,
-      238417
+      238417,
+      238420
     ],
     "pendientes": [],
     "mensajes": {
@@ -110,7 +111,8 @@
       "238414": 109,
       "238415": 113,
       "238416": 111,
-      "238417": 112
+      "238417": 112,
+      "238420": 114
     },
     "urls": [
       {
@@ -136,6 +138,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3OW5KQh",
         "t": 1797851491.6870527
+      },
+      {
+        "url": "https://link.bytelix.com/tyJ9e",
+        "t": 1797852710.0602517
       }
     ],
     "documentos": {}
@@ -1590,6 +1596,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6556
+    },
+    "238420": {
+      "offer": {
+        "message_id": 238420,
+        "title": "Auriculares Inalámbricos Bluetooth 6.1, Pantalla LED",
+        "discount_percent": 77,
+        "text": "💸 DESCUENTO: 77%\n✅ Precio: 29,99 €\n❌ PRECIO RECOMENDADO:: 129,99€\n\n🔥 Auriculares Inalámbricos Bluetooth 6.1, Cascos Bluetooth HiFi Estéreo, 120H | Auriculares Deportivos Inalámbricos con Gancho, Cancelacion Ruido ENC Mic, Pantalla LED, IPX7,USB-C,Running/Gimnasio/Ciclismo\n\nENLACE --> https://link.bytelix.com/tyJ9e\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "129,99€",
+        "final_price": "29,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/tyJ9e",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/tyJ9e",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/050ffb566985.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6558
     }
   }
 }
