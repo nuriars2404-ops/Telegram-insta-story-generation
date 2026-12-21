@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334274,
+  "last_update_id": 83334275,
   "canal": {
     "enviadas": [
       238236,
@@ -79,7 +79,8 @@
       238512,
       238515,
       238522,
-      238525
+      238525,
+      238536
     ],
     "pendientes": [],
     "mensajes": {
@@ -152,7 +153,8 @@
       "238512": 131,
       "238515": 132,
       "238522": 133,
-      "238525": 134
+      "238525": 134,
+      "238536": 135
     },
     "urls": [
       {
@@ -262,6 +264,10 @@
       {
         "url": "https://link.bytelix.com/okvNA",
         "t": 1797876109.070825
+      },
+      {
+        "url": "https://link.bytelix.com/cfJAK",
+        "t": 1797877946.0705965
       }
     ],
     "documentos": {}
@@ -2241,6 +2247,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6577
+    },
+    "238536": {
+      "offer": {
+        "message_id": 238536,
+        "title": "OhO Open Ear Smart Glasses, Up to 10H Playtime, Music Playback",
+        "discount_percent": 76,
+        "text": "💸 DESCUENTO: 76%\n✅ Precio: 14,68 €\n❌ Antes: 59,99€\n\n🔥 OhO Open Ear Smart Glasses, UV400 Z87.1 Lightweight Bluetooth Sunglasses | Up to 10H Playtime, Hands-Free Calling, Music Playback, Voice Control, Polarized Lens, Unisex for Daily Wear & Outdoor Sports\n\nENLACE --> https://link.bytelix.com/cfJAK\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "59,99€",
+        "final_price": "14,68 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/cfJAK",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/cfJAK",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/6f5f83e0a6fa.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6578
     }
   }
 }
