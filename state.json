@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334214,
+  "last_update_id": 83334216,
   "canal": {
     "enviadas": [
       238236,
@@ -67,7 +67,8 @@
       238454,
       238461,
       238464,
-      238466
+      238466,
+      238480
     ],
     "pendientes": [],
     "mensajes": {
@@ -128,7 +129,8 @@
       "238454": 119,
       "238461": 120,
       "238464": 121,
-      "238466": 122
+      "238466": 122,
+      "238480": 123
     },
     "urls": [
       {
@@ -190,6 +192,10 @@
       {
         "url": "https://link.bytelix.com/VNURY",
         "t": 1797857691.2126336
+      },
+      {
+        "url": "https://link.bytelix.com/F4dxJ",
+        "t": 1797859908.346565
       }
     ],
     "documentos": {}
@@ -1869,6 +1875,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6566
+    },
+    "238480": {
+      "offer": {
+        "message_id": 238480,
+        "title": "PRANAROM Spray Antimosquitos Ambiente y Tejidos BIO 100 ml",
+        "discount_percent": 54,
+        "text": "💸 DESCUENTO: 54%\n✅ Precio: 8,59 €\n❌ PRECIO MEDIANO:: 18,57€\n\n🔥 PRANAROM Spray Antimosquitos Ambiente y Tejidos BIO 100 ml – Citronela 7h | Con citronela AEQT. Protege el ambiente y los tejidos de los mosquitos hasta 7 horas.\n\nENLACE --> https://link.bytelix.com/F4dxJ\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "18,57€",
+        "final_price": "8,59 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/F4dxJ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/F4dxJ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/1dbca76642a5.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6567
     }
   }
 }
