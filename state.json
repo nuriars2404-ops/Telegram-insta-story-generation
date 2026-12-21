@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334263,
+  "last_update_id": 83334265,
   "canal": {
     "enviadas": [
       238236,
@@ -78,7 +78,8 @@
       238507,
       238512,
       238515,
-      238522
+      238522,
+      238525
     ],
     "pendientes": [],
     "mensajes": {
@@ -150,7 +151,8 @@
       "238507": 130,
       "238512": 131,
       "238515": 132,
-      "238522": 133
+      "238522": 133,
+      "238525": 134
     },
     "urls": [
       {
@@ -256,6 +258,10 @@
       {
         "url": "https://link.bytelix.com/cvMD1",
         "t": 1797875745.3235962
+      },
+      {
+        "url": "https://link.bytelix.com/okvNA",
+        "t": 1797876109.070825
       }
     ],
     "documentos": {}
@@ -2210,6 +2216,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6576
+    },
+    "238525": {
+      "offer": {
+        "message_id": 238525,
+        "title": "CERDÁ LIFE'S LITTLE MOMENTS, Licencia Oficial",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 2,40 €\n❌ PRECIO RECOMENDADO:: 5,95€\n\n🔥 CERDÁ LIFE'S LITTLE MOMENTS - Estuche Escolar de Niño de Marvel Portatodo con Apertura de Cremallera - Licencia Oficial\n\nENLACE --> https://link.bytelix.com/okvNA\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "5,95€",
+        "final_price": "2,40 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/okvNA",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/okvNA",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/ae1951e91e29.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6577
     }
   }
 }
