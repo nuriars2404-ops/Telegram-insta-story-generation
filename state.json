@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334141,
+  "last_update_id": 83334142,
   "canal": {
     "enviadas": [
       238236,
@@ -54,7 +54,8 @@
       238386,
       238400,
       238409,
-      238413
+      238413,
+      238414
     ],
     "pendientes": [],
     "mensajes": {
@@ -102,7 +103,8 @@
       "238386": 105,
       "238400": 106,
       "238409": 107,
-      "238413": 108
+      "238413": 108,
+      "238414": 109
     },
     "urls": [
       {
@@ -112,6 +114,10 @@
       {
         "url": "https://link.bytelix.com/DADlJ",
         "t": 1797849122.0867896
+      },
+      {
+        "url": "https://link.bytelix.com/wyHbL",
+        "t": 1797850876.0248659
       }
     ],
     "documentos": {}
@@ -1441,6 +1447,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6542
+    },
+    "238414": {
+      "offer": {
+        "message_id": 238414,
+        "title": "PIRATIX Secret Skull Cave, Cueva secreta de Shark Island",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 5,00 €\n❌ Precio recomendado: 12,50€\n\n🔥 PIRATIX Secret Skull Cave – Cueva secreta de Shark Island, Contiene 1 Skull Cave, 1 Piratix , 2 accesorios “cristal” (1 arma y 1 cetro), 1 araña y 1 tesoro\n\nENLACE --> https://link.bytelix.com/wyHbL\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "12,50€",
+        "final_price": "5,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/wyHbL",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/wyHbL",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/b0b7b2b21e1e.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6543
     }
   }
 }
