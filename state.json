@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334143,
+  "last_update_id": 83334144,
   "canal": {
     "enviadas": [
       238236,
@@ -1503,6 +1503,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6544
+    },
+    "238416": {
+      "offer": {
+        "message_id": 238416,
+        "title": "Lattafa Sakeena perfume árabe mujer Eau de Parfum 100 ml",
+        "discount_percent": 46,
+        "text": "DESCUENTO: 40% + CÓDIGO\n✅ Precio: 16,11 €\n❌ Antes: 29,99€\n🍀 Código: BDES02\n\n🔥 Lattafa - Sakeena perfume árabe mujer Eau de Parfum 100 ml con notas cítricas, florales y amaderadas\n\nENLACE --> https://s.click.aliexpress.com/e/_c4qjeJ0v",
+        "original_price": "29,99€",
+        "final_price": "16,11 €",
+        "photo_file_id": null,
+        "coupon_code": "BDES02",
+        "source_url": "https://s.click.aliexpress.com/e/_c4qjeJ0v",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4qjeJ0v",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/2605a0521b19.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6545
     }
   }
 }
