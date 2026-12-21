@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334220,
+  "last_update_id": 83334221,
   "canal": {
     "enviadas": [
       238236,
@@ -69,7 +69,8 @@
       238464,
       238466,
       238480,
-      238482
+      238482,
+      238485
     ],
     "pendientes": [],
     "mensajes": {
@@ -132,7 +133,8 @@
       "238464": 121,
       "238466": 122,
       "238480": 123,
-      "238482": 124
+      "238482": 124,
+      "238485": 125
     },
     "urls": [
       {
@@ -202,6 +204,10 @@
       {
         "url": "https://link.bytelix.com/fxJKG",
         "t": 1797860086.2106073
+      },
+      {
+        "url": "https://link.bytelix.com/Kqzxh",
+        "t": 1797860315.2190623
       }
     ],
     "documentos": {}
@@ -1931,6 +1937,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6568
+    },
+    "238485": {
+      "offer": {
+        "message_id": 238485,
+        "title": "Tapones Oídos Ruido Dormir 2.0, 46 dB MuteCore, Silicona",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 15,98 €\n❌ Precio mediano: 39,99€\n\n🔥 Tapones Oídos Ruido Dormir 2.0, 46 dB MuteCore, Silicona, Negro | Silicona Suave de Perfil Bajo para Dormir de Lado, 4 Tallas XS-L, Reutilizables con Estuche para Viaje y Concentración.\n\nENLACE --> https://link.bytelix.com/Kqzxh\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,99€",
+        "final_price": "15,98 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Kqzxh",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Kqzxh",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/0c8f9e8ce8ee.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6569
     }
   }
 }
