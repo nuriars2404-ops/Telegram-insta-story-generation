@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334243,
+  "last_update_id": 83334245,
   "canal": {
     "enviadas": [
       238236,
@@ -73,7 +73,8 @@
       238485,
       238490,
       238494,
-      238505
+      238505,
+      238506
     ],
     "pendientes": [],
     "mensajes": {
@@ -140,7 +141,8 @@
       "238485": 125,
       "238490": 126,
       "238494": 127,
-      "238505": 128
+      "238505": 128,
+      "238506": 129
     },
     "urls": [
       {
@@ -226,6 +228,10 @@
       {
         "url": "https://link.bytelix.com/hN0e8",
         "t": 1797867103.3477826
+      },
+      {
+        "url": "https://link.bytelix.com/dWyOF",
+        "t": 1797868904.1073637
       }
     ],
     "documentos": {}
@@ -2055,6 +2061,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6571
+    },
+    "238506": {
+      "offer": {
+        "message_id": 238506,
+        "title": "HAWKERS Gafas de Sol JAM para hombre y mujer",
+        "discount_percent": 69,
+        "text": "💸 DESCUENTO: 69%\n✅ Precio: 18,60 €\n❌ PRECIO RECOMENDADO:: 59,99€\n\n🔥 HAWKERS Gafas de Sol JAM para hombre y mujer\n\nENLACE --> https://link.bytelix.com/dWyOF\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "59,99€",
+        "final_price": "18,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/dWyOF",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/dWyOF",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/21/63b2b0081704.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6572
     }
   }
 }
