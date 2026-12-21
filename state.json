@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334144,
+  "last_update_id": 83334146,
   "canal": {
     "enviadas": [
       238236,
@@ -56,7 +56,8 @@
       238409,
       238413,
       238414,
-      238415
+      238415,
+      238416
     ],
     "pendientes": [],
     "mensajes": {
@@ -106,7 +107,8 @@
       "238409": 107,
       "238413": 108,
       "238414": 109,
-      "238415": 110
+      "238415": 110,
+      "238416": 111
     },
     "urls": [
       {
@@ -124,6 +126,10 @@
       {
         "url": "https://link.bytelix.com/KcybT",
         "t": 1797850906.5273776
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4qjeJ0v",
+        "t": 1797851431.371232
       }
     ],
     "documentos": {}
@@ -1526,7 +1532,7 @@
         "review_kind": null
       },
       "has_photo": true,
-      "foto_manual": null,
+      "foto_manual": "AgACAgQAAxkBAAIZlGspCQ4mQn9FpHxmOj9U6YF7RPlrAAJHEmsb_bhIUSJXLzm0e3inAQADAgADeQADPQQ",
       "msg_privado": 6545
     }
   }
