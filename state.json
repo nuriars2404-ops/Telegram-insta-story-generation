@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334402,
+  "last_update_id": 83334403,
   "canal": {
     "enviadas": [
       238236,
@@ -104,7 +104,8 @@
       238626,
       238637,
       238640,
-      238651
+      238651,
+      238654
     ],
     "pendientes": [],
     "mensajes": {
@@ -202,7 +203,8 @@
       "238626": 156,
       "238637": 157,
       "238640": 158,
-      "238651": 159
+      "238651": 159,
+      "238654": 160
     },
     "urls": [
       {
@@ -288,6 +290,10 @@
       {
         "url": "https://link.bytelix.com/YPu89",
         "t": 1797953505.1867542
+      },
+      {
+        "url": "https://link.bytelix.com/iEllI",
+        "t": 1797954073.5387843
       }
     ],
     "documentos": {}
@@ -2967,6 +2973,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6608
+    },
+    "238654": {
+      "offer": {
+        "message_id": 238654,
+        "title": "Fenge Elevador de Monitor, 2 Cajones, Altura Regulable Negro",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 36,00 €\n❌ Precio recomendado: 89,99€\n\n🔥 Fenge Elevador de Monitor 108cm, con 2 Cajones, Altura Regulable Negro | Elevador de Monitor,Soporte de Madera para Dos Monitores, 108×23,5×(15,2-16,7)cm Carga Máxima 45 kg\n\nENLACE --> https://link.bytelix.com/iEllI\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "89,99€",
+        "final_price": "36,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/iEllI",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/iEllI",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/2af484756b90.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6609
     }
   }
 }
