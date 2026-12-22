@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334387,
+  "last_update_id": 83334388,
   "canal": {
     "enviadas": [
       238236,
@@ -102,7 +102,8 @@
       238615,
       238623,
       238626,
-      238637
+      238637,
+      238640
     ],
     "pendientes": [],
     "mensajes": {
@@ -198,7 +199,8 @@
       "238615": 154,
       "238623": 155,
       "238626": 156,
-      "238637": 157
+      "238637": 157,
+      "238640": 158
     },
     "urls": [
       {
@@ -276,6 +278,10 @@
       {
         "url": "https://link.bytelix.com/wBxgd",
         "t": 1797947636.117998
+      },
+      {
+        "url": "https://link.bytelix.com/5j3o4",
+        "t": 1797947779.402399
       }
     ],
     "documentos": {}
@@ -2905,6 +2911,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6606
+    },
+    "238640": {
+      "offer": {
+        "message_id": 238640,
+        "title": "BELLA AURORA Splendor 50 Crema Antiedad Global Día 50 ml",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 17,39 €\n❌ Precio recomendado: 36,90€\n\n🔥 BELLA AURORA Splendor 50 Crema Antiedad Global Día SPF20 50 ml | Combate los 10 signos de la edad · +50 años · Péptido epigenético, isoflavona de soja y activos antimanchas\n\nENLACE --> https://link.bytelix.com/5j3o4\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "36,90€",
+        "final_price": "17,39 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/5j3o4",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/5j3o4",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/b9ea16c67dc3.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6607
     }
   }
 }
