@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334305,
+  "last_update_id": 83334306,
   "canal": {
     "enviadas": [
       238236,
@@ -2361,6 +2361,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6586
+    },
+    "238563": {
+      "offer": {
+        "message_id": 238563,
+        "title": "Aigostar Sandwicheras y Panini, Parrilla Eléctrica, Grill",
+        "discount_percent": 40,
+        "text": "DESCUENTO: 33% + CÓDIGO\n✅ Precio: 17,97 €\n❌ Antes: 29,99€\n🍀 Código: BDES02\n\n🔥 Aigostar Sandwicheras y Panini, Parrilla Eléctrica, Grill (Apertura de 180º, Placas Antiadherentes, 1000W)\n\nENLACE --> https://s.click.aliexpress.com/e/_c3vqBYZX",
+        "original_price": "29,99€",
+        "final_price": "17,97 €",
+        "photo_file_id": null,
+        "coupon_code": "BDES02",
+        "source_url": "https://s.click.aliexpress.com/e/_c3vqBYZX",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3vqBYZX",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/27170d4de541.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6588
     }
   }
 }
