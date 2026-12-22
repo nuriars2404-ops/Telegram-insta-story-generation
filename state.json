@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334341,
+  "last_update_id": 83334343,
   "canal": {
     "enviadas": [
       238236,
@@ -95,7 +95,8 @@
       238583,
       238584,
       238587,
-      238594
+      238594,
+      238595
     ],
     "pendientes": [],
     "mensajes": {
@@ -184,7 +185,8 @@
       "238583": 147,
       "238584": 148,
       "238587": 149,
-      "238594": 150
+      "238594": 150,
+      "238595": 151
     },
     "urls": [
       {
@@ -234,6 +236,10 @@
       {
         "url": "https://link.bytelix.com/bLtpL",
         "t": 1797937595.4770827
+      },
+      {
+        "url": "https://link.bytelix.com/WnmQX",
+        "t": 1797937788.1107109
       }
     ],
     "documentos": {}
@@ -2688,6 +2694,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": null
+    },
+    "238595": {
+      "offer": {
+        "message_id": 238595,
+        "title": "Kipling Class Room Mochila Mediana, Bridal Rose",
+        "discount_percent": 62,
+        "text": "💸 DESCUENTO: 62%\n✅ Precio: 51,00 €\n❌ Precio recomendado: 134,90€\n\n🔥 Kipling Class Room Mochila Mediana, Bridal Rose (Rosa)\n\nENLACE --> https://link.bytelix.com/WnmQX\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "134,90€",
+        "final_price": "51,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/WnmQX",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/WnmQX",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/44b9e589434a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6600
     }
   }
 }
