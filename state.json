@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334440,
+  "last_update_id": 83334441,
   "canal": {
     "enviadas": [
       238236,
@@ -107,7 +107,8 @@
       238651,
       238654,
       238687,
-      238688
+      238688,
+      238691
     ],
     "pendientes": [],
     "mensajes": {
@@ -208,7 +209,8 @@
       "238651": 159,
       "238654": 160,
       "238687": 161,
-      "238688": 162
+      "238688": 162,
+      "238691": 163
     },
     "urls": [
       {
@@ -306,6 +308,10 @@
       {
         "url": "https://link.bytelix.com/gHYV0",
         "t": 1797964886.4826677
+      },
+      {
+        "url": "https://link.bytelix.com/vmXWI",
+        "t": 1797965270.1782494
       }
     ],
     "documentos": {}
@@ -3060,6 +3066,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6611
+    },
+    "238691": {
+      "offer": {
+        "message_id": 238691,
+        "title": "Kipling Gabbie Bandolera Mediana, Blue Bleu 2",
+        "discount_percent": 58,
+        "text": "💸 DESCUENTO: 58%\n✅ Precio: 42,00 €\n❌ Precio recomendado: 99,90€\n\n🔥 Kipling Gabbie Bandolera Mediana, Blue Bleu 2 (Azul)\n\nENLACE --> https://link.bytelix.com/vmXWI\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "99,90€",
+        "final_price": "42,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/vmXWI",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/vmXWI",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/28db6d1bc5ca.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6612
     }
   }
 }
