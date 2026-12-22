@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334361,
+  "last_update_id": 83334362,
   "canal": {
     "enviadas": [
       238236,
@@ -98,7 +98,8 @@
       238594,
       238595,
       238597,
-      238598
+      238598,
+      238615
     ],
     "pendientes": [],
     "mensajes": {
@@ -190,7 +191,8 @@
       "238594": 150,
       "238595": 151,
       "238597": 152,
-      "238598": 153
+      "238598": 153,
+      "238615": 154
     },
     "urls": [
       {
@@ -252,6 +254,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c36xa7Lc",
         "t": 1797937861.3018627
+      },
+      {
+        "url": "https://link.bytelix.com/TtypS",
+        "t": 1797945328.5257578
       }
     ],
     "documentos": {}
@@ -2781,6 +2787,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6602
+    },
+    "238615": {
+      "offer": {
+        "message_id": 238615,
+        "title": "Raid Líquido Eléctrico, hasta 90 noches de sin olor",
+        "discount_percent": 56,
+        "text": "💸 DESCUENTO: 56% + CR\n✅ Precio: 3,95 €\n❌ Precio recomendado: 9,08€\n\n🔥 Raid Líquido Eléctrico, protección frente al mosquito común y tigre, hasta 90 noches de sin olor, 1 aparato + 2 recambios 28ML\n\nENLACE --> https://link.bytelix.com/TtypS\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "9,08€",
+        "final_price": "3,95 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/TtypS",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/TtypS",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/2eab92318a4b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6603
     }
   }
 }
