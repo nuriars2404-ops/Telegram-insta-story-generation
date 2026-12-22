@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334301,
+  "last_update_id": 83334302,
   "canal": {
     "enviadas": [
       238236,
@@ -83,7 +83,8 @@
       238536,
       238539,
       238550,
-      238552
+      238552,
+      238559
     ],
     "pendientes": [],
     "mensajes": {
@@ -160,125 +161,10 @@
       "238536": 135,
       "238539": 136,
       "238550": 137,
-      "238552": 138
+      "238552": 138,
+      "238559": 139
     },
     "urls": [
-      {
-        "url": "https://t.me/superchollazosysorteos/238409",
-        "t": 1797843638.1424294
-      },
-      {
-        "url": "https://link.bytelix.com/DADlJ",
-        "t": 1797849122.0867896
-      },
-      {
-        "url": "https://link.bytelix.com/wyHbL",
-        "t": 1797850876.0248659
-      },
-      {
-        "url": "https://link.bytelix.com/KcybT",
-        "t": 1797850906.5273776
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c4qjeJ0v",
-        "t": 1797851431.371232
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3OW5KQh",
-        "t": 1797851491.6870527
-      },
-      {
-        "url": "https://link.bytelix.com/tyJ9e",
-        "t": 1797852710.0602517
-      },
-      {
-        "url": "https://link.bytelix.com/7sZHj",
-        "t": 1797853128.4445798
-      },
-      {
-        "url": "https://link.bytelix.com/HCucg",
-        "t": 1797853323.7215273
-      },
-      {
-        "url": "https://link.bytelix.com/l4Zn2",
-        "t": 1797854444.1952758
-      },
-      {
-        "url": "https://link.bytelix.com/hqJNv",
-        "t": 1797855361.6957932
-      },
-      {
-        "url": "https://link.bytelix.com/YgEGj",
-        "t": 1797856229.9235
-      },
-      {
-        "url": "https://link.bytelix.com/de4hx",
-        "t": 1797856955.8842473
-      },
-      {
-        "url": "https://link.bytelix.com/1HJ4f",
-        "t": 1797857408.6253548
-      },
-      {
-        "url": "https://link.bytelix.com/VNURY",
-        "t": 1797857691.2126336
-      },
-      {
-        "url": "https://link.bytelix.com/F4dxJ",
-        "t": 1797859908.346565
-      },
-      {
-        "url": "https://link.bytelix.com/fxJKG",
-        "t": 1797860086.2106073
-      },
-      {
-        "url": "https://link.bytelix.com/Kqzxh",
-        "t": 1797860315.2190623
-      },
-      {
-        "url": "https://link.bytelix.com/Jd0oy",
-        "t": 1797860725.5760264
-      },
-      {
-        "url": "https://link.bytelix.com/QU5oR",
-        "t": 1797861696.7404613
-      },
-      {
-        "url": "https://link.bytelix.com/hN0e8",
-        "t": 1797867103.3477826
-      },
-      {
-        "url": "https://link.bytelix.com/dWyOF",
-        "t": 1797868904.1073637
-      },
-      {
-        "url": "https://link.bytelix.com/NisWx",
-        "t": 1797870708.0246053
-      },
-      {
-        "url": "https://link.bytelix.com/mGwja",
-        "t": 1797874511.9996135
-      },
-      {
-        "url": "https://link.bytelix.com/zr9NJ",
-        "t": 1797874643.4779348
-      },
-      {
-        "url": "https://link.bytelix.com/cvMD1",
-        "t": 1797875745.3235962
-      },
-      {
-        "url": "https://link.bytelix.com/okvNA",
-        "t": 1797876109.070825
-      },
-      {
-        "url": "https://link.bytelix.com/cfJAK",
-        "t": 1797877946.0705965
-      },
-      {
-        "url": "https://link.bytelix.com/lykYh",
-        "t": 1797878059.4666579
-      },
       {
         "url": "https://link.bytelix.com/JaARf",
         "t": 1797883306.9362764
@@ -286,6 +172,10 @@
       {
         "url": "https://t.me/superchollazosysorteos/238552",
         "t": 1797886833.7402096
+      },
+      {
+        "url": "https://link.bytelix.com/5JwVe",
+        "t": 1797923141.3949714
       }
     ],
     "documentos": {}
@@ -2390,6 +2280,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6582
+    },
+    "238559": {
+      "offer": {
+        "message_id": 238559,
+        "title": "XLS Medical Pro-7, Sabor Piña, 90 Sticks",
+        "discount_percent": 53,
+        "text": "DESCUENTO: 53% + CR\n✅ Precio: 44,60 €\n❌ Precio recomendado: 99,95€\n\n🔥 XLS Medical Pro-7, Sabor Piña, 90 Sticks (1 Mes) | Tratamiento 1 Mes, 7 Beneficios, Quemagrasas, Pierde 5x Más Peso, Reduce Grasa, Ingredientes Origen Natural\n\nCR = COMPRA RECURRENTE\n\nENLACE --> https://link.bytelix.com/5JwVe\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "99,95€",
+        "final_price": "44,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/5JwVe",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/5JwVe",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/201f912bd798.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6584
     }
   }
 }
