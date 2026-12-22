@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334323,
+  "last_update_id": 83334324,
   "canal": {
     "enviadas": [
       238236,
@@ -89,7 +89,8 @@
       238564,
       238570,
       238571,
-      238578
+      238578,
+      238581
     ],
     "pendientes": [],
     "mensajes": {
@@ -172,13 +173,10 @@
       "238564": 141,
       "238570": 142,
       "238571": 143,
-      "238578": 144
+      "238578": 144,
+      "238581": 145
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/JaARf",
-        "t": 1797883306.9362764
-      },
       {
         "url": "https://t.me/superchollazosysorteos/238552",
         "t": 1797886833.7402096
@@ -206,6 +204,10 @@
       {
         "url": "https://link.bytelix.com/zc5ws",
         "t": 1797925361.0012608
+      },
+      {
+        "url": "https://link.bytelix.com/HCyJg",
+        "t": 1797928311.6429265
       }
     ],
     "documentos": {}
@@ -2510,6 +2512,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6593
+    },
+    "238581": {
+      "offer": {
+        "message_id": 238581,
+        "title": "Reloj Inteligente Mujer Hombre, Alexa Llamadas Bluetooth",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 29,99 €\n❌ PRECIO RECOMENDADO:: 99,99€\n\n🔥 Reloj Inteligente Mujer Hombre, Alexa Llamadas Bluetooth, 1.83'' Smartwatch | Pulsómetro/Sueño/Podómetro/Estrés, Notificación, 110+ Modos Deportivos, Impermeable IP68 Smart Watch para Android iOS, Azul\n\nENLACE --> https://link.bytelix.com/HCyJg\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "99,99€",
+        "final_price": "29,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/HCyJg",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/HCyJg",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/1d8231293305.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6594
     }
   }
 }
