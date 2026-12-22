@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334384,
+  "last_update_id": 83334385,
   "canal": {
     "enviadas": [
       238236,
@@ -101,7 +101,8 @@
       238598,
       238615,
       238623,
-      238626
+      238626,
+      238637
     ],
     "pendientes": [],
     "mensajes": {
@@ -196,7 +197,8 @@
       "238598": 153,
       "238615": 154,
       "238623": 155,
-      "238626": 156
+      "238626": 156,
+      "238637": 157
     },
     "urls": [
       {
@@ -270,6 +272,10 @@
       {
         "url": "https://link.bytelix.com/g2NMK",
         "t": 1797946609.0413702
+      },
+      {
+        "url": "https://link.bytelix.com/wBxgd",
+        "t": 1797947636.117998
       }
     ],
     "documentos": {}
@@ -2874,6 +2880,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6605
+    },
+    "238637": {
+      "offer": {
+        "message_id": 238637,
+        "title": "Hot Wheels Pack de 50 vehículos a escala 1:64",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 58,99 €\n❌ Precio recomendado: 119,99€\n\n🔥 Hot Wheels Pack de 50 vehículos a escala 1:64 (modelos surtidos) | Set de 50 coches y camiones de juguete en paquetes individuales, colección instantánea para niños y coleccionistas, V6697\n\nENLACE --> https://link.bytelix.com/wBxgd\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "119,99€",
+        "final_price": "58,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/wBxgd",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/wBxgd",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/8e693e358f6a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6606
     }
   }
 }
