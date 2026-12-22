@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334311,
+  "last_update_id": 83334313,
   "canal": {
     "enviadas": [
       238236,
@@ -86,7 +86,8 @@
       238552,
       238559,
       238560,
-      238564
+      238564,
+      238570
     ],
     "pendientes": [],
     "mensajes": {
@@ -166,7 +167,8 @@
       "238552": 138,
       "238559": 139,
       "238560": 140,
-      "238564": 141
+      "238564": 141,
+      "238570": 142
     },
     "urls": [
       {
@@ -188,6 +190,10 @@
       {
         "url": "https://link.bytelix.com/fD2vA",
         "t": 1797923364.5616884
+      },
+      {
+        "url": "https://link.bytelix.com/nBm9B",
+        "t": 1797923668.678099
       }
     ],
     "documentos": {}
@@ -2417,6 +2423,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6590
+    },
+    "238570": {
+      "offer": {
+        "message_id": 238570,
+        "title": "Joma Academy IV Sudadera con Capucha, Hombre",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 13,49 €\n❌ Precio recomendado: 28,00€\n\n🔥 Joma Academy IV Sudadera con Capucha, Hombre, Negro-Verde Fluor, L\n\nVARIAS TALLAS DISPONIBLES\n\nENLACE --> https://link.bytelix.com/nBm9B\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "28,00€",
+        "final_price": "13,49 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/nBm9B",
+        "size": "L",
+        "affiliate_url": "https://link.bytelix.com/nBm9B",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/2279cc69d840.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6591
     }
   }
 }
