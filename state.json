@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334373,
+  "last_update_id": 83334374,
   "canal": {
     "enviadas": [
       238236,
@@ -100,7 +100,8 @@
       238597,
       238598,
       238615,
-      238623
+      238623,
+      238626
     ],
     "pendientes": [],
     "mensajes": {
@@ -194,7 +195,8 @@
       "238597": 152,
       "238598": 153,
       "238615": 154,
-      "238623": 155
+      "238623": 155,
+      "238626": 156
     },
     "urls": [
       {
@@ -264,6 +266,10 @@
       {
         "url": "https://link.bytelix.com/iiPYL",
         "t": 1797946294.0881457
+      },
+      {
+        "url": "https://link.bytelix.com/g2NMK",
+        "t": 1797946609.0413702
       }
     ],
     "documentos": {}
@@ -2843,6 +2849,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6604
+    },
+    "238626": {
+      "offer": {
+        "message_id": 238626,
+        "title": "Pack Lenor Aire Fresco Suavizante Ropa Brisa Limpia",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51% + CR\n✅ Precio: 18,99 €\n❌ Precio mediano: 38,50€\n\n🔥 Lenor Aire Fresco Suavizante Ropa Brisa Limpia, Pack 8x50 Lavados (400) | Suavizante con frescor resistente al secado en ambientes húmedos o bajo el sol directo. Pack de 8 unidades.\n\nENLACE --> https://link.bytelix.com/g2NMK\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "38,50€",
+        "final_price": "18,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/g2NMK",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/g2NMK",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/8547e6db69a6.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6605
     }
   }
 }
