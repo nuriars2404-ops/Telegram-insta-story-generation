@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334448,
+  "last_update_id": 83334449,
   "canal": {
     "enviadas": [
       238236,
@@ -108,7 +108,8 @@
       238654,
       238687,
       238688,
-      238691
+      238691,
+      238698
     ],
     "pendientes": [],
     "mensajes": {
@@ -210,33 +211,10 @@
       "238654": 160,
       "238687": 161,
       "238688": 162,
-      "238691": 163
+      "238691": 163,
+      "238698": 164
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/5JwVe",
-        "t": 1797923141.3949714
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3l6CzqH",
-        "t": 1797923174.6936119
-      },
-      {
-        "url": "https://link.bytelix.com/fD2vA",
-        "t": 1797923364.5616884
-      },
-      {
-        "url": "https://link.bytelix.com/nBm9B",
-        "t": 1797923668.678099
-      },
-      {
-        "url": "https://link.bytelix.com/cxM1y",
-        "t": 1797924704.0183537
-      },
-      {
-        "url": "https://link.bytelix.com/zc5ws",
-        "t": 1797925361.0012608
-      },
       {
         "url": "https://link.bytelix.com/HCyJg",
         "t": 1797928311.6429265
@@ -312,6 +290,10 @@
       {
         "url": "https://link.bytelix.com/vmXWI",
         "t": 1797965270.1782494
+      },
+      {
+        "url": "https://link.bytelix.com/jmytW",
+        "t": 1797969703.2938068
       }
     ],
     "documentos": {}
@@ -3091,6 +3073,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6612
+    },
+    "238698": {
+      "offer": {
+        "message_id": 238698,
+        "title": "FILA Disruptor Zapatillas Hombre, White 1010262 1fg",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 48,92 €\n❌ PRECIO RECOMENDADO:: 100,00€\n\n🔥 FILA Disruptor, Zapatillas Hombre, White 1010262 1fg, 43 EU\n\nENLACE --> https://link.bytelix.com/jmytW\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "100,00€",
+        "final_price": "48,92 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/jmytW",
+        "size": "43",
+        "affiliate_url": "https://link.bytelix.com/jmytW",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/a222522f7608.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6613
     }
   }
 }
