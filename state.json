@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334344,
+  "last_update_id": 83334345,
   "canal": {
     "enviadas": [
       238236,
@@ -97,7 +97,8 @@
       238587,
       238594,
       238595,
-      238597
+      238597,
+      238598
     ],
     "pendientes": [],
     "mensajes": {
@@ -188,7 +189,8 @@
       "238587": 149,
       "238594": 150,
       "238595": 151,
-      "238597": 152
+      "238597": 152,
+      "238598": 153
     },
     "urls": [
       {
@@ -246,6 +248,10 @@
       {
         "url": "https://link.bytelix.com/3Xgdt",
         "t": 1797937829.3854165
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c36xa7Lc",
+        "t": 1797937861.3018627
       }
     ],
     "documentos": {}
@@ -2750,6 +2756,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6601
+    },
+    "238598": {
+      "offer": {
+        "message_id": 238598,
+        "title": "T-Lovendo Perchero Burro Doble Rail Estante Ropa Zapatos Cajas",
+        "discount_percent": 54,
+        "text": "💸 DESCUENTO: 54%\n✅ Precio: 12,00 €\n❌ Antes: 25,99€\n\n🔥 T-Lovendo - Perchero Burro Doble Rail Estante Ropa Zapatos Cajas\n\nENLACE --> https://s.click.aliexpress.com/e/_c36xa7Lc",
+        "original_price": "25,99€",
+        "final_price": "12,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c36xa7Lc",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c36xa7Lc",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/7746fe985801.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6602
     }
   }
 }
