@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334300,
+  "last_update_id": 83334301,
   "canal": {
     "enviadas": [
       238236,
@@ -2365,6 +2365,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6581
+    },
+    "238558": {
+      "offer": {
+        "message_id": 238558,
+        "title": "Cecotec Aspirador Vertical Conga Thunderbrush 560, 600 W",
+        "discount_percent": 39,
+        "text": "DESCUENTO: 35% + CÓDIGO\n✅ Precio: 32,90 €\n❌ Antes: 53,90€\n🍀 Código: BDES02\n\n🔥 Cecotec Aspirador Vertical Conga Thunderbrush 560. 2 en 1, 600 W, Tecnología ciclónica, Filtro de Alta eficiencia\n\nENLACE --> https://s.click.aliexpress.com/e/_c3gtzliV",
+        "original_price": "53,90€",
+        "final_price": "32,90 €",
+        "photo_file_id": null,
+        "coupon_code": "BDES02",
+        "source_url": "https://s.click.aliexpress.com/e/_c3gtzliV",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3gtzliV",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/acd12b279a20.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6582
     }
   }
 }
