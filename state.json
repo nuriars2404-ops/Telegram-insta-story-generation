@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334449,
+  "last_update_id": 83334452,
   "canal": {
     "enviadas": [
       238236,
@@ -109,7 +109,8 @@
       238687,
       238688,
       238691,
-      238698
+      238698,
+      238699
     ],
     "pendientes": [],
     "mensajes": {
@@ -212,7 +213,8 @@
       "238687": 161,
       "238688": 162,
       "238691": 163,
-      "238698": 164
+      "238698": 164,
+      "238699": 165
     },
     "urls": [
       {
@@ -294,6 +296,10 @@
       {
         "url": "https://link.bytelix.com/jmytW",
         "t": 1797969703.2938068
+      },
+      {
+        "url": "https://link.bytelix.com/h0vOM",
+        "t": 1797971506.8549998
       }
     ],
     "documentos": {}
@@ -3098,6 +3104,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6613
+    },
+    "238699": {
+      "offer": {
+        "message_id": 238699,
+        "title": "Camiseta Jack & Jones, Cuello Redondo para Hombre, Azul Marino",
+        "discount_percent": 57,
+        "text": "💸 DESCUENTO: 57%\n✅ Precio: 6,49 €\n❌ PRECIO RECOMENDADO:: 14,99€\n\n🔥 Jack & Jones - Jjecorp Logo tee SS Crew Neck Noos, Camiseta Cuello Redondo para Hombre, Azul Marino, XL\n\nENLACE --> https://link.bytelix.com/h0vOM\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "14,99€",
+        "final_price": "6,49 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/h0vOM",
+        "size": "XL",
+        "affiliate_url": "https://link.bytelix.com/h0vOM",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/35265df38c32.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6614
     }
   }
 }
