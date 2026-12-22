@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334303,
+  "last_update_id": 83334305,
   "canal": {
     "enviadas": [
       238236,
@@ -2336,6 +2336,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6585
+    },
+    "238561": {
+      "offer": {
+        "message_id": 238561,
+        "title": "Robot Limpiacristales Robot de Limpieza Ultrafino",
+        "discount_percent": 44,
+        "text": "DESCUENTO: 39% + CÓDIGO\n✅ Precio: 22,43 €\n❌ Antes: 39,99€\n🍀 Código: BDES02\n\n🔥 Robot Limpiacristales, Robot de Limpieza Ultrafino, Robot para Limpiar Ventanas\n\nENLACE --> https://s.click.aliexpress.com/e/_c3WTxiY9",
+        "original_price": "39,99€",
+        "final_price": "22,43 €",
+        "photo_file_id": null,
+        "coupon_code": "BDES02",
+        "source_url": "https://s.click.aliexpress.com/e/_c3WTxiY9",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3WTxiY9",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/88c412c9bf36.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6586
     }
   }
 }
