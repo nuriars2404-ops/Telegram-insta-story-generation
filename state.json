@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334437,
+  "last_update_id": 83334438,
   "canal": {
     "enviadas": [
       238236,
@@ -106,7 +106,8 @@
       238640,
       238651,
       238654,
-      238687
+      238687,
+      238688
     ],
     "pendientes": [],
     "mensajes": {
@@ -206,7 +207,8 @@
       "238640": 158,
       "238651": 159,
       "238654": 160,
-      "238687": 161
+      "238687": 161,
+      "238688": 162
     },
     "urls": [
       {
@@ -300,6 +302,10 @@
       {
         "url": "https://link.bytelix.com/2YGzO",
         "t": 1797964838.1021945
+      },
+      {
+        "url": "https://link.bytelix.com/gHYV0",
+        "t": 1797964886.4826677
       }
     ],
     "documentos": {}
@@ -3029,6 +3035,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6610
+    },
+    "238688": {
+      "offer": {
+        "message_id": 238688,
+        "title": "OhO sunshine Audio Sunglasses",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 67%\n✅ Precio: 24,99 €\n❌ El precio más bajo de los últimos 30 días: 76,88€\n\n🔥 OhO sunshine Audio Sunglasses,Voice Control and Open Ear Style Listen Music and Calls with Volumn UP and Down, Bluetooth 5.0 Smart Glasses and IP44 Waterproof Feature for Outdoor Sports\n\nENLACE --> https://link.bytelix.com/gHYV0\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": "24,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/gHYV0",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/gHYV0",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/c9c1328b8265.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6611
     }
   }
 }
