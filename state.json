@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334436,
+  "last_update_id": 83334437,
   "canal": {
     "enviadas": [
       238236,
@@ -105,7 +105,8 @@
       238637,
       238640,
       238651,
-      238654
+      238654,
+      238687
     ],
     "pendientes": [],
     "mensajes": {
@@ -204,7 +205,8 @@
       "238637": 157,
       "238640": 158,
       "238651": 159,
-      "238654": 160
+      "238654": 160,
+      "238687": 161
     },
     "urls": [
       {
@@ -294,6 +296,10 @@
       {
         "url": "https://link.bytelix.com/iEllI",
         "t": 1797954073.5387843
+      },
+      {
+        "url": "https://link.bytelix.com/2YGzO",
+        "t": 1797964838.1021945
       }
     ],
     "documentos": {}
@@ -2998,6 +3004,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6609
+    },
+    "238687": {
+      "offer": {
+        "message_id": 238687,
+        "title": "Pepe Jeans Zapatillas De Piel Kenton Court Marrón",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 33,39 €\n❌ Precio recomendado: 69,90€\n\n🔥 Pepe Jeans Zapatillas De Piel Kenton Court Marrón\n\nTALLA 43 Y 44\n\nENLACE --> https://link.bytelix.com/2YGzO\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "69,90€",
+        "final_price": "33,39 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/2YGzO",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/2YGzO",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/10dfe677461b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6610
     }
   }
 }
