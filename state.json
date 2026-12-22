@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334320,
+  "last_update_id": 83334321,
   "canal": {
     "enviadas": [
       238236,
@@ -88,7 +88,8 @@
       238560,
       238564,
       238570,
-      238571
+      238571,
+      238578
     ],
     "pendientes": [],
     "mensajes": {
@@ -170,7 +171,8 @@
       "238560": 140,
       "238564": 141,
       "238570": 142,
-      "238571": 143
+      "238571": 143,
+      "238578": 144
     },
     "urls": [
       {
@@ -200,6 +202,10 @@
       {
         "url": "https://link.bytelix.com/cxM1y",
         "t": 1797924704.0183537
+      },
+      {
+        "url": "https://link.bytelix.com/zc5ws",
+        "t": 1797925361.0012608
       }
     ],
     "documentos": {}
@@ -2479,6 +2485,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6592
+    },
+    "238578": {
+      "offer": {
+        "message_id": 238578,
+        "title": "SukModen 12/24 Pares de Calcetines de Sneaker para Hombres",
+        "discount_percent": 58,
+        "text": "💸 DESCUENTO: 58%\n✅ Precio: 14,99 €\n❌ Precio recomendado: 35,98€\n\n🔥 SukModen 12/24 Pares de Calcetines de Sneaker para Hombres y Mujeres en Bambú,Anti-Olor Transpirable Medias Cómodas,Calcetines Cortos para Uso Diario, Tiempo Libre,Compras y Casa\n\nVARIAS TALLAS DISPONIBLES\n\nENLACE --> https://link.bytelix.com/zc5ws\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "35,98€",
+        "final_price": "14,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/zc5ws",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/zc5ws",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/b78d671987ef.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6593
     }
   }
 }
