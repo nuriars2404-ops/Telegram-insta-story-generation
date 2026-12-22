@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334324,
+  "last_update_id": 83334327,
   "canal": {
     "enviadas": [
       238236,
@@ -90,7 +90,9 @@
       238570,
       238571,
       238578,
-      238581
+      238581,
+      238582,
+      238583
     ],
     "pendientes": [],
     "mensajes": {
@@ -174,13 +176,11 @@
       "238570": 142,
       "238571": 143,
       "238578": 144,
-      "238581": 145
+      "238581": 145,
+      "238582": 146,
+      "238583": 147
     },
     "urls": [
-      {
-        "url": "https://t.me/superchollazosysorteos/238552",
-        "t": 1797886833.7402096
-      },
       {
         "url": "https://link.bytelix.com/5JwVe",
         "t": 1797923141.3949714
@@ -208,6 +208,14 @@
       {
         "url": "https://link.bytelix.com/HCyJg",
         "t": 1797928311.6429265
+      },
+      {
+        "url": "https://t.me/superchollazosysorteos/238582",
+        "t": 1797930084.116533
+      },
+      {
+        "url": "https://link.bytelix.com/BfAyy",
+        "t": 1797930094.067379
       }
     ],
     "documentos": {}
@@ -2537,6 +2545,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6594
+    },
+    "238582": {
+      "offer": {
+        "message_id": 238582,
+        "title": "Sorteo especial Navidad: tele de 65\"",
+        "discount_percent": 0,
+        "text": "SORTEO ESPECIAL NAVIDAD\n\nY es que la Navidad es mejor con superchollazosysorteos!\n\n¿Quieres ganar una tele de 65\"? \n\nPueeees... vamos con un nuevo sorteo en Telegram!!! \n\n\nÚnete a nuestros 5 canales principales para poder participar y a nuestro nuevo Instagram\n\nhttps://www.instagram.com/superchollazos_y_sorteos\n\nComparte este sorteo con tus contactos, POR CADA AMIGO INVITADO UNA PARTICIPACIÓN EXTRA, A MÁS COMPARTES MÁS POSIBILIDADES DE RESULTAR GANADOR 😊\n\nIMPORTANTE: para poder participar necesitáis tener un nombre de usuario o alias en Telegram (ajustes -> nombre de usuario)\n\n⏰ Finaliza el 27 de Diciembre a las 22:00",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "size": null,
+        "affiliate_url": "https://t.me/superchollazosysorteos/238582",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "promo_label": "SORTEO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6595
+    },
+    "238583": {
+      "offer": {
+        "message_id": 238583,
+        "title": "Skechers Mujer Uno Stand On Air zapatilla de deporte",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 39,99 €\n❌ PRECIO RECOMENDADO:: 79,95€\n\n🔥 Skechers Mujer Uno Stand On Air zapatilla de deporte, Black Durabuck/ Mesh, 38 EU\n\nENLACE --> https://link.bytelix.com/BfAyy\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "79,95€",
+        "final_price": "39,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/BfAyy",
+        "size": "38",
+        "affiliate_url": "https://link.bytelix.com/BfAyy",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/690a8cf9ecc0.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6596
     }
   }
 }
