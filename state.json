@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334399,
+  "last_update_id": 83334400,
   "canal": {
     "enviadas": [
       238236,
@@ -103,7 +103,8 @@
       238623,
       238626,
       238637,
-      238640
+      238640,
+      238651
     ],
     "pendientes": [],
     "mensajes": {
@@ -200,7 +201,8 @@
       "238623": 155,
       "238626": 156,
       "238637": 157,
-      "238640": 158
+      "238640": 158,
+      "238651": 159
     },
     "urls": [
       {
@@ -282,6 +284,10 @@
       {
         "url": "https://link.bytelix.com/5j3o4",
         "t": 1797947779.402399
+      },
+      {
+        "url": "https://link.bytelix.com/YPu89",
+        "t": 1797953505.1867542
       }
     ],
     "documentos": {}
@@ -2936,6 +2942,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6607
+    },
+    "238651": {
+      "offer": {
+        "message_id": 238651,
+        "title": "Roborock Qrevo 2 Pro Robot Aspirador Succión Extrema, Blanco",
+        "discount_percent": 57,
+        "text": "💸 DESCUENTO: 57%\n✅ Precio: 299,00 €\n❌ PRECIO RECOMENDADO:: 689,00€\n\n🔥 roborock Qrevo 2 Pro Robot Aspirador Succión Extrema de 25000 Pa,Blanco | Mopa FlexiArm, Secado con Aire Caliente a 45 °C, autolimpieza a Alta Temperatura a 75 °C, Sistema Doble antienredos.\n\nENLACE --> https://link.bytelix.com/YPu89\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "689,00€",
+        "final_price": "299,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/YPu89",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/YPu89",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/64acbc62739d.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6608
     }
   }
 }
