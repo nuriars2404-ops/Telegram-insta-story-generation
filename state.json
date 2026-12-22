@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334370,
+  "last_update_id": 83334372,
   "canal": {
     "enviadas": [
       238236,
@@ -99,7 +99,8 @@
       238595,
       238597,
       238598,
-      238615
+      238615,
+      238623
     ],
     "pendientes": [],
     "mensajes": {
@@ -192,7 +193,8 @@
       "238595": 151,
       "238597": 152,
       "238598": 153,
-      "238615": 154
+      "238615": 154,
+      "238623": 155
     },
     "urls": [
       {
@@ -258,6 +260,10 @@
       {
         "url": "https://link.bytelix.com/TtypS",
         "t": 1797945328.5257578
+      },
+      {
+        "url": "https://link.bytelix.com/iiPYL",
+        "t": 1797946294.0881457
       }
     ],
     "documentos": {}
@@ -2812,6 +2818,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6603
+    },
+    "238623": {
+      "offer": {
+        "message_id": 238623,
+        "title": "Juego Bizak Las Guerreras KPOP Prueba o Verdad, Retos, +8 Años",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 14,67 €\n❌ Precio recomendado: 29,98€\n\n🔥 Bizak Las Guerreras KPOP Prueba o Verdad, Juego de Mesa Inspirado en el Fenómeno K-Pop Demon Hunters, Retos, Preguntas y Pruebas para Fiestas con Amigas, +8 Años (64013153)\n\nENLACE --> https://link.bytelix.com/iiPYL\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "29,98€",
+        "final_price": "14,67 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/iiPYL",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/iiPYL",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/129ff0502375.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6604
     }
   }
 }
