@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334302,
+  "last_update_id": 83334303,
   "canal": {
     "enviadas": [
       238236,
@@ -84,7 +84,8 @@
       238539,
       238550,
       238552,
-      238559
+      238559,
+      238560
     ],
     "pendientes": [],
     "mensajes": {
@@ -162,7 +163,8 @@
       "238539": 136,
       "238550": 137,
       "238552": 138,
-      "238559": 139
+      "238559": 139,
+      "238560": 140
     },
     "urls": [
       {
@@ -176,6 +178,10 @@
       {
         "url": "https://link.bytelix.com/5JwVe",
         "t": 1797923141.3949714
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3l6CzqH",
+        "t": 1797923174.6936119
       }
     ],
     "documentos": {}
@@ -2305,6 +2311,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6584
+    },
+    "238560": {
+      "offer": {
+        "message_id": 238560,
+        "title": "RAMYPOKET Cinta de Correr Plegable Para Oficina",
+        "discount_percent": 15,
+        "text": "DESCUENTO: 6€ CUPÓN\n✅ Precio: 82,84 €\n❌ Antes: 88,84€\n🍀 Código: BDES06\n\n🔥 RAMYPOKET Cinta de Correr Plegable Para Oficina con Inclinacion 15%, 1-10KM/H,3.0HP, Control Mediante Aplicacion y Pantalla LED de Tres ventanas, 150KG.Caminadora Electrica Para Casa, Apto Para Personas de 170 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c3l6CzqH",
+        "original_price": "88,84€",
+        "final_price": "82,84 €",
+        "photo_file_id": null,
+        "coupon_code": "BDES06",
+        "source_url": "https://s.click.aliexpress.com/e/_c3l6CzqH",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3l6CzqH",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/66e9ab633e8a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6585
     }
   }
 }
