@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334327,
+  "last_update_id": 83334329,
   "canal": {
     "enviadas": [
       238236,
@@ -92,7 +92,8 @@
       238578,
       238581,
       238582,
-      238583
+      238583,
+      238584
     ],
     "pendientes": [],
     "mensajes": {
@@ -178,7 +179,8 @@
       "238578": 144,
       "238581": 145,
       "238582": 146,
-      "238583": 147
+      "238583": 147,
+      "238584": 148
     },
     "urls": [
       {
@@ -216,6 +218,10 @@
       {
         "url": "https://link.bytelix.com/BfAyy",
         "t": 1797930094.067379
+      },
+      {
+        "url": "https://link.bytelix.com/ppwfF",
+        "t": 1797931918.3680313
       }
     ],
     "documentos": {}
@@ -2595,6 +2601,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6596
+    },
+    "238584": {
+      "offer": {
+        "message_id": 238584,
+        "title": "Reebok Zapatillas Unisex Nano X5 Edge, FTWR White/Black",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 60,00 €\n❌ PRECIO RECOMENDADO:: 150,00€\n\n🔥 Reebok Zapatillas Unisex Nano X5 Edge, FTWR White/Black, 43 EU\n\nENLACE --> https://link.bytelix.com/ppwfF\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "150,00€",
+        "final_price": "60,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ppwfF",
+        "size": "43",
+        "affiliate_url": "https://link.bytelix.com/ppwfF",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/75d44527159a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6597
     }
   }
 }
