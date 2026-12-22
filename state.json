@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334340,
+  "last_update_id": 83334341,
   "canal": {
     "enviadas": [
       238236,
@@ -94,7 +94,8 @@
       238582,
       238583,
       238584,
-      238587
+      238587,
+      238594
     ],
     "pendientes": [],
     "mensajes": {
@@ -182,7 +183,8 @@
       "238582": 146,
       "238583": 147,
       "238584": 148,
-      "238587": 149
+      "238587": 149,
+      "238594": 150
     },
     "urls": [
       {
@@ -228,6 +230,10 @@
       {
         "url": "https://link.bytelix.com/zgk2X",
         "t": 1797933379.890806
+      },
+      {
+        "url": "https://link.bytelix.com/bLtpL",
+        "t": 1797937595.4770827
       }
     ],
     "documentos": {}
@@ -2657,6 +2663,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6598
+    },
+    "238594": {
+      "offer": {
+        "message_id": 238594,
+        "title": "EASTPAK THE ONE Bolso Bandolera, 2.5 L, Black",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 15,00 €\n❌ Precio recomendado: 30,00€\n\n🔥 EASTPAK THE ONE Bolso Bandolera, 2.5 L - Black (Negro)\n\nENLACE --> https://link.bytelix.com/bLtpL\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "30,00€",
+        "final_price": "15,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/bLtpL",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/bLtpL",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/097c542f9885.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": null
     }
   }
 }
