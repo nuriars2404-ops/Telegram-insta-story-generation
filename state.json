@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334306,
+  "last_update_id": 83334307,
   "canal": {
     "enviadas": [
       238236,
@@ -85,7 +85,8 @@
       238550,
       238552,
       238559,
-      238560
+      238560,
+      238564
     ],
     "pendientes": [],
     "mensajes": {
@@ -164,7 +165,8 @@
       "238550": 137,
       "238552": 138,
       "238559": 139,
-      "238560": 140
+      "238560": 140,
+      "238564": 141
     },
     "urls": [
       {
@@ -182,6 +184,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3l6CzqH",
         "t": 1797923174.6936119
+      },
+      {
+        "url": "https://link.bytelix.com/fD2vA",
+        "t": 1797923364.5616884
       }
     ],
     "documentos": {}
@@ -2386,6 +2392,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6588
+    },
+    "238564": {
+      "offer": {
+        "message_id": 238564,
+        "title": "Calvin Klein Runner Sneaker Mujer Eva Mix con Cordones, Blanco",
+        "discount_percent": 65,
+        "text": "💸 DESCUENTO: 65%\n✅ Precio: 35,33 €\n❌ Precio recomendado: 99,90€\n\n🔥 Calvin Klein Runner Sneaker Mujer Eva Mix con Cordones, Blanco (Bright White/Marshmellow/Silver), 39\n\nVARIAS TALLAS Y COLORES DISPONIBLES\n\nENLACE --> https://link.bytelix.com/fD2vA\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "99,90€",
+        "final_price": "35,33 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/fD2vA",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/fD2vA",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/22/aa24a70dd83e.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6590
     }
   }
 }
