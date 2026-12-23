@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334485,
+  "last_update_id": 83334486,
   "canal": {
     "enviadas": [
       238236,
@@ -122,7 +122,8 @@
       238727,
       238728,
       238729,
-      238730
+      238730,
+      238731
     ],
     "pendientes": [],
     "mensajes": {
@@ -237,7 +238,8 @@
       "238724": 173,
       "238728": 174,
       "238729": 175,
-      "238730": 176
+      "238730": 176,
+      "238731": 177
     },
     "urls": [
       {
@@ -283,6 +285,10 @@
       {
         "url": "https://link.bytelix.com/ZgHKE",
         "t": 1798020736.7885468
+      },
+      {
+        "url": "https://link.bytelix.com/yAVQP",
+        "t": 1798020828.4955816
       }
     ],
     "documentos": {}
@@ -3412,6 +3418,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6625
+    },
+    "238731": {
+      "offer": {
+        "message_id": 238731,
+        "title": "Crema NESCAFÉ Dolce Gusto Lungo, 90 cápsulas, 504 g",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 NESCAFÉ Dolce Gusto Lungo, 90 cápsulas (3x30), 504 g | Café lungo, intensidad 6, tueste natural, café arábica, notas de café tostado, crema sedosa\n\nENLACE --> https://link.bytelix.com/yAVQP\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6SLayuewijNHi-m-XYFNV6j838b5QkAAm0SaxsMYFhRHugmjbdNNOABAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/yAVQP",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/yAVQP",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6626
     }
   }
 }
