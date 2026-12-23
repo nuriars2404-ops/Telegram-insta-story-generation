@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334488,
+  "last_update_id": 83334489,
   "canal": {
     "enviadas": [
       238236,
@@ -125,7 +125,8 @@
       238730,
       238731,
       238732,
-      238733
+      238733,
+      238734
     ],
     "pendientes": [],
     "mensajes": {
@@ -243,7 +244,8 @@
       "238730": 176,
       "238731": 177,
       "238732": 178,
-      "238733": 179
+      "238733": 179,
+      "238734": 180
     },
     "urls": [
       {
@@ -301,6 +303,10 @@
       {
         "url": "https://link.bytelix.com/9iaSQ",
         "t": 1798021243.655148
+      },
+      {
+        "url": "https://link.bytelix.com/XCUxp",
+        "t": 1798021343.3612676
       }
     ],
     "documentos": {}
@@ -3505,6 +3511,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6628
+    },
+    "238734": {
+      "offer": {
+        "message_id": 238734,
+        "title": "Oral-B 3D White Advanced Luxe Perfection Dentífrico",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\n\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n🔥 Oral-B 3D White Advanced Luxe Perfection Dentífrico Blanqueador, 2x75 ml | Blanqueamiento Avanzado, Eliminación de Manchas, Pasta de Dientes con Flúor, Sabor a Hierbabuena Fresca\n\nENLACE --> https://link.bytelix.com/XCUxp\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6SOayugxJaa9xy1wBCN_Z8w3m7FWjIAAnkSaxsMYFhRAf5ZZqdOEfABAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/XCUxp",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/XCUxp",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6629
     }
   }
 }
