@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334481,
+  "last_update_id": 83334482,
   "canal": {
     "enviadas": [
       238236,
@@ -118,7 +118,8 @@
       238721,
       238722,
       238723,
-      238724
+      238724,
+      238727
     ],
     "pendientes": [],
     "mensajes": {
@@ -260,6 +261,10 @@
       {
         "url": "https://link.bytelix.com/aftT2",
         "t": 1798019997.7996862
+      },
+      {
+        "url": "https://link.bytelix.com/xpmqT",
+        "t": 1798020340.1566153
       }
     ],
     "documentos": {}
@@ -3278,6 +3283,31 @@
         "source_url": "https://link.bytelix.com/aftT2",
         "size": null,
         "affiliate_url": "https://link.bytelix.com/aftT2",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": null
+    },
+    "238727": {
+      "offer": {
+        "message_id": 238727,
+        "title": "Lindt Lindor Bombones de Chocolate con Leche, regalar, aprox",
+        "discount_percent": 0,
+        "text": "3❌2!\n\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo\n\n\n🔥 Lindt Lindor Bombones de Chocolate con Leche, delicioso bombón con interior de chocolate cremoso, bombones para regalar, aprox. 16 unidades, 200 g\n\nENLACE --> https://link.bytelix.com/xpmqT\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6SHayucp6HyrWuQXe4Xf4S_fz3M7LIAAmoSaxsMYFhRIDTnsQ92HQQBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/xpmqT",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/xpmqT",
         "is_second_unit": false,
         "personal_note": null,
         "is_customer_review": false,
