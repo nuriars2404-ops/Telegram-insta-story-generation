@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334477,
+  "last_update_id": 83334478,
   "canal": {
     "enviadas": [
       238236,
@@ -116,7 +116,8 @@
       238711,
       238712,
       238721,
-      238722
+      238722,
+      238723
     ],
     "pendientes": [],
     "mensajes": {
@@ -226,7 +227,8 @@
       "238711": 168,
       "238712": 169,
       "238721": 170,
-      "238722": 171
+      "238722": 171,
+      "238723": 172
     },
     "urls": [
       {
@@ -248,6 +250,10 @@
       {
         "url": "https://link.bytelix.com/nfHzY",
         "t": 1798019827.6657891
+      },
+      {
+        "url": "https://link.bytelix.com/AnrP9",
+        "t": 1798019896.779209
       }
     ],
     "documentos": {}
@@ -3227,6 +3233,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6620
+    },
+    "238723": {
+      "offer": {
+        "message_id": 238723,
+        "title": "Doña Jimena Gran Surtido de Dulces Tradicionales 1000 Gramos",
+        "discount_percent": 0,
+        "text": "3❌2!\n\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo\n\n\n🔥 Doña Jimena Gran Surtido de Dulces Tradicionales 1000 Gramos, Especialidades y Chocolates Mini Pralinés Sabores Variados, Típico Dulce Navideño Receta Artesanal\n\nENLACE --> https://link.bytelix.com/AnrP9\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6SDayubGeFoHZT2YyRi7GGDSWgNk38AAmASaxsMYFhRNwKBt_tgkOIBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/AnrP9",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/AnrP9",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6621
     }
   }
 }
