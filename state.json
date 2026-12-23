@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334486,
+  "last_update_id": 83334487,
   "canal": {
     "enviadas": [
       238236,
@@ -123,7 +123,8 @@
       238728,
       238729,
       238730,
-      238731
+      238731,
+      238732
     ],
     "pendientes": [],
     "mensajes": {
@@ -239,7 +240,8 @@
       "238728": 174,
       "238729": 175,
       "238730": 176,
-      "238731": 177
+      "238731": 177,
+      "238732": 178
     },
     "urls": [
       {
@@ -289,6 +291,10 @@
       {
         "url": "https://link.bytelix.com/yAVQP",
         "t": 1798020828.4955816
+      },
+      {
+        "url": "https://link.bytelix.com/wHMTg",
+        "t": 1798020935.538129
       }
     ],
     "documentos": {}
@@ -3443,6 +3449,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6626
+    },
+    "238732": {
+      "offer": {
+        "message_id": 238732,
+        "title": "Dixan Trio Caps Total 4 en 1",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\n\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 Dixan Trio Caps Total 4 en 1, Detergente en Cápsulas para Lavadora, 52D\n\nENLACE --> https://link.bytelix.com/wHMTg\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6SMayufJarIX6R_b0OEDMiHPu0w34EAAm4SaxsMYFhR3ZJN2qJO0MkBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/wHMTg",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/wHMTg",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6627
     }
   }
 }
