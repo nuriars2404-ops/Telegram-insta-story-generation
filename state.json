@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334487,
+  "last_update_id": 83334488,
   "canal": {
     "enviadas": [
       238236,
@@ -124,7 +124,8 @@
       238729,
       238730,
       238731,
-      238732
+      238732,
+      238733
     ],
     "pendientes": [],
     "mensajes": {
@@ -241,7 +242,8 @@
       "238729": 175,
       "238730": 176,
       "238731": 177,
-      "238732": 178
+      "238732": 178,
+      "238733": 179
     },
     "urls": [
       {
@@ -295,6 +297,10 @@
       {
         "url": "https://link.bytelix.com/wHMTg",
         "t": 1798020935.538129
+      },
+      {
+        "url": "https://link.bytelix.com/9iaSQ",
+        "t": 1798021243.655148
       }
     ],
     "documentos": {}
@@ -3474,6 +3480,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6627
+    },
+    "238733": {
+      "offer": {
+        "message_id": 238733,
+        "title": "Sanytol Limpiador Desinfectante Suelos y Superfícies Pack 4 x",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\n\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n🔥 Sanytol - Limpiador Desinfectante Suelos y Superfícies Pack 4 x 1200 ml | Limpia y Desinfecta de una pasada, Sin Lejía, Apto Todas las Superficies, Uso Frecuente, Aroma Agradable\n\nENLACE --> https://link.bytelix.com/9iaSQ\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6SNayugXcwLuAYyl95-F7HpWPgLHPkAAnMSaxsMYFhRyy-cGg2ijvkBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/9iaSQ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/9iaSQ",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6628
     }
   }
 }
