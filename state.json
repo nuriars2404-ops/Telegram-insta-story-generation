@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334465,
+  "last_update_id": 83334466,
   "canal": {
     "enviadas": [
       238236,
@@ -112,7 +112,8 @@
       238698,
       238699,
       238700,
-      238709
+      238709,
+      238711
     ],
     "pendientes": [],
     "mensajes": {
@@ -218,16 +219,17 @@
       "238698": 164,
       "238699": 165,
       "238700": 166,
-      "238709": 167
+      "238709": 167,
+      "238711": 168
     },
     "urls": [
       {
-        "url": "https://t.me/superchollazosysorteos/238700",
-        "t": 1797973289.083347
-      },
-      {
         "url": "https://t.me/superchollazosysorteos/238709",
         "t": 1798016436.3141146
+      },
+      {
+        "url": "https://link.bytelix.com/ZFObM",
+        "t": 1798018316.0787134
       }
     ],
     "documentos": {}
@@ -3107,6 +3109,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6616
+    },
+    "238711": {
+      "offer": {
+        "message_id": 238711,
+        "title": "Tommy Hilfiger Camiseta de Manga Corta para Hombre Core Tommy",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 23,45 €\n❌ PRECIO RECOMENDADO:: 49,90€\n\n🔥 Tommy Hilfiger Camiseta de Manga Corta para Hombre Core Tommy Logo Cuello Redondo, Negro (Jet Black), M\n\nENLACE --> https://link.bytelix.com/ZFObM\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "49,90€",
+        "final_price": "23,45 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ZFObM",
+        "size": "M",
+        "affiliate_url": "https://link.bytelix.com/ZFObM",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/23/cb8067892d57.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6617
     }
   }
 }
