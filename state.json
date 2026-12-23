@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334521,
+  "last_update_id": 83334522,
   "canal": {
     "enviadas": [
       238236,
@@ -130,7 +130,8 @@
       238735,
       238737,
       238739,
-      238760
+      238760,
+      238763
     ],
     "pendientes": [],
     "mensajes": {
@@ -253,7 +254,8 @@
       "238735": 181,
       "238737": 182,
       "238739": 183,
-      "238760": 184
+      "238760": 184,
+      "238763": 185
     },
     "urls": [
       {
@@ -331,6 +333,10 @@
       {
         "url": "https://link.bytelix.com/MB4ub",
         "t": 1798052515.0740871
+      },
+      {
+        "url": "https://link.bytelix.com/F4KBO",
+        "t": 1798057911.9655468
       }
     ],
     "documentos": {}
@@ -3660,6 +3666,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6633
+    },
+    "238763": {
+      "offer": {
+        "message_id": 238763,
+        "title": "Blackview Reloj Inteligente Hombre con Linterna, Brújula",
+        "discount_percent": 73,
+        "text": "💸 DESCUENTO: 73%\n✅ Precio: 39,99 €\n❌ PRECIO MEDIANO:: 149,99€\n\n🔥 Blackview Reloj Inteligente Hombre con Linterna, Brújula, Realizar/Recibir Llamadas,1,45\" Militar Smartwatch Hombre Pulsómetro, Oxímetro,Sueño, Pulsera Actividad 100+ Modos Deportivos, Podómetro,Negro\n\nENLACE --> https://link.bytelix.com/F4KBO\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "149,99€",
+        "final_price": "39,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/F4KBO",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/F4KBO",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/23/2437b2e0a536.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6634
     }
   }
 }
