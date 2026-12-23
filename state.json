@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334463,
+  "last_update_id": 83334464,
   "canal": {
     "enviadas": [
       238236,
@@ -111,7 +111,8 @@
       238691,
       238698,
       238699,
-      238700
+      238700,
+      238709
     ],
     "pendientes": [],
     "mensajes": {
@@ -216,88 +217,17 @@
       "238691": 163,
       "238698": 164,
       "238699": 165,
-      "238700": 166
+      "238700": 166,
+      "238709": 167
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/BfAyy",
-        "t": 1797930094.067379
-      },
-      {
-        "url": "https://link.bytelix.com/ppwfF",
-        "t": 1797931918.3680313
-      },
-      {
-        "url": "https://link.bytelix.com/zgk2X",
-        "t": 1797933379.890806
-      },
-      {
-        "url": "https://link.bytelix.com/bLtpL",
-        "t": 1797937595.4770827
-      },
-      {
-        "url": "https://link.bytelix.com/WnmQX",
-        "t": 1797937788.1107109
-      },
-      {
-        "url": "https://link.bytelix.com/3Xgdt",
-        "t": 1797937829.3854165
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c36xa7Lc",
-        "t": 1797937861.3018627
-      },
-      {
-        "url": "https://link.bytelix.com/TtypS",
-        "t": 1797945328.5257578
-      },
-      {
-        "url": "https://link.bytelix.com/iiPYL",
-        "t": 1797946294.0881457
-      },
-      {
-        "url": "https://link.bytelix.com/g2NMK",
-        "t": 1797946609.0413702
-      },
-      {
-        "url": "https://link.bytelix.com/wBxgd",
-        "t": 1797947636.117998
-      },
-      {
-        "url": "https://link.bytelix.com/5j3o4",
-        "t": 1797947779.402399
-      },
-      {
-        "url": "https://link.bytelix.com/YPu89",
-        "t": 1797953505.1867542
-      },
-      {
-        "url": "https://link.bytelix.com/iEllI",
-        "t": 1797954073.5387843
-      },
-      {
-        "url": "https://link.bytelix.com/2YGzO",
-        "t": 1797964838.1021945
-      },
-      {
-        "url": "https://link.bytelix.com/gHYV0",
-        "t": 1797964886.4826677
-      },
-      {
-        "url": "https://link.bytelix.com/vmXWI",
-        "t": 1797965270.1782494
-      },
-      {
-        "url": "https://link.bytelix.com/jmytW",
-        "t": 1797969703.2938068
-      },
-      {
-        "url": "https://link.bytelix.com/h0vOM",
-        "t": 1797971506.8549998
-      },
-      {
         "url": "https://t.me/superchollazosysorteos/238700",
         "t": 1797973289.083347
+      },
+      {
+        "url": "https://t.me/superchollazosysorteos/238709",
+        "t": 1798016436.3141146
       }
     ],
     "documentos": {}
@@ -3152,6 +3082,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6615
+    },
+    "238709": {
+      "offer": {
+        "message_id": 238709,
+        "title": "Sorteo especial Navidad: tele de 65\"",
+        "discount_percent": 0,
+        "text": "SORTEO ESPECIAL NAVIDAD\n\nY es que la Navidad es mejor con superchollazosysorteos!\n\n¿Quieres ganar una tele de 65\"? \n\nPueeees... vamos con un nuevo sorteo en Telegram!!! \n\n\nÚnete a nuestros 5 canales principales para poder participar y a nuestro nuevo Instagram\n\nhttps://www.instagram.com/superchollazos_y_sorteos\n\nComparte este sorteo con tus contactos, POR CADA AMIGO INVITADO UNA PARTICIPACIÓN EXTRA, A MÁS COMPARTES MÁS POSIBILIDADES DE RESULTAR GANADOR 😊\n\nIMPORTANTE: para poder participar necesitáis tener un nombre de usuario o alias en Telegram (ajustes -> nombre de usuario)\n\n⏰ Finaliza el 27 de Diciembre a las 22:00",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "size": null,
+        "affiliate_url": "https://t.me/superchollazosysorteos/238709",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "promo_label": "SORTEO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6616
     }
   }
 }
