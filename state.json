@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334522,
+  "last_update_id": 83334523,
   "canal": {
     "enviadas": [
       238236,
@@ -131,7 +131,8 @@
       238737,
       238739,
       238760,
-      238763
+      238763,
+      238764
     ],
     "pendientes": [],
     "mensajes": {
@@ -255,7 +256,8 @@
       "238737": 182,
       "238739": 183,
       "238760": 184,
-      "238763": 185
+      "238763": 185,
+      "238764": 186
     },
     "urls": [
       {
@@ -337,6 +339,10 @@
       {
         "url": "https://link.bytelix.com/F4KBO",
         "t": 1798057911.9655468
+      },
+      {
+        "url": "https://t.me/superchollazosysorteos/238764",
+        "t": 1798059632.826244
       }
     ],
     "documentos": {}
@@ -3691,6 +3697,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6634
+    },
+    "238764": {
+      "offer": {
+        "message_id": 238764,
+        "title": "Sorteo especial Navidad: tele de 65\"",
+        "discount_percent": 0,
+        "text": "SORTEO ESPECIAL NAVIDAD\n\nY es que la Navidad es mejor con superchollazosysorteos!\n\n¿Quieres ganar una tele de 65\"? \n\nPueeees... vamos con un nuevo sorteo en Telegram!!! \n\n\nÚnete a nuestros 5 canales principales para poder participar y a nuestro nuevo Instagram\n\nhttps://www.instagram.com/superchollazos_y_sorteos\n\nComparte este sorteo con tus contactos, POR CADA AMIGO INVITADO UNA PARTICIPACIÓN EXTRA, A MÁS COMPARTES MÁS POSIBILIDADES DE RESULTAR GANADOR 😊\n\nIMPORTANTE: para poder participar necesitáis tener un nombre de usuario o alias en Telegram (ajustes -> nombre de usuario)\n\n⏰ Finaliza el 27 de Diciembre a las 22:00",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "size": null,
+        "affiliate_url": "https://t.me/superchollazosysorteos/238764",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "promo_label": "SORTEO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6635
     }
   }
 }
