@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334475,
+  "last_update_id": 83334476,
   "canal": {
     "enviadas": [
       238236,
@@ -114,7 +114,8 @@
       238700,
       238709,
       238711,
-      238712
+      238712,
+      238721
     ],
     "pendientes": [],
     "mensajes": {
@@ -222,7 +223,8 @@
       "238700": 166,
       "238709": 167,
       "238711": 168,
-      "238712": 169
+      "238712": 169,
+      "238721": 170
     },
     "urls": [
       {
@@ -236,6 +238,10 @@
       {
         "url": "https://link.bytelix.com/faVNQ",
         "t": 1798018730.995599
+      },
+      {
+        "url": "https://link.bytelix.com/VdSbZ",
+        "t": 1798019751.7817204
       }
     ],
     "documentos": {}
@@ -3165,6 +3171,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6618
+    },
+    "238721": {
+      "offer": {
+        "message_id": 238721,
+        "title": "Suchard Turrón de Chocolate con Leche y Arroz Inflado",
+        "discount_percent": 0,
+        "text": "3❌2!\n\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 Suchard Turrón de Chocolate con Leche y Arroz Inflado, 230g | Una deliciosa combinación de chocolate con leche y arroz inflado para disfrutar del auténtico sabor de la Navidad\n\nENLACE --> https://link.bytelix.com/VdSbZ\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6SBayuah7cI8PbR6-T-Ea2ZdA7RmHgAAl4SaxsMYFhRC5ieHDB1DvQBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/VdSbZ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/VdSbZ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6619
     }
   }
 }
