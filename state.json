@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334489,
+  "last_update_id": 83334490,
   "canal": {
     "enviadas": [
       238236,
@@ -126,7 +126,8 @@
       238731,
       238732,
       238733,
-      238734
+      238734,
+      238735
     ],
     "pendientes": [],
     "mensajes": {
@@ -245,7 +246,8 @@
       "238731": 177,
       "238732": 178,
       "238733": 179,
-      "238734": 180
+      "238734": 180,
+      "238735": 181
     },
     "urls": [
       {
@@ -307,6 +309,10 @@
       {
         "url": "https://link.bytelix.com/XCUxp",
         "t": 1798021343.3612676
+      },
+      {
+        "url": "https://link.bytelix.com/HM7CM",
+        "t": 1798021458.5998769
       }
     ],
     "documentos": {}
@@ -3536,6 +3542,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6629
+    },
+    "238735": {
+      "offer": {
+        "message_id": 238735,
+        "title": "L'Oréal Paris Elvive Total Repair 5 Champú, Keratina",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 L'Oréal Paris Elvive Total Repair 5 Champú, 400ml | Con Keratina, Cabello Reparado con Brillo Sedoso, Suaviza y Desenreda, Todo Tipo de Pelo, Total Repair 5\n\nENLACE --> https://link.bytelix.com/HM7CM\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6SPayuhMwN8DJB8CjnyjeGIDNy0EJEAAnoSaxsMYFhR_tTlx7h0W4oBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/HM7CM",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/HM7CM",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6630
     }
   }
 }
