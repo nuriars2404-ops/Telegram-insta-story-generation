@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334466,
+  "last_update_id": 83334467,
   "canal": {
     "enviadas": [
       238236,
@@ -113,7 +113,8 @@
       238699,
       238700,
       238709,
-      238711
+      238711,
+      238712
     ],
     "pendientes": [],
     "mensajes": {
@@ -220,7 +221,8 @@
       "238699": 165,
       "238700": 166,
       "238709": 167,
-      "238711": 168
+      "238711": 168,
+      "238712": 169
     },
     "urls": [
       {
@@ -230,6 +232,10 @@
       {
         "url": "https://link.bytelix.com/ZFObM",
         "t": 1798018316.0787134
+      },
+      {
+        "url": "https://link.bytelix.com/faVNQ",
+        "t": 1798018730.995599
       }
     ],
     "documentos": {}
@@ -3134,6 +3140,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6617
+    },
+    "238712": {
+      "offer": {
+        "message_id": 238712,
+        "title": "Amazon Echo Spot, Blanco, Despertador inteligente",
+        "discount_percent": 63,
+        "text": "💸 DESCUENTO: 63%\n✅ Precio: 44,99 €\n❌ Precio recomendado: 119,99€\n\n🔥 Amazon Echo Spot, Blanco | Despertador inteligente, Sonido de calidad, Con acceso anticipado a Alexa+\n\nENLACE --> https://link.bytelix.com/faVNQ\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "119,99€",
+        "final_price": "44,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/faVNQ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/faVNQ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/23/0ca2fac90827.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6618
     }
   }
 }
