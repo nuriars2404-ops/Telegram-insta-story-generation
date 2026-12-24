@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334598,
+  "last_update_id": 83334599,
   "canal": {
     "enviadas": [
       238236,
@@ -162,7 +162,8 @@
       238824,
       238825,
       238826,
-      238828
+      238828,
+      238831
     ],
     "pendientes": [],
     "mensajes": {
@@ -315,7 +316,8 @@
       "238820": 211,
       "238824": 212,
       "238825": 213,
-      "238826": 214
+      "238826": 214,
+      "238831": 215
     },
     "urls": [
       {
@@ -437,6 +439,10 @@
       {
         "url": "https://link.bytelix.com/lzxcW",
         "t": 1798119138.8734624
+      },
+      {
+        "url": "https://link.bytelix.com/hYmcG",
+        "t": 1798124522.6409426
       }
     ],
     "documentos": {}
@@ -4741,6 +4747,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6678
+    },
+    "238831": {
+      "offer": {
+        "message_id": 238831,
+        "title": "Pocket Cámara Vlog con Lente Giratoria 240°, 32 GB, Negro",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 79,99 €\n❌ PRECIO RECOMENDADO:: 169,99€\n\n🔥 Pocket Cámara Vlog con Lente Giratoria 240°, 32 GB, Control Inalámbrico 3 en 1 (Micrófono, Mando y Botón de 5 Vías), Camara de Video Portátil Regalo para Principiantes, Uso Diario y Viajes, Negro\n\nENLACE --> https://link.bytelix.com/hYmcG\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "169,99€",
+        "final_price": "79,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/hYmcG",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/hYmcG",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/0922d0c9a9b0.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6679
     }
   }
 }
