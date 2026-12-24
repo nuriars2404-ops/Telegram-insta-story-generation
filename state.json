@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334578,
+  "last_update_id": 83334579,
   "canal": {
     "enviadas": [
       238236,
@@ -155,7 +155,8 @@
       238801,
       238807,
       238811,
-      238812
+      238812,
+      238813
     ],
     "pendientes": [],
     "mensajes": {
@@ -302,7 +303,8 @@
       "238801": 205,
       "238807": 206,
       "238811": 207,
-      "238812": 208
+      "238812": 208,
+      "238813": 209
     },
     "urls": [
       {
@@ -396,6 +398,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3gUAJAa",
         "t": 1798105099.447932
+      },
+      {
+        "url": "https://link.bytelix.com/WeLEb",
+        "t": 1798106511.1680932
       }
     ],
     "documentos": {}
@@ -4525,6 +4531,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6671
+    },
+    "238813": {
+      "offer": {
+        "message_id": 238813,
+        "title": "STEINBACH Brida para Skimmer S1 060904",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 3,34 €\n❌ PRECIO RECOMENDADO:: 6,99€\n\n🔥 STEINBACH Brida para Skimmer S1 060904 (21,2 x 20,6 cm)\n\nENLACE --> https://link.bytelix.com/WeLEb\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "6,99€",
+        "final_price": "3,34 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/WeLEb",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/WeLEb",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/e40f83fa1dbe.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6672
     }
   }
 }
