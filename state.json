@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334567,
+  "last_update_id": 83334569,
   "canal": {
     "enviadas": [
       238236,
@@ -4307,6 +4307,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6658
+    },
+    "238802": {
+      "offer": {
+        "message_id": 238802,
+        "title": "Colonia AURUMLUXE Yara Lattafa, Rosa, Perfumes de Mujer",
+        "discount_percent": 37,
+        "text": "💸 DESCUENTO: 37%\n✅ Precio: 18,99 €\n❌ Antes: 29,99€\n\n🔥 AURUMLUXE Yara Lattafa, Yara Rosa, Perfumes de Mujer, Perfumes Arabes Mujer, Regalos Originales para Mujer, Colonia Mujer, Perfume Arabes Originales, Eau de Parfum 100 ml\n\nENLACE --> https://s.click.aliexpress.com/e/_c38Ya0xs",
+        "original_price": "29,99€",
+        "final_price": "18,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c38Ya0xs",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c38Ya0xs",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/6b1c19e86e31.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6659
+    },
+    "238803": {
+      "offer": {
+        "message_id": 238803,
+        "title": "Aigostar Sandwichera Grill con Revestimiento Antiadherente",
+        "discount_percent": 21,
+        "text": "💸 DESCUENTO: 21%\n✅ Precio: 15,85 €\n❌ Antes: 19,99€\n\n🔥 Aigostar Sandwichera Grill con Revestimiento Antiadherente 750 W – Tamaño Compacto con Compartimento para Cable, LED Indicadores, Libre de BPA, Almacenamiento Vertical | Lirosta\n\nENLACE --> https://s.click.aliexpress.com/e/_c4PmqDsm",
+        "original_price": "19,99€",
+        "final_price": "15,85 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4PmqDsm",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4PmqDsm",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/76f3c73cb788.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6661
     }
   }
 }
