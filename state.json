@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334541,
+  "last_update_id": 83334542,
   "canal": {
     "enviadas": [
       238236,
@@ -133,7 +133,8 @@
       238760,
       238763,
       238764,
-      238775
+      238775,
+      238776
     ],
     "pendientes": [],
     "mensajes": {
@@ -269,6 +270,10 @@
       {
         "url": "https://link.bytelix.com/bVgAs",
         "t": 1798102519.7655077
+      },
+      {
+        "url": "https://link.bytelix.com/ppvxY",
+        "t": 1798102613.114362
       }
     ],
     "documentos": {}
@@ -3673,6 +3678,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6636
+    },
+    "238776": {
+      "offer": {
+        "message_id": 238776,
+        "title": "Ggaimwf Cortinas navideñas para Sala de Estar Étnica Hobo",
+        "discount_percent": 69,
+        "text": "💸 DESCUENTO: 69%\n✅ Precio: 6,75 €\n❌ Precio mediano: 21,83€\n\n🔥 ggaimwf Cortinas navideñas para Sala de Estar Étnica Hobo Cortinas geométricas Feliz Navidad Cortinas para Dormitorio Decor de Ventanas Invierno Moderna Cortina divisoria Interior 107x160cm 1 Panel\n\nENLACE --> https://link.bytelix.com/ppvxY\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "21,83€",
+        "final_price": "6,75 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ppvxY",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/ppvxY",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/1475b0cdbdb6.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": null
     }
   }
 }
