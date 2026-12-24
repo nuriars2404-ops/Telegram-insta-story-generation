@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334572,
+  "last_update_id": 83334573,
   "canal": {
     "enviadas": [
       238236,
@@ -152,7 +152,8 @@
       238798,
       238799,
       238800,
-      238801
+      238801,
+      238807
     ],
     "pendientes": [],
     "mensajes": {
@@ -296,7 +297,8 @@
       "238798": 202,
       "238799": 203,
       "238800": 204,
-      "238801": 205
+      "238801": 205,
+      "238807": 206
     },
     "urls": [
       {
@@ -378,6 +380,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c2JHf5GA",
         "t": 1798104847.1558669
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4mg6Stk",
+        "t": 1798105000.3641212
       }
     ],
     "documentos": {}
@@ -4382,6 +4388,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6663
+    },
+    "238807": {
+      "offer": {
+        "message_id": 238807,
+        "title": "DASCK Carro Plegable 120 kg",
+        "discount_percent": 22,
+        "text": "💸 DESCUENTO: 22%\n✅ Precio: 35,24 €\n❌ Antes: 44,90€\n\n🔥 DASCK Carro Plegable 120 kg | Metálico con Mango Ajustable y Ruedas 360° | Tela Resistente Oxford 600D\n\nENLACE --> https://s.click.aliexpress.com/e/_c4mg6Stk",
+        "original_price": "44,90€",
+        "final_price": "35,24 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4mg6Stk",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4mg6Stk",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/8c0710c5ac1e.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6665
     }
   }
 }
