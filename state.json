@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334549,
+  "last_update_id": 83334550,
   "canal": {
     "enviadas": [
       238236,
@@ -140,7 +140,8 @@
       238780,
       238781,
       238782,
-      238783
+      238783,
+      238784
     ],
     "pendientes": [],
     "mensajes": {
@@ -272,13 +273,10 @@
       "238780": 190,
       "238781": 191,
       "238782": 192,
-      "238783": 193
+      "238783": 193,
+      "238784": 194
     },
     "urls": [
-      {
-        "url": "https://t.me/superchollazosysorteos/238764",
-        "t": 1798059632.826244
-      },
       {
         "url": "https://link.bytelix.com/bVgAs",
         "t": 1798102519.7655077
@@ -310,6 +308,10 @@
       {
         "url": "https://t.me/superchollazosysorteos/238783",
         "t": 1798102810.5730546
+      },
+      {
+        "url": "https://link.bytelix.com/3J8fe",
+        "t": 1798102844.7064116
       }
     ],
     "documentos": {}
@@ -3889,6 +3891,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6642
+    },
+    "238784": {
+      "offer": {
+        "message_id": 238784,
+        "title": "Tommy Hilfiger Camiseta de Manga Corta Unisex TH X CF1 Shield",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 67%\n✅ Precio: 13,12 €\n❌ Antes: 39,90€\n\n🔥 Tommy Hilfiger Camiseta de Manga Corta Unisex TH X CF1 Shield tee con Logotipo Grande, Blanco (White), XXS\n\nENLACE --> https://link.bytelix.com/3J8fe\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,90€",
+        "final_price": "13,12 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/3J8fe",
+        "size": "XXS",
+        "affiliate_url": "https://link.bytelix.com/3J8fe",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/168c3af53bba.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6643
     }
   }
 }
