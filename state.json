@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334638,
+  "last_update_id": 83334639,
   "canal": {
     "enviadas": [
       238236,
@@ -165,7 +165,8 @@
       238828,
       238831,
       238844,
-      238849
+      238849,
+      238871
     ],
     "pendientes": [],
     "mensajes": {
@@ -321,7 +322,8 @@
       "238826": 214,
       "238831": 215,
       "238844": 216,
-      "238849": 217
+      "238849": 217,
+      "238871": 218
     },
     "urls": [
       {
@@ -455,6 +457,10 @@
       {
         "url": "https://link.bytelix.com/gvtrj",
         "t": 1798129903.8411953
+      },
+      {
+        "url": "https://link.bytelix.com/yrdi3",
+        "t": 1798140705.8490734
       }
     ],
     "documentos": {}
@@ -4859,6 +4865,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6683
+    },
+    "238871": {
+      "offer": {
+        "message_id": 238871,
+        "title": "MoKo Funda para 6\" Kindle Basic 2026, Ube, Suave",
+        "discount_percent": 58,
+        "text": "💸 DESCUENTO: 58%\n✅ Precio: 16,99 €\n❌ PRECIO RECOMENDADO:: 39,99€\n\n🔥 MoKo Funda para 6\" Kindle Basic 2026 (Nuevo Generación), Ube | Carcasa Trasera de TPU Transparente, Suave, Flexible y Ultraclaro, Auto Activación/Reposo para Amazon Kindle Aluminio\n\nENLACE --> https://link.bytelix.com/yrdi3\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "39,99€",
+        "final_price": "16,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/yrdi3",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/yrdi3",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/fa3a36a5e8bf.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6684
     }
   }
 }
