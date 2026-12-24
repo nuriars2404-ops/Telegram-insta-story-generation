@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334565,
+  "last_update_id": 83334566,
   "canal": {
     "enviadas": [
       238236,
@@ -150,7 +150,8 @@
       238795,
       238796,
       238798,
-      238799
+      238799,
+      238800
     ],
     "pendientes": [],
     "mensajes": {
@@ -292,7 +293,8 @@
       "238795": 200,
       "238796": 201,
       "238798": 202,
-      "238799": 203
+      "238799": 203,
+      "238800": 204
     },
     "urls": [
       {
@@ -366,6 +368,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4k7dtKK",
         "t": 1798104772.7180245
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3UbKiL0",
+        "t": 1798104810.6774435
       }
     ],
     "documentos": {}
@@ -4245,6 +4251,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6656
+    },
+    "238800": {
+      "offer": {
+        "message_id": 238800,
+        "title": "Pack Bergner de desayuno",
+        "discount_percent": 32,
+        "text": "💸 DESCUENTO: 32%\n✅ Precio: 13,60 €\n❌ Antes: 19,99€\n\n🔥 Pack Bergner de desayuno: sandwichera Copper de 750 W antiadherente y set de 4 tazas Casa Benetton de 360 ml de rayas de colores\n\nENLACE --> https://s.click.aliexpress.com/e/_c3UbKiL0",
+        "original_price": "19,99€",
+        "final_price": "13,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3UbKiL0",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3UbKiL0",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/68a1b8fa30d0.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6657
     }
   }
 }
