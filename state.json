@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334566,
+  "last_update_id": 83334567,
   "canal": {
     "enviadas": [
       238236,
@@ -151,7 +151,8 @@
       238796,
       238798,
       238799,
-      238800
+      238800,
+      238801
     ],
     "pendientes": [],
     "mensajes": {
@@ -294,7 +295,8 @@
       "238796": 201,
       "238798": 202,
       "238799": 203,
-      "238800": 204
+      "238800": 204,
+      "238801": 205
     },
     "urls": [
       {
@@ -372,6 +374,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3UbKiL0",
         "t": 1798104810.6774435
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c2JHf5GA",
+        "t": 1798104847.1558669
       }
     ],
     "documentos": {}
@@ -4276,6 +4282,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6657
+    },
+    "238801": {
+      "offer": {
+        "message_id": 238801,
+        "title": "Juego WOOMAX Cocinita infantil de madera, cocina para niños",
+        "discount_percent": 23,
+        "text": "💸 DESCUENTO: 23%\n✅ Precio: 54,11 €\n❌ Antes: 69,99€\n\n🔥 WOOMAX - Cocinita infantil de madera, 60x30x85 cm, Cocina de juguete de madera, Fregadero con grifo extensible, Cocinita de juguete, Juego de cocina para niños, cocinita madera infantil, cocinitas infantiles, utensilios de cocina, juegos de simulación\n\nENLACE --> https://s.click.aliexpress.com/e/_c2JHf5GA",
+        "original_price": "69,99€",
+        "final_price": "54,11 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c2JHf5GA",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2JHf5GA",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/2fda3f8eaca7.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6658
     }
   }
 }
