@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334563,
+  "last_update_id": 83334564,
   "canal": {
     "enviadas": [
       238236,
@@ -148,7 +148,8 @@
       238793,
       238794,
       238795,
-      238796
+      238796,
+      238798
     ],
     "pendientes": [],
     "mensajes": {
@@ -288,7 +289,8 @@
       "238793": 198,
       "238794": 199,
       "238795": 200,
-      "238796": 201
+      "238796": 201,
+      "238798": 202
     },
     "urls": [
       {
@@ -354,6 +356,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c34vuW2A",
         "t": 1798104674.661581
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3qa5dVo",
+        "t": 1798104739.379028
       }
     ],
     "documentos": {}
@@ -4183,6 +4189,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6654
+    },
+    "238798": {
+      "offer": {
+        "message_id": 238798,
+        "title": "CB Sports Canasta de baloncesto infantil con retorno de balón",
+        "discount_percent": 25,
+        "text": "💸 DESCUENTO: 25%\n✅ Precio: 27,11 €\n❌ Antes: 35,99€\n\n🔥 CB Sports - Canasta de baloncesto infantil con retorno de balón, estructura metálica 41 x 80 x 120 cm, balón e hinchador incluidos, ideal para jugar en casa\n\nENLACE --> https://s.click.aliexpress.com/e/_c3qa5dVo",
+        "original_price": "35,99€",
+        "final_price": "27,11 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3qa5dVo",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3qa5dVo",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/97ab3ee34581.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6655
     }
   }
 }
