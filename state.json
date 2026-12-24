@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334579,
+  "last_update_id": 83334581,
   "canal": {
     "enviadas": [
       238236,
@@ -156,7 +156,8 @@
       238807,
       238811,
       238812,
-      238813
+      238813,
+      238815
     ],
     "pendientes": [],
     "mensajes": {
@@ -304,7 +305,8 @@
       "238807": 206,
       "238811": 207,
       "238812": 208,
-      "238813": 209
+      "238813": 209,
+      "238815": 210
     },
     "urls": [
       {
@@ -402,6 +404,10 @@
       {
         "url": "https://link.bytelix.com/WeLEb",
         "t": 1798106511.1680932
+      },
+      {
+        "url": "https://link.bytelix.com/r8QgF",
+        "t": 1798107001.1293895
       }
     ],
     "documentos": {}
@@ -4556,6 +4562,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6672
+    },
+    "238815": {
+      "offer": {
+        "message_id": 238815,
+        "title": "Crocs Crocband Zueco, Gris Pizarra/Azul Marino, Niños",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 20,93 €\n❌ Precio recomendado: 44,99€\n\n🔥 Crocs Crocband Zueco, Gris Pizarra/Azul Marino, Niños, EU 36-37 | Zueco Croslite ligero; orificios de ventilación; correa de talón giratoria; fácil de limpiar; comodidad Crocs icónica\n\nVARIAS TALLAS Y COLORES DISPONIBLES\n\nENLACE --> https://link.bytelix.com/r8QgF\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "44,99€",
+        "final_price": "20,93 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/r8QgF",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/r8QgF",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/ed31c1539b08.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6673
     }
   }
 }
