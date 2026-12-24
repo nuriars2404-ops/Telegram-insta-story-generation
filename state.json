@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334555,
+  "last_update_id": 83334557,
   "canal": {
     "enviadas": [
       238236,
@@ -3978,6 +3978,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6645
+    },
+    "238790": {
+      "offer": {
+        "message_id": 238790,
+        "title": "Carrito de Compra Plegable con Bolsa Térmica Impermeable",
+        "discount_percent": 23,
+        "text": "💸 DESCUENTO: 23%\n✅ Precio: 27,81 €\n❌ Antes: 35,90€\n\n🔥 Carrito de Compra Plegable con Bolsa Térmica Impermeable y 4 Ruedas,Ligero, 94x44x38cm,40 litros,Resistente y Reutilizable,Carro de Compra Plegable, 4 Ruedas de Alta Resistencia,Carro Compra. (COMPRA-001)\n\nENLACE --> https://s.click.aliexpress.com/e/_c3RHo3m2",
+        "original_price": "35,90€",
+        "final_price": "27,81 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3RHo3m2",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3RHo3m2",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/6f805b580604.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6646
+    },
+    "238791": {
+      "offer": {
+        "message_id": 238791,
+        "title": "Aktive Botella térmica, 2 litros, color negro",
+        "discount_percent": 20,
+        "text": "💸 DESCUENTO: 20%\n✅ Precio: 13,99 €\n❌ Antes: 17,45€\n\n🔥 Aktive - Botella térmica, 1,2 litros, color negro, acero inoxidable 18/8, medidas 9,5x9,5x28 cm, tapón hermético antifugas, incluye taza, asa tipo correa, libre de BPA, base antideslizante, botella agua térmica, botellas termo\n\nENLACE --> https://s.click.aliexpress.com/e/_c2uTRbew",
+        "original_price": "17,45€",
+        "final_price": "13,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c2uTRbew",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2uTRbew",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/f99700cd0495.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6648
     }
   }
 }
