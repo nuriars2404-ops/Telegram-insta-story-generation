@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334571,
+  "last_update_id": 83334572,
   "canal": {
     "enviadas": [
       238236,
@@ -4357,6 +4357,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6661
+    },
+    "238806": {
+      "offer": {
+        "message_id": 238806,
+        "title": "Móvil Xiaomi Redmi Note 17 4G NFC 6, Batería 7700 mAh",
+        "discount_percent": 29,
+        "text": "💸 DESCUENTO: 29%\n✅ Precio: 211,84 €\n❌ Antes: 299,99€\n\n🔥 Móvil Xiaomi Redmi Note 17 4G NFC 6,99\" 256 GB + 6 GB RAM y 128GB+4 GB RAM Snapdragon 6s Gen 2 , Batería 7700 mAh ,Cámara principal de 50 MP Versión ES (Cargador no Incluido )\n\nENLACE --> https://s.click.aliexpress.com/e/_c3hlhvhY",
+        "original_price": "299,99€",
+        "final_price": "211,84 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3hlhvhY",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3hlhvhY",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/d864b83b215c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6663
     }
   }
 }
