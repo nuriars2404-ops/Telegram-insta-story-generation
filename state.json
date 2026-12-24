@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334592,
+  "last_update_id": 83334593,
   "canal": {
     "enviadas": [
       238236,
@@ -160,7 +160,8 @@
       238815,
       238820,
       238824,
-      238825
+      238825,
+      238826
     ],
     "pendientes": [],
     "mensajes": {
@@ -312,7 +313,8 @@
       "238815": 210,
       "238820": 211,
       "238824": 212,
-      "238825": 213
+      "238825": 213,
+      "238826": 214
     },
     "urls": [
       {
@@ -426,6 +428,10 @@
       {
         "url": "https://link.bytelix.com/ONi2L",
         "t": 1798113702.1761708
+      },
+      {
+        "url": "https://link.bytelix.com/4E6Ph",
+        "t": 1798115523.340397
       }
     ],
     "documentos": {}
@@ -4680,6 +4686,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6676
+    },
+    "238826": {
+      "offer": {
+        "message_id": 238826,
+        "title": "NUNUYAYA Charms Abaloriosde Cuentas Plata de Ley",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 9,99 €\n❌ PRECIO MEDIANO:: 19,99€\n\n🔥 NUNUYAYA Charms Abaloriosde Cuentas Plata de Ley 925 con Circonita Cúbica Skull and Crossbones Charms Colgante Compatible con Mujer Europeo Pulsera Collar Halloween\n\nENLACE --> https://link.bytelix.com/4E6Ph\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "19,99€",
+        "final_price": "9,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/4E6Ph",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/4E6Ph",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/15d869c76eb5.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6677
     }
   }
 }
