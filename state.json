@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334554,
+  "last_update_id": 83334555,
   "canal": {
     "enviadas": [
       238236,
@@ -142,7 +142,8 @@
       238782,
       238783,
       238784,
-      238786
+      238786,
+      238789
     ],
     "pendientes": [],
     "mensajes": {
@@ -276,7 +277,8 @@
       "238782": 192,
       "238783": 193,
       "238784": 194,
-      "238786": 195
+      "238786": 195,
+      "238789": 196
     },
     "urls": [
       {
@@ -318,6 +320,10 @@
       {
         "url": "https://link.bytelix.com/BKi3k",
         "t": 1798102940.15635
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c2zwgpKS",
+        "t": 1798104478.024703
       }
     ],
     "documentos": {}
@@ -3947,6 +3953,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": null
+    },
+    "238789": {
+      "offer": {
+        "message_id": 238789,
+        "title": "SONGMICS Zapatero 4 Niveles, Estrecho para Entrada, Metal",
+        "discount_percent": 20,
+        "text": "💸 DESCUENTO: 20%\n✅ Precio: 11,15 €\n❌ Antes: 13,99€\n\n🔥 SONGMICS Zapatero, 4 Niveles, Zapatero Estrecho para Entrada, Organizador de Zapatos, Metal, Armario para Salón, Apilable, 30 x 45 x 66 cm, Negro\n\nENLACE --> https://s.click.aliexpress.com/e/_c2zwgpKS",
+        "original_price": "13,99€",
+        "final_price": "11,15 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c2zwgpKS",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2zwgpKS",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/9f1ba8d36860.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6645
     }
   }
 }
