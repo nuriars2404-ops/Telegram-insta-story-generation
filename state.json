@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334538,
+  "last_update_id": 83334541,
   "canal": {
     "enviadas": [
       238236,
@@ -132,7 +132,8 @@
       238739,
       238760,
       238763,
-      238764
+      238764,
+      238775
     ],
     "pendientes": [],
     "mensajes": {
@@ -257,92 +258,17 @@
       "238739": 183,
       "238760": 184,
       "238763": 185,
-      "238764": 186
+      "238764": 186,
+      "238775": 187
     },
     "urls": [
       {
-        "url": "https://t.me/superchollazosysorteos/238709",
-        "t": 1798016436.3141146
-      },
-      {
-        "url": "https://link.bytelix.com/ZFObM",
-        "t": 1798018316.0787134
-      },
-      {
-        "url": "https://link.bytelix.com/faVNQ",
-        "t": 1798018730.995599
-      },
-      {
-        "url": "https://link.bytelix.com/VdSbZ",
-        "t": 1798019751.7817204
-      },
-      {
-        "url": "https://link.bytelix.com/nfHzY",
-        "t": 1798019827.6657891
-      },
-      {
-        "url": "https://link.bytelix.com/AnrP9",
-        "t": 1798019896.779209
-      },
-      {
-        "url": "https://link.bytelix.com/aftT2",
-        "t": 1798019997.7996862
-      },
-      {
-        "url": "https://link.bytelix.com/xpmqT",
-        "t": 1798020340.1566153
-      },
-      {
-        "url": "https://link.bytelix.com/brPaN",
-        "t": 1798020498.6114602
-      },
-      {
-        "url": "https://link.bytelix.com/SW0Pe",
-        "t": 1798020563.1313214
-      },
-      {
-        "url": "https://link.bytelix.com/ZgHKE",
-        "t": 1798020736.7885468
-      },
-      {
-        "url": "https://link.bytelix.com/yAVQP",
-        "t": 1798020828.4955816
-      },
-      {
-        "url": "https://link.bytelix.com/wHMTg",
-        "t": 1798020935.538129
-      },
-      {
-        "url": "https://link.bytelix.com/9iaSQ",
-        "t": 1798021243.655148
-      },
-      {
-        "url": "https://link.bytelix.com/XCUxp",
-        "t": 1798021343.3612676
-      },
-      {
-        "url": "https://link.bytelix.com/HM7CM",
-        "t": 1798021458.5998769
-      },
-      {
-        "url": "https://link.bytelix.com/wMl6o",
-        "t": 1798021710.6633468
-      },
-      {
-        "url": "https://link.bytelix.com/B8bBK",
-        "t": 1798021868.20291
-      },
-      {
-        "url": "https://link.bytelix.com/MB4ub",
-        "t": 1798052515.0740871
-      },
-      {
-        "url": "https://link.bytelix.com/F4KBO",
-        "t": 1798057911.9655468
-      },
-      {
         "url": "https://t.me/superchollazosysorteos/238764",
         "t": 1798059632.826244
+      },
+      {
+        "url": "https://link.bytelix.com/bVgAs",
+        "t": 1798102519.7655077
       }
     ],
     "documentos": {}
@@ -3722,6 +3648,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6635
+    },
+    "238775": {
+      "offer": {
+        "message_id": 238775,
+        "title": "Auriculares Inalambricos Bluetooth 5.4, 48 EQ vía App",
+        "discount_percent": 69,
+        "text": "💸 DESCUENTO: 69%\n✅ Precio: 21,99 €\n❌ El precio más bajo de los últimos 30 días: 69,99€\n\n🔥 Auriculares Inalambricos Bluetooth 5.4, 2026 Auriculares Bluetooth 40H | 48 EQ vía App, 100+ Rumori Bianchi, 4 ENC Cancelación de Ruido Mics, Cascos Inalambricos Bluetooth, Audifonos IP7 Impermeable\n\nENLACE --> https://link.bytelix.com/bVgAs\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": "21,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/bVgAs",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/bVgAs",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/b80a7c79c767.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6636
     }
   }
 }
