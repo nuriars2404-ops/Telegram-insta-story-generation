@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334585,
+  "last_update_id": 83334586,
   "canal": {
     "enviadas": [
       238236,
@@ -157,7 +157,8 @@
       238811,
       238812,
       238813,
-      238815
+      238815,
+      238820
     ],
     "pendientes": [],
     "mensajes": {
@@ -306,7 +307,8 @@
       "238811": 207,
       "238812": 208,
       "238813": 209,
-      "238815": 210
+      "238815": 210,
+      "238820": 211
     },
     "urls": [
       {
@@ -408,6 +410,10 @@
       {
         "url": "https://link.bytelix.com/r8QgF",
         "t": 1798107001.1293895
+      },
+      {
+        "url": "https://link.bytelix.com/Qu0Pb",
+        "t": 1798107110.6756
       }
     ],
     "documentos": {}
@@ -4587,6 +4593,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6673
+    },
+    "238820": {
+      "offer": {
+        "message_id": 238820,
+        "title": "Sudadera Jack & Jones Jcogravity",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 23,99 €\n❌ Precio recomendado: 59,99€\n\n🔥 Jack & Jones Jcogravity - Sudadera con Capucha y Cremallera para Hombre (1 Unidad)\n\nVARIAS TALLAS Y COLORES DISPONIBLES\n\nENLACE --> https://link.bytelix.com/Qu0Pb\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "59,99€",
+        "final_price": "23,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Qu0Pb",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Qu0Pb",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/dcfdd6f47bc4.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6674
     }
   }
 }
