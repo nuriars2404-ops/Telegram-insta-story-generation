@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334616,
+  "last_update_id": 83334617,
   "canal": {
     "enviadas": [
       238236,
@@ -164,7 +164,8 @@
       238826,
       238828,
       238831,
-      238844
+      238844,
+      238849
     ],
     "pendientes": [],
     "mensajes": {
@@ -319,7 +320,8 @@
       "238825": 213,
       "238826": 214,
       "238831": 215,
-      "238844": 216
+      "238844": 216,
+      "238849": 217
     },
     "urls": [
       {
@@ -449,6 +451,10 @@
       {
         "url": "https://link.bytelix.com/el4m7",
         "t": 1798128372.352369
+      },
+      {
+        "url": "https://link.bytelix.com/gvtrj",
+        "t": 1798129903.8411953
       }
     ],
     "documentos": {}
@@ -4828,6 +4834,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6682
+    },
+    "238849": {
+      "offer": {
+        "message_id": 238849,
+        "title": "PUMA Camiseta de fútbol teamRISE, Listo para Cada Partido",
+        "discount_percent": 59,
+        "text": "💸 DESCUENTO: 59%\n✅ Precio: 6,12 €\n❌ PRECIO RECOMENDADO:: 14,95€\n\n🔥 PUMA Camiseta de fútbol teamRISE, Electric Blue Lemonade-Black-White, 116 | Listo para Cada Partido, la tecnología dryCELL Absorbe la Humedad y los puños de Malla en Contraste Dan Estilo\n\nENLACE --> https://link.bytelix.com/gvtrj\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "14,95€",
+        "final_price": "6,12 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/gvtrj",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/gvtrj",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/05b81d3210b8.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6683
     }
   }
 }
