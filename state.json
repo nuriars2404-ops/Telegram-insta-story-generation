@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334576,
+  "last_update_id": 83334578,
   "canal": {
     "enviadas": [
       238236,
@@ -153,7 +153,9 @@
       238799,
       238800,
       238801,
-      238807
+      238807,
+      238811,
+      238812
     ],
     "pendientes": [],
     "mensajes": {
@@ -298,7 +300,9 @@
       "238799": 203,
       "238800": 204,
       "238801": 205,
-      "238807": 206
+      "238807": 206,
+      "238811": 207,
+      "238812": 208
     },
     "urls": [
       {
@@ -384,6 +388,14 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4mg6Stk",
         "t": 1798105000.3641212
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4CO4WBC",
+        "t": 1798105095.1067867
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3gUAJAa",
+        "t": 1798105099.447932
       }
     ],
     "documentos": {}
@@ -4463,6 +4475,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6668
+    },
+    "238811": {
+      "offer": {
+        "message_id": 238811,
+        "title": "Pack 24 seven up 7up zero azucar 330 ml lata",
+        "discount_percent": 28,
+        "text": "💸 DESCUENTO: 28%\n✅ Precio: 13,65 €\n❌ Antes: 18,99€\n\n🔥 pack 24 seven up 7up zero azucar 330 ml lata\n\nENLACE --> https://s.click.aliexpress.com/e/_c4CO4WBC",
+        "original_price": "18,99€",
+        "final_price": "13,65 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4CO4WBC",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4CO4WBC",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/eaa64761ca38.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6670
+    },
+    "238812": {
+      "offer": {
+        "message_id": 238812,
+        "title": "Pack 24 nestea sabor limon, azucar, maracuya",
+        "discount_percent": 22,
+        "text": "💸 DESCUENTO: 22%\n✅ Precio: 19,58 €\n❌ Antes: 24,99€\n\n🔥 pack 24 nestea sabor limon, limon sin azucar, maracuya, melocoton y frutos rojos 330ml ( cada pack es de un unico sabor)\n\nENLACE --> https://s.click.aliexpress.com/e/_c3gUAJAa",
+        "original_price": "24,99€",
+        "final_price": "19,58 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3gUAJAa",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3gUAJAa",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/84f8153f37a1.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6671
     }
   }
 }
