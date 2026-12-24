@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334561,
+  "last_update_id": 83334562,
   "canal": {
     "enviadas": [
       238236,
@@ -147,7 +147,8 @@
       238792,
       238793,
       238794,
-      238795
+      238795,
+      238796
     ],
     "pendientes": [],
     "mensajes": {
@@ -286,7 +287,8 @@
       "238792": 197,
       "238793": 198,
       "238794": 199,
-      "238795": 200
+      "238795": 200,
+      "238796": 201
     },
     "urls": [
       {
@@ -348,6 +350,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3o7w2qI",
         "t": 1798104642.05011
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c34vuW2A",
+        "t": 1798104674.661581
       }
     ],
     "documentos": {}
@@ -4152,6 +4158,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6653
+    },
+    "238796": {
+      "offer": {
+        "message_id": 238796,
+        "title": "Aktive Camping Mesa plegable camping, topes antivuelco",
+        "discount_percent": 20,
+        "text": "💸 DESCUENTO: 20%\n✅ Precio: 14,75 €\n❌ Antes: 18,45€\n\n🔥 Aktive Camping - Mesa plegable camping, 43x40x31 cm, topes antivuelco, estructura acero, peso máximo soportado 30 kg, bolsa transporte asa hombro, mesa camping plegable\n\nENLACE --> https://s.click.aliexpress.com/e/_c34vuW2A",
+        "original_price": "18,45€",
+        "final_price": "14,75 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c34vuW2A",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c34vuW2A",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/962dc4ca96b4.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6654
     }
   }
 }
