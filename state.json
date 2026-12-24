@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334607,
+  "last_update_id": 83334608,
   "canal": {
     "enviadas": [
       238236,
@@ -4772,6 +4772,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6679
+    },
+    "238840": {
+      "offer": {
+        "message_id": 238840,
+        "title": "Air DryBold Elite, Sealing Technology, More Polished Finish",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 23,23 €\n❌ Antes: 49,90€\n\n🔥 Air DryBold Elite | Sealing Technology, More Polished Finish, Effortlessly Mold, Anti-Frizz, More Precise and Controlled Hairstyles, 1200W\n\nENLACE --> https://link.bytelix.com/nn3k7\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "49,90€",
+        "final_price": "23,23 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/nn3k7",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/nn3k7",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/61b097d68a6a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6680
     }
   }
 }
