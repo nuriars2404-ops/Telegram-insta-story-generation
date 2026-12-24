@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334594,
+  "last_update_id": 83334595,
   "canal": {
     "enviadas": [
       238236,
@@ -161,7 +161,8 @@
       238820,
       238824,
       238825,
-      238826
+      238826,
+      238828
     ],
     "pendientes": [],
     "mensajes": {
@@ -432,6 +433,10 @@
       {
         "url": "https://link.bytelix.com/4E6Ph",
         "t": 1798115523.340397
+      },
+      {
+        "url": "https://link.bytelix.com/lzxcW",
+        "t": 1798119138.8734624
       }
     ],
     "documentos": {}
@@ -4711,6 +4716,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6677
+    },
+    "238828": {
+      "offer": {
+        "message_id": 238828,
+        "title": "Reloj VRPEFIT Smartwatch Hombre Mujer, Inteligente con Alexa",
+        "discount_percent": 65,
+        "text": "💸 DESCUENTO: 65%\n✅ Precio: 45,11 €\n❌ PRECIO RECOMENDADO:: 129,99€\n\n🔥 VRPEFIT Smartwatch Hombre Mujer, Reloj Inteligente con Alexa, Pantalla Táctil HD 1.8\", Llamadas Bluetooth, Notificaciones de WhatsApp, Pulsómetro, SpO2, Sueño, 120+ Modos Deportivos, IP68, Android/iOS\n\nENLACE --> https://link.bytelix.com/lzxcW\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "129,99€",
+        "final_price": "45,11 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/lzxcW",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/lzxcW",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/22fd8648037d.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6678
     }
   }
 }
