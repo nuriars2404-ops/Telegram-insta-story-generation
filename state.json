@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334611,
+  "last_update_id": 83334612,
   "canal": {
     "enviadas": [
       238236,
@@ -163,7 +163,8 @@
       238825,
       238826,
       238828,
-      238831
+      238831,
+      238844
     ],
     "pendientes": [],
     "mensajes": {
@@ -317,7 +318,8 @@
       "238824": 212,
       "238825": 213,
       "238826": 214,
-      "238831": 215
+      "238831": 215,
+      "238844": 216
     },
     "urls": [
       {
@@ -443,6 +445,10 @@
       {
         "url": "https://link.bytelix.com/hYmcG",
         "t": 1798124522.6409426
+      },
+      {
+        "url": "https://link.bytelix.com/el4m7",
+        "t": 1798128372.352369
       }
     ],
     "documentos": {}
@@ -4797,6 +4803,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6680
+    },
+    "238844": {
+      "offer": {
+        "message_id": 238844,
+        "title": "Cantabria Labs Iraltone Sérum 2 en 1 Pestañas y Cejas",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 27,00 €\n❌ Precio recomendado: 54,85€\n\n🔥 Cantabria Labs - Iraltone Sérum 2 en 1 Pestañas y Cejas - 10ml - Nutritivo - Fortalece y Alarga Pestañas y cejas\n\nENLACE --> https://link.bytelix.com/el4m7\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "54,85€",
+        "final_price": "27,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/el4m7",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/el4m7",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/25dcaaf4ab76.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6682
     }
   }
 }
