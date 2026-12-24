@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334546,
+  "last_update_id": 83334548,
   "canal": {
     "enviadas": [
       238236,
@@ -137,7 +137,9 @@
       238776,
       238778,
       238779,
-      238780
+      238780,
+      238781,
+      238782
     ],
     "pendientes": [],
     "mensajes": {
@@ -266,7 +268,9 @@
       "238775": 187,
       "238778": 188,
       "238779": 189,
-      "238780": 190
+      "238780": 190,
+      "238781": 191,
+      "238782": 192
     },
     "urls": [
       {
@@ -292,6 +296,14 @@
       {
         "url": "https://link.bytelix.com/i8guw",
         "t": 1798102730.2889047
+      },
+      {
+        "url": "https://link.bytelix.com/oHTza",
+        "t": 1798102767.578885
+      },
+      {
+        "url": "https://link.bytelix.com/4P2ji",
+        "t": 1798102778.3165915
       }
     ],
     "documentos": {}
@@ -3796,6 +3808,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6639
+    },
+    "238781": {
+      "offer": {
+        "message_id": 238781,
+        "title": "Vagisil Spray Anti-Rozaduras, anti-fricción",
+        "discount_percent": 59,
+        "text": "💸 DESCUENTO: 59%\n✅ Precio: 3,99 €\n❌ Precio mediano: 9,76€\n\n🔥 Vagisil Spray Anti-Rozaduras. Alivia y Previene la Irritacion por Friccion | Alivia y previene la irritación por fricción durante todo el día, ideal para la actividad deportiva, anti-fricción\n\nENLACE --> https://link.bytelix.com/oHTza\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "9,76€",
+        "final_price": "3,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/oHTza",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/oHTza",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/deae5c18a630.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6640
+    },
+    "238782": {
+      "offer": {
+        "message_id": 238782,
+        "title": "Crocs Classic Mary Jane Zueco, Tiza, Niños",
+        "discount_percent": 75,
+        "text": "💸 DESCUENTO: 75%\n✅ Precio: 12,55 €\n❌ Precio recomendado: 49,99€\n\n🔥 Crocs Classic Mary Jane Zueco, Tiza, Niños, EU 33-34 | Zueco Croslite ligero; orificios de ventilación; correa de talón giratoria; fácil de limpiar; comodidad Crocs icónica\n\nENLACE --> https://link.bytelix.com/4P2ji\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "49,99€",
+        "final_price": "12,55 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/4P2ji",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/4P2ji",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/842cdd412c89.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6641
     }
   }
 }
