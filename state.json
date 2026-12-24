@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334544,
+  "last_update_id": 83334546,
   "canal": {
     "enviadas": [
       238236,
@@ -135,7 +135,9 @@
       238764,
       238775,
       238776,
-      238778
+      238778,
+      238779,
+      238780
     ],
     "pendientes": [],
     "mensajes": {
@@ -262,7 +264,9 @@
       "238763": 185,
       "238764": 186,
       "238775": 187,
-      "238778": 188
+      "238778": 188,
+      "238779": 189,
+      "238780": 190
     },
     "urls": [
       {
@@ -280,6 +284,14 @@
       {
         "url": "https://link.bytelix.com/ZHINj",
         "t": 1798102674.796429
+      },
+      {
+        "url": "https://link.bytelix.com/2uesW",
+        "t": 1798102717.913273
+      },
+      {
+        "url": "https://link.bytelix.com/i8guw",
+        "t": 1798102730.2889047
       }
     ],
     "documentos": {}
@@ -3734,6 +3746,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6637
+    },
+    "238779": {
+      "offer": {
+        "message_id": 238779,
+        "title": "Adidas Mujer Optime Workout Twist Light Support Tank Shirt",
+        "discount_percent": 84,
+        "text": "💸 DESCUENTO: 84%\n✅ Precio: 7,19 €\n❌ Antes: 45,00€\n\n🔥 adidas Mujer Optime Workout Twist Light Support Tank Shirt, Black, M\n\nENLACE --> https://link.bytelix.com/2uesW\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "45,00€",
+        "final_price": "7,19 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/2uesW",
+        "size": "M",
+        "affiliate_url": "https://link.bytelix.com/2uesW",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/9de8d0492f5a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6638
+    },
+    "238780": {
+      "offer": {
+        "message_id": 238780,
+        "title": "Pantalón MISEMIYA Paquetes de 5 Unidades",
+        "discount_percent": 87,
+        "text": "💸 DESCUENTO: 87%\n✅ Precio: 9,26 €\n❌ Precio recomendado: 69,99€\n\n🔥 MISEMIYA Paquetes de 5 Unidades - PANTALÓN Sanitarios Unisex Cintura ELÁSTICA UNIFORMEES Sanitarios 5-8312\n\nENLACE --> https://link.bytelix.com/i8guw\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "69,99€",
+        "final_price": "9,26 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/i8guw",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/i8guw",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/c09956633f1a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6639
     }
   }
 }
