@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334591,
+  "last_update_id": 83334592,
   "canal": {
     "enviadas": [
       238236,
@@ -159,7 +159,8 @@
       238813,
       238815,
       238820,
-      238824
+      238824,
+      238825
     ],
     "pendientes": [],
     "mensajes": {
@@ -310,7 +311,8 @@
       "238813": 209,
       "238815": 210,
       "238820": 211,
-      "238824": 212
+      "238824": 212,
+      "238825": 213
     },
     "urls": [
       {
@@ -420,6 +422,10 @@
       {
         "url": "https://link.bytelix.com/tIsjo",
         "t": 1798111899.843819
+      },
+      {
+        "url": "https://link.bytelix.com/ONi2L",
+        "t": 1798113702.1761708
       }
     ],
     "documentos": {}
@@ -4649,6 +4655,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6675
+    },
+    "238825": {
+      "offer": {
+        "message_id": 238825,
+        "title": "Kipling Preppy Mochila Escolar Mediana, Marine Navy",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 67%\n✅ Precio: 46,81 €\n❌ PRECIO RECOMENDADO:: 139,90€\n\n🔥 Kipling Preppy Mochila Escolar Mediana, Marine Navy (Azul)\n\nENLACE --> https://link.bytelix.com/ONi2L\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "139,90€",
+        "final_price": "46,81 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ONi2L",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/ONi2L",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/cb991699b3e7.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6676
     }
   }
 }
