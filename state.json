@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334543,
+  "last_update_id": 83334544,
   "canal": {
     "enviadas": [
       238236,
@@ -134,7 +134,8 @@
       238763,
       238764,
       238775,
-      238776
+      238776,
+      238778
     ],
     "pendientes": [],
     "mensajes": {
@@ -260,7 +261,8 @@
       "238760": 184,
       "238763": 185,
       "238764": 186,
-      "238775": 187
+      "238775": 187,
+      "238778": 188
     },
     "urls": [
       {
@@ -274,6 +276,10 @@
       {
         "url": "https://link.bytelix.com/ppvxY",
         "t": 1798102613.114362
+      },
+      {
+        "url": "https://link.bytelix.com/ZHINj",
+        "t": 1798102674.796429
       }
     ],
     "documentos": {}
@@ -3703,6 +3709,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": null
+    },
+    "238778": {
+      "offer": {
+        "message_id": 238778,
+        "title": "Mamabrum Cocinita de Juguete con LED para Niños, Gris Natural",
+        "discount_percent": 56,
+        "text": "💸 DESCUENTO: 56%\n✅ Precio: 39,59 €\n❌ Antes: 89,90€\n\n🔥 Mamabrum Cocinita de Juguete con LED para Niños - Set Accesorios Cocina Juguetes con Horno, Microondas y 2 Fogones - Comida de Juguete para Cocinita - Gris Natural, 82x60x30cm\n\nENLACE --> https://link.bytelix.com/ZHINj\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "89,90€",
+        "final_price": "39,59 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ZHINj",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/ZHINj",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/4f7dd58fc48a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6637
     }
   }
 }
