@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334564,
+  "last_update_id": 83334565,
   "canal": {
     "enviadas": [
       238236,
@@ -149,7 +149,8 @@
       238794,
       238795,
       238796,
-      238798
+      238798,
+      238799
     ],
     "pendientes": [],
     "mensajes": {
@@ -290,7 +291,8 @@
       "238794": 199,
       "238795": 200,
       "238796": 201,
-      "238798": 202
+      "238798": 202,
+      "238799": 203
     },
     "urls": [
       {
@@ -360,6 +362,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3qa5dVo",
         "t": 1798104739.379028
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4k7dtKK",
+        "t": 1798104772.7180245
       }
     ],
     "documentos": {}
@@ -4214,6 +4220,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6655
+    },
+    "238799": {
+      "offer": {
+        "message_id": 238799,
+        "title": "WOOMAX Pizarra de madera Disney con doble cara para niños",
+        "discount_percent": 28,
+        "text": "💸 DESCUENTO: 28%\n✅ Precio: 25,81 €\n❌ Antes: 35,99€\n\n🔥 WOOMAX - Pizarra de madera Disney con doble cara para niños, diseño de Minnie y Mickey, mide 37,5x65 cm, incluye tizas, borrador y rotulador, ideal para dibujar y escribir, recomendada a partir de 4 años\n\nENLACE --> https://s.click.aliexpress.com/e/_c4k7dtKK",
+        "original_price": "35,99€",
+        "final_price": "25,81 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4k7dtKK",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4k7dtKK",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/4895bc3af411.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6656
     }
   }
 }
