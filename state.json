@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334558,
+  "last_update_id": 83334559,
   "canal": {
     "enviadas": [
       238236,
@@ -144,7 +144,8 @@
       238784,
       238786,
       238789,
-      238792
+      238792,
+      238793
     ],
     "pendientes": [],
     "mensajes": {
@@ -280,7 +281,8 @@
       "238784": 194,
       "238786": 195,
       "238789": 196,
-      "238792": 197
+      "238792": 197,
+      "238793": 198
     },
     "urls": [
       {
@@ -330,6 +332,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3nYDIf0",
         "t": 1798104536.9532077
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3s81hrU",
+        "t": 1798104567.7793534
       }
     ],
     "documentos": {}
@@ -4059,6 +4065,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6650
+    },
+    "238793": {
+      "offer": {
+        "message_id": 238793,
+        "title": "Juego My Doctor Carro médico con accesorios, incluye 22 piezas",
+        "discount_percent": 14,
+        "text": "💸 DESCUENTO: 14%\n✅ Precio: 23,47 €\n❌ Antes: 27,45€\n\n🔥 My Doctor - Carro médico con accesorios, incluye 22 piezas, luces y sonidos, juego de rol, 44x24x105 cm, juguetes para niños, juguete interactivo, recomendado + 3 años\n\nENLACE --> https://s.click.aliexpress.com/e/_c3s81hrU",
+        "original_price": "27,45€",
+        "final_price": "23,47 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3s81hrU",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3s81hrU",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/ee9ac4e1cd15.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6651
     }
   }
 }
