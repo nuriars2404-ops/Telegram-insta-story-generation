@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334574,
+  "last_update_id": 83334576,
   "canal": {
     "enviadas": [
       238236,
@@ -4413,6 +4413,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6665
+    },
+    "238809": {
+      "offer": {
+        "message_id": 238809,
+        "title": "Pack 24 pepsi regular lata",
+        "discount_percent": 28,
+        "text": "💸 DESCUENTO: 28%\n✅ Precio: 13,65 €\n❌ Antes: 18,99€\n\n🔥 pack 24 pepsi regular 330ml lata ( consumo preferente 28/03/2027)\n\nENLACE --> https://s.click.aliexpress.com/e/_c2wzajuI",
+        "original_price": "18,99€",
+        "final_price": "13,65 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c2wzajuI",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2wzajuI",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/c3b95e4318cf.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6666
+    },
+    "238810": {
+      "offer": {
+        "message_id": 238810,
+        "title": "Pack 24 pepsi max lata zero azucar",
+        "discount_percent": 29,
+        "text": "💸 DESCUENTO: 29%\n✅ Precio: 13,51 €\n❌ Antes: 18,99€\n\n🔥 pack 24 pepsi max 330ml lata zero azucar ( consumo preferente 28/03/2027)\n\nENLACE --> https://s.click.aliexpress.com/e/_c3aT1jia",
+        "original_price": "18,99€",
+        "final_price": "13,51 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3aT1jia",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3aT1jia",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/24/166cf6692ddf.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6668
     }
   }
 }
