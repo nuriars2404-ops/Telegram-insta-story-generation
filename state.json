@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334661,
+  "last_update_id": 83334663,
   "canal": {
     "enviadas": [
       238236,
@@ -169,7 +169,8 @@
       238871,
       238874,
       238882,
-      238883
+      238883,
+      238890
     ],
     "pendientes": [],
     "mensajes": {
@@ -329,13 +330,10 @@
       "238871": 218,
       "238874": 219,
       "238882": 220,
-      "238883": 221
+      "238883": 221,
+      "238890": 222
     },
     "urls": [
-      {
-        "url": "https://t.me/superchollazosysorteos/238874",
-        "t": 1798146033.4342022
-      },
       {
         "url": "https://link.bytelix.com/cUbx8",
         "t": 1798187507.8712227
@@ -343,6 +341,10 @@
       {
         "url": "https://t.me/superchollazosysorteos/238883",
         "t": 1798189227.7317681
+      },
+      {
+        "url": "https://link.bytelix.com/Qq2cU",
+        "t": 1798200109.1783087
       }
     ],
     "documentos": {}
@@ -4847,6 +4849,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6687
+    },
+    "238890": {
+      "offer": {
+        "message_id": 238890,
+        "title": "PLAYMOBIL Agente con Dron",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 2,50 €\n❌ PRECIO RECOMENDADO:: 4,99€\n\n🔥 PLAYMOBIL Agente con Dron\n\nENLACE --> https://link.bytelix.com/Qq2cU\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "4,99€",
+        "final_price": "2,50 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Qq2cU",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Qq2cU",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/25/6628446a1f88.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6688
     }
   }
 }
