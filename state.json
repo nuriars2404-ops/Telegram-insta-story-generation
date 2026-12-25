@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334667,
+  "last_update_id": 83334668,
   "canal": {
     "enviadas": [
       238236,
@@ -171,7 +171,8 @@
       238882,
       238883,
       238890,
-      238893
+      238893,
+      238895
     ],
     "pendientes": [],
     "mensajes": {
@@ -333,7 +334,8 @@
       "238882": 220,
       "238883": 221,
       "238890": 222,
-      "238893": 223
+      "238893": 223,
+      "238895": 224
     },
     "urls": [
       {
@@ -351,6 +353,10 @@
       {
         "url": "https://link.bytelix.com/0A395",
         "t": 1798205501.3248239
+      },
+      {
+        "url": "https://link.bytelix.com/bcBLz",
+        "t": 1798209117.1274214
       }
     ],
     "documentos": {}
@@ -4905,6 +4911,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6689
+    },
+    "238895": {
+      "offer": {
+        "message_id": 238895,
+        "title": "TOM TAILOR TTJOSH Pantalones Vaqueros Ajustados para Hombre",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 29,60 €\n❌ PRECIO RECOMENDADO:: 59,99€\n\n🔥 TOM TAILOR TTJOSH Pantalones Vaqueros Ajustados para Hombre con elástico, 10240 Black Denim, 36W / 34L\n\nENLACE --> https://link.bytelix.com/bcBLz\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "59,99€",
+        "final_price": "29,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/bcBLz",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/bcBLz",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/25/155519cde945.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6690
     }
   }
 }
