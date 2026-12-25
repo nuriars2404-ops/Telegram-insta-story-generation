@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334665,
+  "last_update_id": 83334666,
   "canal": {
     "enviadas": [
       238236,
@@ -170,7 +170,8 @@
       238874,
       238882,
       238883,
-      238890
+      238890,
+      238893
     ],
     "pendientes": [],
     "mensajes": {
@@ -331,7 +332,8 @@
       "238874": 219,
       "238882": 220,
       "238883": 221,
-      "238890": 222
+      "238890": 222,
+      "238893": 223
     },
     "urls": [
       {
@@ -345,6 +347,10 @@
       {
         "url": "https://link.bytelix.com/Qq2cU",
         "t": 1798200109.1783087
+      },
+      {
+        "url": "https://link.bytelix.com/0A395",
+        "t": 1798205501.3248239
       }
     ],
     "documentos": {}
@@ -4874,6 +4880,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6688
+    },
+    "238893": {
+      "offer": {
+        "message_id": 238893,
+        "title": "JACK & JONES Leather Jacket",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 109,95 €\n❌ PRECIO RECOMENDADO:: 219,99€\n\n🔥 JACK & JONES Leather Jacket\n\nENLACE --> https://link.bytelix.com/0A395\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "219,99€",
+        "final_price": "109,95 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/0A395",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/0A395",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/25/33c47ddecf21.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6689
     }
   }
 }
