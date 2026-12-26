@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334758,
+  "last_update_id": 83334759,
   "canal": {
     "enviadas": [
       238236,
@@ -183,7 +183,8 @@
       238964,
       238966,
       238968,
-      238971
+      238971,
+      238974
     ],
     "pendientes": [],
     "mensajes": {
@@ -357,13 +358,10 @@
       "238964": 232,
       "238966": 233,
       "238968": 234,
-      "238971": 235
+      "238971": 235,
+      "238974": 236
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/m1MeS",
-        "t": 1798275709.6727266
-      },
       {
         "url": "https://link.bytelix.com/Zhb5w",
         "t": 1798304510.4894247
@@ -387,6 +385,10 @@
       {
         "url": "https://t.me/superchollazosysorteos/238971",
         "t": 1798318885.1073086
+      },
+      {
+        "url": "https://link.bytelix.com/7495c",
+        "t": 1798322501.8228257
       }
     ],
     "documentos": {}
@@ -5241,6 +5243,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6701
+    },
+    "238974": {
+      "offer": {
+        "message_id": 238974,
+        "title": "La Roche Posay Leche Solar para Bebé, Resistente al Agua",
+        "discount_percent": 74,
+        "text": "💸 DESCUENTO: 74%\n✅ Precio: 17,58 €\n❌ PRECIO RECOMENDADO: : 67,20€\n\n🔥 La Roche Posay Leche Solar para Bebé, Protector Solar con SPF50+, Previene el Estrés Oxidativo y la Aparición de Manchas, Resistente al Agua, al Sudor y a la Arena, Anthelios Dermo-Pediatría, 50 ml\n\nENLACE --> https://link.bytelix.com/7495c\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": null,
+        "final_price": "17,58 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/7495c",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/7495c",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/26/55691cbfb252.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6702
     }
   }
 }
