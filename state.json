@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334733,
+  "last_update_id": 83334734,
   "canal": {
     "enviadas": [
       238236,
@@ -178,7 +178,8 @@
       238912,
       238917,
       238918,
-      238934
+      238934,
+      238951
     ],
     "pendientes": [],
     "mensajes": {
@@ -347,7 +348,8 @@
       "238912": 227,
       "238917": 228,
       "238918": 229,
-      "238934": 230
+      "238934": 230,
+      "238951": 231
     },
     "urls": [
       {
@@ -361,6 +363,10 @@
       {
         "url": "https://link.bytelix.com/Zhb5w",
         "t": 1798304510.4894247
+      },
+      {
+        "url": "https://link.bytelix.com/MF3oY",
+        "t": 1798309904.0286293
       }
     ],
     "documentos": {}
@@ -5090,6 +5096,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6696
+    },
+    "238951": {
+      "offer": {
+        "message_id": 238951,
+        "title": "Pandora Charm Openwork Redondo Brillante",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 34,50 €\n❌ PRECIO RECOMENDADO:: 69,00€\n\n🔥 Pandora Charm Openwork Redondo Brillante 799225C01\n\nENLACE --> https://link.bytelix.com/MF3oY\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "69,00€",
+        "final_price": "34,50 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/MF3oY",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/MF3oY",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/26/2c5920cb9687.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6697
     }
   }
 }
