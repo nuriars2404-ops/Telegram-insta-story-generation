@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334750,
+  "last_update_id": 83334751,
   "canal": {
     "enviadas": [
       238236,
@@ -181,7 +181,8 @@
       238934,
       238951,
       238964,
-      238966
+      238966,
+      238968
     ],
     "pendientes": [],
     "mensajes": {
@@ -353,7 +354,8 @@
       "238934": 230,
       "238951": 231,
       "238964": 232,
-      "238966": 233
+      "238966": 233,
+      "238968": 234
     },
     "urls": [
       {
@@ -379,6 +381,10 @@
       {
         "url": "https://link.bytelix.com/RlGSl",
         "t": 1798311704.9659383
+      },
+      {
+        "url": "https://link.bytelix.com/PYInq",
+        "t": 1798313504.308795
       }
     ],
     "documentos": {}
@@ -5183,6 +5189,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6699
+    },
+    "238968": {
+      "offer": {
+        "message_id": 238968,
+        "title": "Reloj Inteligente Mujer Hombre, Alexa Llamadas Bluetooth",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 29,99 €\n❌ PRECIO RECOMENDADO:: 99,99€\n\n🔥 Reloj Inteligente Mujer Hombre, Alexa Llamadas Bluetooth, 1.83'' Smartwatch | Pulsómetro/Monitor de Sueño/Podómetro, Notificación, 110+ Modos Deportivos, Impermeable IP68 Smart Watch para Android iOS\n\nENLACE --> https://link.bytelix.com/PYInq\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "99,99€",
+        "final_price": "29,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/PYInq",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/PYInq",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/26/ac07488d32d7.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6700
     }
   }
 }
