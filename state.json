@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334746,
+  "last_update_id": 83334747,
   "canal": {
     "enviadas": [
       238236,
@@ -179,7 +179,8 @@
       238917,
       238918,
       238934,
-      238951
+      238951,
+      238964
     ],
     "pendientes": [],
     "mensajes": {
@@ -349,7 +350,8 @@
       "238917": 228,
       "238918": 229,
       "238934": 230,
-      "238951": 231
+      "238951": 231,
+      "238964": 232
     },
     "urls": [
       {
@@ -367,6 +369,10 @@
       {
         "url": "https://link.bytelix.com/MF3oY",
         "t": 1798309904.0286293
+      },
+      {
+        "url": "https://link.bytelix.com/h0ngN",
+        "t": 1798311397.7934172
       }
     ],
     "documentos": {}
@@ -5121,6 +5127,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6697
+    },
+    "238964": {
+      "offer": {
+        "message_id": 238964,
+        "title": "HUAWEI FreeBuds SE 2 Auriculares Inalámbricos, Azul",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 24,00 €\n❌ Precio recomendado: 49,00€\n\n🔥 HUAWEI FreeBuds SE 2 Auriculares Inalámbricos, 40 Horas de Batería, Azul | Compacto y Cómodo, Protección IP54 contra el Polvo y Las Salpicaduras, Audifonos Bluetooth 5.3, Sonido Estable, iOS y Android\n\nENLACE --> https://link.bytelix.com/h0ngN\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "49,00€",
+        "final_price": "24,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/h0ngN",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/h0ngN",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/26/3882cc643e7d.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6698
     }
   }
 }
