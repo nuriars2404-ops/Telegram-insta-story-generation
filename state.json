@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334759,
+  "last_update_id": 83334760,
   "canal": {
     "enviadas": [
       238236,
@@ -184,7 +184,8 @@
       238966,
       238968,
       238971,
-      238974
+      238974,
+      238975
     ],
     "pendientes": [],
     "mensajes": {
@@ -359,7 +360,8 @@
       "238966": 233,
       "238968": 234,
       "238971": 235,
-      "238974": 236
+      "238974": 236,
+      "238975": 237
     },
     "urls": [
       {
@@ -389,6 +391,10 @@
       {
         "url": "https://link.bytelix.com/7495c",
         "t": 1798322501.8228257
+      },
+      {
+        "url": "https://link.bytelix.com/yitWj",
+        "t": 1798324310.2121449
       }
     ],
     "documentos": {}
@@ -5268,6 +5274,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6702
+    },
+    "238975": {
+      "offer": {
+        "message_id": 238975,
+        "title": "Philips Avent esterilizador y secador de biberones de alta",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 59,99 €\n❌ PRECIO RECOMENDADO:: 119,99€\n\n🔥 Philips Avent esterilizador y secador de biberones de alta calidad, elimina el 99,9% de las bacterias, sin productos químicos, capacidad para 6 biberones/tetinas/accesorios, modelo SCF293/00\n\nENLACE --> https://link.bytelix.com/yitWj\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "119,99€",
+        "final_price": "59,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/yitWj",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/yitWj",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/26/a0f53b68a8bf.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6703
     }
   }
 }
