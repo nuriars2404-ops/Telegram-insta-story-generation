@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334697,
+  "last_update_id": 83334698,
   "canal": {
     "enviadas": [
       238236,
@@ -176,7 +176,8 @@
       238903,
       238908,
       238912,
-      238917
+      238917,
+      238918
     ],
     "pendientes": [],
     "mensajes": {
@@ -343,7 +344,8 @@
       "238903": 225,
       "238908": 226,
       "238912": 227,
-      "238917": 228
+      "238917": 228,
+      "238918": 229
     },
     "urls": [
       {
@@ -353,6 +355,10 @@
       {
         "url": "https://t.me/superchollazosysorteos/238917",
         "t": 1798275676.63412
+      },
+      {
+        "url": "https://link.bytelix.com/m1MeS",
+        "t": 1798275709.6727266
       }
     ],
     "documentos": {}
@@ -5032,6 +5038,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6694
+    },
+    "238918": {
+      "offer": {
+        "message_id": 238918,
+        "title": "CYBEX ISOFIX Base, One, Negro",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 52,10 €\n❌ PRECIO RECOMENDADO:: 109,95€\n\n🔥 CYBEX ISOFIX Base, Base One, Para portabebés Aton B2 i-Size y Aton S2 i-Size, Negro\n\nENLACE --> https://link.bytelix.com/m1MeS\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "109,95€",
+        "final_price": "52,10 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/m1MeS",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/m1MeS",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/26/bf4f05035c36.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6695
     }
   }
 }
