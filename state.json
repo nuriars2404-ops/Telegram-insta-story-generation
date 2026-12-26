@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334713,
+  "last_update_id": 83334715,
   "canal": {
     "enviadas": [
       238236,
@@ -177,7 +177,8 @@
       238908,
       238912,
       238917,
-      238918
+      238918,
+      238934
     ],
     "pendientes": [],
     "mensajes": {
@@ -345,13 +346,10 @@
       "238908": 226,
       "238912": 227,
       "238917": 228,
-      "238918": 229
+      "238918": 229,
+      "238934": 230
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/GGNCM",
-        "t": 1798237911.8614154
-      },
       {
         "url": "https://t.me/superchollazosysorteos/238917",
         "t": 1798275676.63412
@@ -359,6 +357,10 @@
       {
         "url": "https://link.bytelix.com/m1MeS",
         "t": 1798275709.6727266
+      },
+      {
+        "url": "https://link.bytelix.com/Zhb5w",
+        "t": 1798304510.4894247
       }
     ],
     "documentos": {}
@@ -5063,6 +5065,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6695
+    },
+    "238934": {
+      "offer": {
+        "message_id": 238934,
+        "title": "HAWKERS Gafas de Sol CALI para hombre y mujer",
+        "discount_percent": 68,
+        "text": "💸 DESCUENTO: 68%\n✅ Precio: 19,30 €\n❌ PRECIO RECOMENDADO:: 59,99€\n\n🔥 HAWKERS Gafas de Sol CALI para hombre y mujer\n\nENLACE --> https://link.bytelix.com/Zhb5w\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "59,99€",
+        "final_price": "19,30 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Zhb5w",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Zhb5w",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/26/d4b47b193809.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6696
     }
   }
 }
