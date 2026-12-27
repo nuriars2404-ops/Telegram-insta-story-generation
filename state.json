@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334788,
+  "last_update_id": 83334789,
   "canal": {
     "enviadas": [
       238236,
@@ -187,7 +187,8 @@
       238974,
       238975,
       238980,
-      238981
+      238981,
+      239002
     ],
     "pendientes": [],
     "mensajes": {
@@ -365,17 +366,10 @@
       "238974": 236,
       "238975": 237,
       "238980": 238,
-      "238981": 239
+      "238981": 239,
+      "239002": 240
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/7495c",
-        "t": 1798322501.8228257
-      },
-      {
-        "url": "https://link.bytelix.com/yitWj",
-        "t": 1798324310.2121449
-      },
       {
         "url": "https://t.me/superchollazosysorteos/238980",
         "t": 1798362031.5481737
@@ -383,6 +377,10 @@
       {
         "url": "https://link.bytelix.com/5QdpW",
         "t": 1798362108.8591852
+      },
+      {
+        "url": "https://link.bytelix.com/6TQoe",
+        "t": 1798375401.9645245
       }
     ],
     "documentos": {}
@@ -5337,6 +5335,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6705
+    },
+    "239002": {
+      "offer": {
+        "message_id": 239002,
+        "title": "L'OR Espresso Colombia Café en Grano Natural, Intensidad 8",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n\n🔥 L'OR Espresso Colombia Café en Grano Natural | 500g | Intensidad 8, 100% Arábica\n\nENLACE --> https://link.bytelix.com/6TQoe\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6WaazEHx1aMDZc8i1wd7zuTaD1BLiAAAj4TaxtMEolRKMlzoWCjsLoBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/6TQoe",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/6TQoe",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6706
     }
   }
 }
