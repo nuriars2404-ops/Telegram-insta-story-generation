@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334811,
+  "last_update_id": 83334812,
   "canal": {
     "enviadas": [
       238236,
@@ -196,7 +196,8 @@
       239015,
       239016,
       239017,
-      239024
+      239024,
+      239025
     ],
     "pendientes": [],
     "mensajes": {
@@ -383,7 +384,8 @@
       "239015": 245,
       "239016": 246,
       "239017": 247,
-      "239024": 248
+      "239024": 248,
+      "239025": 249
     },
     "urls": [
       {
@@ -429,6 +431,10 @@
       {
         "url": "https://link.bytelix.com/tiwBf",
         "t": 1798383704.8074949
+      },
+      {
+        "url": "https://link.bytelix.com/nhZ4a",
+        "t": 1798384935.8463335
       }
     ],
     "documentos": {}
@@ -5608,6 +5614,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6714
+    },
+    "239025": {
+      "offer": {
+        "message_id": 239025,
+        "title": "Lipton Ice Tea Naranja Mango Botella 1 L, Gas",
+        "discount_percent": 58,
+        "text": "💸 DESCUENTO: 40% + CUPÓN\n✅ Precio: 0,63 €\n❌ Precio recomendado: 1,49€\n\n🔥 Lipton Ice Tea Naranja Mango Botella 1 L – Bebida Refrescante de Té Negro con Zumos de Fruta – Sin Gas\n\nENLACE --> https://link.bytelix.com/nhZ4a\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "1,49€",
+        "final_price": "0,63 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/nhZ4a",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/nhZ4a",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/a96661b28813.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6715
     }
   }
 }
