@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334841,
+  "last_update_id": 83334843,
   "canal": {
     "enviadas": [
       238236,
@@ -206,7 +206,8 @@
       239038,
       239039,
       239042,
-      239054
+      239054,
+      239056
     ],
     "pendientes": [],
     "mensajes": {
@@ -403,7 +404,8 @@
       "239038": 255,
       "239039": 256,
       "239042": 257,
-      "239054": 258
+      "239054": 258,
+      "239056": 259
     },
     "urls": [
       {
@@ -489,6 +491,10 @@
       {
         "url": "https://link.bytelix.com/kGgHc",
         "t": 1798388077.5343988
+      },
+      {
+        "url": "https://link.bytelix.com/26ViB",
+        "t": 1798388197.8549173
       }
     ],
     "documentos": {}
@@ -5918,6 +5924,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6724
+    },
+    "239056": {
+      "offer": {
+        "message_id": 239056,
+        "title": "Skechers Mujer Summits Classy Night Slip-In ENTRENADOR",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 38,59 €\n❌ Precio recomendado: 84,95€\n\n🔥 Skechers Mujer Summits Classy Night Slip-In ENTRENADOR, Black Mesh Black Rose Gold Trim, 38 EU\n\nENLACE --> https://link.bytelix.com/26ViB\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "84,95€",
+        "final_price": "38,59 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/26ViB",
+        "size": "38",
+        "affiliate_url": "https://link.bytelix.com/26ViB",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/dd2b7a4275b6.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6725
     }
   }
 }
