@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334864,
+  "last_update_id": 83334866,
   "canal": {
     "enviadas": [
       238236,
@@ -208,7 +208,8 @@
       239042,
       239054,
       239056,
-      239058
+      239058,
+      239072
     ],
     "pendientes": [],
     "mensajes": {
@@ -407,17 +408,10 @@
       "239042": 257,
       "239054": 258,
       "239056": 259,
-      "239058": 260
+      "239058": 260,
+      "239072": 261
     },
     "urls": [
-      {
-        "url": "https://t.me/superchollazosysorteos/238980",
-        "t": 1798362031.5481737
-      },
-      {
-        "url": "https://link.bytelix.com/5QdpW",
-        "t": 1798362108.8591852
-      },
       {
         "url": "https://link.bytelix.com/6TQoe",
         "t": 1798375401.9645245
@@ -501,6 +495,10 @@
       {
         "url": "https://link.bytelix.com/yQWvR",
         "t": 1798388302.5447617
+      },
+      {
+        "url": "https://link.bytelix.com/oyQA7",
+        "t": 1798408908.9645524
       }
     ],
     "documentos": {}
@@ -6005,6 +6003,31 @@
       "has_photo": false,
       "foto_manual": null,
       "msg_privado": 6727
+    },
+    "239072": {
+      "offer": {
+        "message_id": 239072,
+        "title": "Rieker 33640 Botas Hombre, Black-Granite-Black-Black 01",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 37,52 €\n❌ PRECIO RECOMENDADO:: 79,95€\n\n🔥 Rieker 33640, Botas Hombre, Black-Granite-Black-Black 01, 46 EU\n\nENLACE --> https://link.bytelix.com/oyQA7\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "79,95€",
+        "final_price": "37,52 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/oyQA7",
+        "size": "46",
+        "affiliate_url": "https://link.bytelix.com/oyQA7",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/2831a055af5b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6728
     }
   }
 }
