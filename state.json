@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334862,
+  "last_update_id": 83334863,
   "canal": {
     "enviadas": [
       238236,
@@ -5980,6 +5980,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6726
+    },
+    "239070": {
+      "offer": {
+        "message_id": 239070,
+        "title": "Resultados del sorteo",
+        "discount_percent": 0,
+        "text": "🎰 ¡Resultados del sorteo!\nYa están disponibles los resultados del sorteo. Y el ganador es...\n\n     @sonson0502\n\nSuplentes:\n\n     @Allabuara\n     @Cariitoo93\n\n🥳 ¡Enhorabuena! En breve nos pondremos en contacto.",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": null,
+        "size": null,
+        "affiliate_url": "https://t.me/superchollazosysorteos/239070",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "SORTEO",
+        "review_kind": null
+      },
+      "has_photo": false,
+      "foto_manual": null,
+      "msg_privado": 6727
     }
   }
 }
