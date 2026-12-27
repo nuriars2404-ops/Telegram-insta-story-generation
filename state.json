@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334822,
+  "last_update_id": 83334823,
   "canal": {
     "enviadas": [
       238236,
@@ -201,7 +201,8 @@
       239028,
       239030,
       239033,
-      239034
+      239034,
+      239036
     ],
     "pendientes": [],
     "mensajes": {
@@ -393,7 +394,8 @@
       "239028": 250,
       "239030": 251,
       "239033": 252,
-      "239034": 253
+      "239034": 253,
+      "239036": 254
     },
     "urls": [
       {
@@ -459,6 +461,10 @@
       {
         "url": "https://link.bytelix.com/c4RI1",
         "t": 1798386115.1704075
+      },
+      {
+        "url": "https://link.bytelix.com/NjkGc",
+        "t": 1798386396.0274603
       }
     ],
     "documentos": {}
@@ -5763,6 +5769,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6719
+    },
+    "239036": {
+      "offer": {
+        "message_id": 239036,
+        "title": "Garnier Fructis Mascarilla Capilar Liso & Brillo",
+        "discount_percent": 0,
+        "text": "3❌2!\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 Garnier Fructis Mascarilla Capilar Liso & Brillo 320ml | Indicado para Cabellos Rebeldes, Fórmula de Cuidado Capilar, Protege la Fibra Capilar para un Pelo Liso, Fructis\n\nENLACE --> https://link.bytelix.com/NjkGc\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6W8azEyvUU3ZKPyIE-DlIc2Mw9uGrUAAsQTaxtMEolRksEG1__ka04BAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/NjkGc",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/NjkGc",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6720
     }
   }
 }
