@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334796,
+  "last_update_id": 83334797,
   "canal": {
     "enviadas": [
       238236,
@@ -190,7 +190,8 @@
       238981,
       239002,
       239008,
-      239009
+      239009,
+      239010
     ],
     "pendientes": [],
     "mensajes": {
@@ -371,7 +372,8 @@
       "238981": 239,
       "239002": 240,
       "239008": 241,
-      "239009": 242
+      "239009": 242,
+      "239010": 243
     },
     "urls": [
       {
@@ -393,6 +395,10 @@
       {
         "url": "https://link.bytelix.com/ruMl5",
         "t": 1798376691.1419432
+      },
+      {
+        "url": "https://link.bytelix.com/waSSh",
+        "t": 1798377051.1346998
       }
     ],
     "documentos": {}
@@ -5422,6 +5428,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6708
+    },
+    "239010": {
+      "offer": {
+        "message_id": 239010,
+        "title": "TATAY Set de Baño Sobremesa con Vaso Libre de BPA Referencia",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 5,94 €\n❌ Precio recomendado: 14,99€\n\n🔥 TATAY Set de Baño Sobremesa con Vaso Libre de BPA Referencia 6391014 | Set Baño Sobremesa | Set de 3 Piezas | Incluye Dosificador | 3pcs de Vaso Dosificador | Jabonera Baobab, Gris Antracita\n\nENLACE --> https://link.bytelix.com/waSSh\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "14,99€",
+        "final_price": "5,94 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/waSSh",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/waSSh",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/4bdff8d7e5b1.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6709
     }
   }
 }
