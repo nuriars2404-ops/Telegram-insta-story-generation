@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334798,
+  "last_update_id": 83334799,
   "canal": {
     "enviadas": [
       238236,
@@ -191,7 +191,8 @@
       239002,
       239008,
       239009,
-      239010
+      239010,
+      239012
     ],
     "pendientes": [],
     "mensajes": {
@@ -373,7 +374,8 @@
       "239002": 240,
       "239008": 241,
       "239009": 242,
-      "239010": 243
+      "239010": 243,
+      "239012": 244
     },
     "urls": [
       {
@@ -399,6 +401,10 @@
       {
         "url": "https://link.bytelix.com/waSSh",
         "t": 1798377051.1346998
+      },
+      {
+        "url": "https://link.bytelix.com/1L8r7",
+        "t": 1798377480.4440658
       }
     ],
     "documentos": {}
@@ -5453,6 +5459,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6709
+    },
+    "239012": {
+      "offer": {
+        "message_id": 239012,
+        "title": "Gallina Blanca Caldo Gourmet de Pescado con Bogavante, 1L",
+        "discount_percent": 100,
+        "text": "3❌2!\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo\n\n\n🔥 Gallina Blanca Caldo Gourmet de Pescado con Bogavante, 100% Natural, 1L | Sin conservantes, Bajo en Grasa y Sin Gluten\n\nENLACE --> https://link.bytelix.com/1L8r7\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6WkazEP5SCgIOmmz5n3HcDhifmAvmgAAksTaxtMEolRzPA0BlKHphUBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/1L8r7",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/1L8r7",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6710
     }
   }
 }
