@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334793,
+  "last_update_id": 83334795,
   "canal": {
     "enviadas": [
       238236,
@@ -188,7 +188,8 @@
       238975,
       238980,
       238981,
-      239002
+      239002,
+      239008
     ],
     "pendientes": [],
     "mensajes": {
@@ -367,7 +368,8 @@
       "238975": 237,
       "238980": 238,
       "238981": 239,
-      "239002": 240
+      "239002": 240,
+      "239008": 241
     },
     "urls": [
       {
@@ -381,6 +383,10 @@
       {
         "url": "https://link.bytelix.com/6TQoe",
         "t": 1798375401.9645245
+      },
+      {
+        "url": "https://link.bytelix.com/njxi4",
+        "t": 1798376515.0409076
       }
     ],
     "documentos": {}
@@ -5360,6 +5366,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6706
+    },
+    "239008": {
+      "offer": {
+        "message_id": 239008,
+        "title": "Kipling SUPERTABOO Mediana Mochila, Treasure Green",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 14,95 €\n❌ Precio recomendado: 29,90€\n\n🔥 Kipling SUPERTABOO Mediana Mochila, Treasure Green\n\nENLACE --> https://link.bytelix.com/njxi4\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "29,90€",
+        "final_price": "14,95 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/njxi4",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/njxi4",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/0c5a6ccc2b58.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6707
     }
   }
 }
