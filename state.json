@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334802,
+  "last_update_id": 83334803,
   "canal": {
     "enviadas": [
       238236,
@@ -193,7 +193,8 @@
       239009,
       239010,
       239012,
-      239015
+      239015,
+      239016
     ],
     "pendientes": [],
     "mensajes": {
@@ -377,7 +378,8 @@
       "239009": 242,
       "239010": 243,
       "239012": 244,
-      "239015": 245
+      "239015": 245,
+      "239016": 246
     },
     "urls": [
       {
@@ -411,6 +413,10 @@
       {
         "url": "https://link.amazon/B0jeulJ9Q]",
         "t": 1798378405.2313986
+      },
+      {
+        "url": "https://link.bytelix.com/677A5",
+        "t": 1798378744.9453635
       }
     ],
     "documentos": {}
@@ -5515,6 +5521,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6711
+    },
+    "239016": {
+      "offer": {
+        "message_id": 239016,
+        "title": "Oral-B Pro 3D White Clinical Dentífrico Blanqueante",
+        "discount_percent": 62,
+        "text": "💸 DESCUENTO: 62% + CR\n✅ Precio: 7,59 €\n❌ El precio más bajo de los últimos 30 días: 19,76€\n\n🔥 Oral-B Pro 3D White Clinical Dentífrico Blanqueante, 4x75ml | Pasta de Dientes Blanqueadora con Sabor a Menta Siempreverde, Elimina Las Manchas Superficiales, Blanqueamiento Intensivo\n\nENLACE --> https://link.bytelix.com/677A5\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": "7,59 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/677A5",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/677A5",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/e001fd8a1f3a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6712
     }
   }
 }
