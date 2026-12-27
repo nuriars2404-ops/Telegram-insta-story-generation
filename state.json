@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334795,
+  "last_update_id": 83334796,
   "canal": {
     "enviadas": [
       238236,
@@ -189,7 +189,8 @@
       238980,
       238981,
       239002,
-      239008
+      239008,
+      239009
     ],
     "pendientes": [],
     "mensajes": {
@@ -369,7 +370,8 @@
       "238980": 238,
       "238981": 239,
       "239002": 240,
-      "239008": 241
+      "239008": 241,
+      "239009": 242
     },
     "urls": [
       {
@@ -387,6 +389,10 @@
       {
         "url": "https://link.bytelix.com/njxi4",
         "t": 1798376515.0409076
+      },
+      {
+        "url": "https://link.bytelix.com/ruMl5",
+        "t": 1798376691.1419432
       }
     ],
     "documentos": {}
@@ -5391,6 +5397,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6707
+    },
+    "239009": {
+      "offer": {
+        "message_id": 239009,
+        "title": "Kipling Giorno Mochila Grande con Ruedas, Marine Navy",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 93,10 €\n❌ Precio recomendado: 189,90€\n\n🔥 Kipling Giorno Mochila Grande con Ruedas, Marine Navy (Azul)\n\nENLACE --> https://link.bytelix.com/ruMl5\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "189,90€",
+        "final_price": "93,10 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ruMl5",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/ruMl5",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/06cc3fc0b715.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6708
     }
   }
 }
