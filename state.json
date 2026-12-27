@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334765,
+  "last_update_id": 83334766,
   "canal": {
     "enviadas": [
       238236,
@@ -185,7 +185,8 @@
       238968,
       238971,
       238974,
-      238975
+      238975,
+      238980
     ],
     "pendientes": [],
     "mensajes": {
@@ -361,29 +362,10 @@
       "238968": 234,
       "238971": 235,
       "238974": 236,
-      "238975": 237
+      "238975": 237,
+      "238980": 238
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/Zhb5w",
-        "t": 1798304510.4894247
-      },
-      {
-        "url": "https://link.bytelix.com/MF3oY",
-        "t": 1798309904.0286293
-      },
-      {
-        "url": "https://link.bytelix.com/h0ngN",
-        "t": 1798311397.7934172
-      },
-      {
-        "url": "https://link.bytelix.com/RlGSl",
-        "t": 1798311704.9659383
-      },
-      {
-        "url": "https://link.bytelix.com/PYInq",
-        "t": 1798313504.308795
-      },
       {
         "url": "https://t.me/superchollazosysorteos/238971",
         "t": 1798318885.1073086
@@ -395,6 +377,10 @@
       {
         "url": "https://link.bytelix.com/yitWj",
         "t": 1798324310.2121449
+      },
+      {
+        "url": "https://t.me/superchollazosysorteos/238980",
+        "t": 1798362031.5481737
       }
     ],
     "documentos": {}
@@ -5299,6 +5285,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6703
+    },
+    "238980": {
+      "offer": {
+        "message_id": 238980,
+        "title": "Sorteo especial Navidad: tele de 65\"",
+        "discount_percent": 0,
+        "text": "SORTEO ESPECIAL NAVIDAD\n\nY es que la Navidad es mejor con superchollazosysorteos!\n\n¿Quieres ganar una tele de 65\"? \n\nPueeees... vamos con un nuevo sorteo en Telegram!!! \n\n\nÚnete a nuestros 5 canales principales para poder participar y a nuestro nuevo Instagram\n\nhttps://www.instagram.com/superchollazos_y_sorteos\n\nComparte este sorteo con tus contactos, POR CADA AMIGO INVITADO UNA PARTICIPACIÓN EXTRA, A MÁS COMPARTES MÁS POSIBILIDADES DE RESULTAR GANADOR 😊\n\nIMPORTANTE: para poder participar necesitáis tener un nombre de usuario o alias en Telegram (ajustes -> nombre de usuario)\n\n⏰ Finaliza el 27 de Diciembre a las 22:00",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "size": null,
+        "affiliate_url": "https://t.me/superchollazosysorteos/238980",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/11/dbe487cac2e4.jpg",
+        "promo_label": "SORTEO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6704
     }
   }
 }
