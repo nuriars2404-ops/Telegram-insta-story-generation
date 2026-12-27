@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334801,
+  "last_update_id": 83334802,
   "canal": {
     "enviadas": [
       238236,
@@ -192,7 +192,8 @@
       239008,
       239009,
       239010,
-      239012
+      239012,
+      239015
     ],
     "pendientes": [],
     "mensajes": {
@@ -375,7 +376,8 @@
       "239008": 241,
       "239009": 242,
       "239010": 243,
-      "239012": 244
+      "239012": 244,
+      "239015": 245
     },
     "urls": [
       {
@@ -405,6 +407,10 @@
       {
         "url": "https://link.bytelix.com/1L8r7",
         "t": 1798377480.4440658
+      },
+      {
+        "url": "https://link.amazon/B0jeulJ9Q]",
+        "t": 1798378405.2313986
       }
     ],
     "documentos": {}
@@ -5484,6 +5490,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6710
+    },
+    "239015": {
+      "offer": {
+        "message_id": 239015,
+        "title": "NUEVA PROMO DE AMAZON!",
+        "discount_percent": 0,
+        "text": "🎄🔥NUEVA PROMO DE AMAZON! 🔥🎄\n\n¡Ahorra 5 € al gastar 15 € en productos seleccionados!\n\nUna oportunidad estupenda para comprar el picoteo de estas fiestas!!\n\n🎁 ¿Cómo conseguir el descuento?\nAñade al carrito productos incluidos en la promoción por un mínimo de 15 € y disfruta de los 5 € de ahorro.\n\n🔗ENLACE :  [https://link.amazon/B0jeulJ9Q]",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6WnazEThN26GXRKdlyRBTKlkcAaS5QAAk4TaxtMEolRHCRx8e0KzcQBAAMCAAN5AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.amazon/B0jeulJ9Q]",
+        "size": null,
+        "affiliate_url": "https://link.amazon/B0jeulJ9Q]",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "PROMO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6711
     }
   }
 }
