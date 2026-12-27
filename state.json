@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334819,
+  "last_update_id": 83334820,
   "canal": {
     "enviadas": [
       238236,
@@ -199,7 +199,8 @@
       239024,
       239025,
       239028,
-      239030
+      239030,
+      239033
     ],
     "pendientes": [],
     "mensajes": {
@@ -389,7 +390,8 @@
       "239024": 248,
       "239025": 249,
       "239028": 250,
-      "239030": 251
+      "239030": 251,
+      "239033": 252
     },
     "urls": [
       {
@@ -447,6 +449,10 @@
       {
         "url": "https://link.bytelix.com/AVdGb",
         "t": 1798385362.0450995
+      },
+      {
+        "url": "https://link.bytelix.com/M2jKK",
+        "t": 1798385940.6461904
       }
     ],
     "documentos": {}
@@ -5701,6 +5707,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6717
+    },
+    "239033": {
+      "offer": {
+        "message_id": 239033,
+        "title": "Pack Oral-B iO 2 Cepillos de Dientes Eléctricos Negros",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 69,95 €\n❌ Precio recomendado: 144,95€\n\n🔥 Oral-B iO 2 Cepillos de Dientes Eléctricos Negros, Pack de 2 | Cepillo Dental con 2 Cabezales, Estuche de Viaje, 3 Niveles de Intensidad, Sensor de Presión Y Temporizador, Suave con Encías\n\nENLACE --> https://link.bytelix.com/M2jKK\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "144,95€",
+        "final_price": "69,95 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/M2jKK",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/M2jKK",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/19e0af21411e.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6718
     }
   }
 }
