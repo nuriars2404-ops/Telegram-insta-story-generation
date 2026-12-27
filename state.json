@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334810,
+  "last_update_id": 83334811,
   "canal": {
     "enviadas": [
       238236,
@@ -195,7 +195,8 @@
       239012,
       239015,
       239016,
-      239017
+      239017,
+      239024
     ],
     "pendientes": [],
     "mensajes": {
@@ -381,7 +382,8 @@
       "239012": 244,
       "239015": 245,
       "239016": 246,
-      "239017": 247
+      "239017": 247,
+      "239024": 248
     },
     "urls": [
       {
@@ -423,6 +425,10 @@
       {
         "url": "https://link.bytelix.com/0MpuT",
         "t": 1798378874.7759736
+      },
+      {
+        "url": "https://link.bytelix.com/tiwBf",
+        "t": 1798383704.8074949
       }
     ],
     "documentos": {}
@@ -5577,6 +5583,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6713
+    },
+    "239024": {
+      "offer": {
+        "message_id": 239024,
+        "title": "CASAMAA Secador Pelo Ionico, 3 Temperaturas, 2 Velocidades",
+        "discount_percent": 68,
+        "text": "💸 DESCUENTO: 68%\n✅ Precio: 39,99 €\n❌ PRECIO MEDIANO:: 124,99€\n\n🔥 CASAMAA Secador Pelo Ionico, Secadores de Pelo iones Profesional Hair Dryer Motor AC Motor Rápido, 3 Temperaturas, 2 Velocidades, Difusor y Concentrador（Gris Plateado）\n\nENLACE --> https://link.bytelix.com/tiwBf\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "124,99€",
+        "final_price": "39,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/tiwBf",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/tiwBf",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/fef687623029.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6714
     }
   }
 }
