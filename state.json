@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334843,
+  "last_update_id": 83334845,
   "canal": {
     "enviadas": [
       238236,
@@ -207,7 +207,8 @@
       239039,
       239042,
       239054,
-      239056
+      239056,
+      239058
     ],
     "pendientes": [],
     "mensajes": {
@@ -405,7 +406,8 @@
       "239039": 256,
       "239042": 257,
       "239054": 258,
-      "239056": 259
+      "239056": 259,
+      "239058": 260
     },
     "urls": [
       {
@@ -495,6 +497,10 @@
       {
         "url": "https://link.bytelix.com/26ViB",
         "t": 1798388197.8549173
+      },
+      {
+        "url": "https://link.bytelix.com/yQWvR",
+        "t": 1798388302.5447617
       }
     ],
     "documentos": {}
@@ -5949,6 +5955,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6725
+    },
+    "239058": {
+      "offer": {
+        "message_id": 239058,
+        "title": "Skechers Uno Zapatillas Mujer, Negro",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 39,99 €\n❌ Precio recomendado: 79,95€\n\n🔥 Skechers Uno, Zapatillas Mujer, Negro, 39 EU\n\nENLACE --> https://link.bytelix.com/yQWvR\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "79,95€",
+        "final_price": "39,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/yQWvR",
+        "size": "39",
+        "affiliate_url": "https://link.bytelix.com/yQWvR",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/ed4140a5c705.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6726
     }
   }
 }
