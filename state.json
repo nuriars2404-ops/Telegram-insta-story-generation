@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334824,
+  "last_update_id": 83334825,
   "canal": {
     "enviadas": [
       238236,
@@ -202,7 +202,8 @@
       239030,
       239033,
       239034,
-      239036
+      239036,
+      239038
     ],
     "pendientes": [],
     "mensajes": {
@@ -395,7 +396,8 @@
       "239030": 251,
       "239033": 252,
       "239034": 253,
-      "239036": 254
+      "239036": 254,
+      "239038": 255
     },
     "urls": [
       {
@@ -465,6 +467,10 @@
       {
         "url": "https://link.bytelix.com/NjkGc",
         "t": 1798386396.0274603
+      },
+      {
+        "url": "https://link.bytelix.com/UzPxf",
+        "t": 1798386655.0503588
       }
     ],
     "documentos": {}
@@ -5794,6 +5800,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6720
+    },
+    "239038": {
+      "offer": {
+        "message_id": 239038,
+        "title": "Amazon Fire TV Stick 4K Plus, Streaming cinematográfico en 4K",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 37,99 €\n❌ Precio recomendado: 84,99€\n\n🔥 Amazon Fire TV Stick 4K Plus | Streaming cinematográfico en 4K, Dolby Vision/Atmos, TV gratuita y en directo, Encuentra series más rápido con Alexa+\n\nENLACE --> https://link.bytelix.com/UzPxf\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "84,99€",
+        "final_price": "37,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/UzPxf",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/UzPxf",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/229648d30455.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6721
     }
   }
 }
