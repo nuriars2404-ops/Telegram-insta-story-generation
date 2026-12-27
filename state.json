@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334825,
+  "last_update_id": 83334826,
   "canal": {
     "enviadas": [
       238236,
@@ -203,7 +203,8 @@
       239033,
       239034,
       239036,
-      239038
+      239038,
+      239039
     ],
     "pendientes": [],
     "mensajes": {
@@ -397,7 +398,8 @@
       "239033": 252,
       "239034": 253,
       "239036": 254,
-      "239038": 255
+      "239038": 255,
+      "239039": 256
     },
     "urls": [
       {
@@ -471,6 +473,10 @@
       {
         "url": "https://link.bytelix.com/UzPxf",
         "t": 1798386655.0503588
+      },
+      {
+        "url": "https://link.bytelix.com/NLBcY",
+        "t": 1798386715.98068
       }
     ],
     "documentos": {}
@@ -5825,6 +5831,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6721
+    },
+    "239039": {
+      "offer": {
+        "message_id": 239039,
+        "title": "Amazon Fire TV Stick 4K, Streaming sencillo de contenido 4K",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 29,67 €\n❌ Precio recomendado: 74,99€\n\n🔥 Amazon Fire TV Stick 4K (última generación) | Streaming sencillo de contenido 4K, Configuración fácil, TV gratuita y en directo, Encuentra series más rápido con Alexa+\n\nENLACE --> https://link.bytelix.com/NLBcY\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "74,99€",
+        "final_price": "29,67 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/NLBcY",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/NLBcY",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/8cda605c8feb.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6722
     }
   }
 }
