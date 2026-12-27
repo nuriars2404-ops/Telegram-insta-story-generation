@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334814,
+  "last_update_id": 83334815,
   "canal": {
     "enviadas": [
       238236,
@@ -197,7 +197,8 @@
       239016,
       239017,
       239024,
-      239025
+      239025,
+      239028
     ],
     "pendientes": [],
     "mensajes": {
@@ -385,7 +386,8 @@
       "239016": 246,
       "239017": 247,
       "239024": 248,
-      "239025": 249
+      "239025": 249,
+      "239028": 250
     },
     "urls": [
       {
@@ -435,6 +437,10 @@
       {
         "url": "https://link.bytelix.com/nhZ4a",
         "t": 1798384935.8463335
+      },
+      {
+        "url": "https://link.bytelix.com/OIV70",
+        "t": 1798385166.8835077
       }
     ],
     "documentos": {}
@@ -5639,6 +5645,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6715
+    },
+    "239028": {
+      "offer": {
+        "message_id": 239028,
+        "title": "JACK & JONES Jjecorp Logo Sweat Hood, Capucha Hombre, Gris",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 19,99 €\n❌ Precio recomendado: 39,99€\n\n🔥 JACK & JONES Jjecorp Logo Sweat Hood , Capucha Hombre, Gris (Light Grey Melange Detail:Reg FitMelange), Small\n\nENLACE --> https://link.bytelix.com/OIV70\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,99€",
+        "final_price": "19,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/OIV70",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/OIV70",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/aa1d8cc09484.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6716
     }
   }
 }
