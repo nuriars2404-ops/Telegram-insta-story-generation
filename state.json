@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334766,
+  "last_update_id": 83334767,
   "canal": {
     "enviadas": [
       238236,
@@ -186,7 +186,8 @@
       238971,
       238974,
       238975,
-      238980
+      238980,
+      238981
     ],
     "pendientes": [],
     "mensajes": {
@@ -363,13 +364,10 @@
       "238971": 235,
       "238974": 236,
       "238975": 237,
-      "238980": 238
+      "238980": 238,
+      "238981": 239
     },
     "urls": [
-      {
-        "url": "https://t.me/superchollazosysorteos/238971",
-        "t": 1798318885.1073086
-      },
       {
         "url": "https://link.bytelix.com/7495c",
         "t": 1798322501.8228257
@@ -381,6 +379,10 @@
       {
         "url": "https://t.me/superchollazosysorteos/238980",
         "t": 1798362031.5481737
+      },
+      {
+        "url": "https://link.bytelix.com/5QdpW",
+        "t": 1798362108.8591852
       }
     ],
     "documentos": {}
@@ -5310,6 +5312,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6704
+    },
+    "238981": {
+      "offer": {
+        "message_id": 238981,
+        "title": "Skechers Mujer Ultra Flex 3.0 Smooth Step Slip-In ENTRENADOR",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 47,63 €\n❌ PRECIO RECOMENDADO:: 99,95€\n\n🔥 Skechers Mujer Ultra Flex 3.0 Smooth Step Slip-In ENTRENADOR, Mauve Knit/Jersey/Trim, 38 EU\n\nENLACE --> https://link.bytelix.com/5QdpW\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "99,95€",
+        "final_price": "47,63 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/5QdpW",
+        "size": "38",
+        "affiliate_url": "https://link.bytelix.com/5QdpW",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/27/2078dbe7b5f7.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6705
     }
   }
 }
