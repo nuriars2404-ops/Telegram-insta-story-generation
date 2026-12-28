@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334978,
+  "last_update_id": 83334980,
   "canal": {
     "enviadas": [
       238236,
@@ -7345,6 +7345,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6795
+    },
+    "239175": {
+      "offer": {
+        "message_id": 239175,
+        "title": "Vivid Torral Juego de Sábanas Franela Modelo Lunar Vivid",
+        "discount_percent": 45,
+        "text": "💸 DESCUENTO: 45%\n✅ Precio: 34,99 €\n❌ Antes: 64,00€\n\n🔥 Vivid Torral - Juego de Sábanas Franela Modelo Lunar Vivid Torral Invierno 200G/m2 100% Algodón Suave Térmicas Calidez 3 piezas Beige Verde Agua(encimera, bajera y funda de almohada) 90 - 105 - 135 - 150 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c3af5CeU",
+        "original_price": "64,00€",
+        "final_price": "34,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3af5CeU",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3af5CeU",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/43d07e2cfa0f.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6797
     }
   }
 }
