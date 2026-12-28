@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334887,
+  "last_update_id": 83334888,
   "canal": {
     "enviadas": [
       238236,
@@ -211,7 +211,8 @@
       239058,
       239072,
       239075,
-      239080
+      239080,
+      239084
     ],
     "pendientes": [],
     "mensajes": {
@@ -413,7 +414,8 @@
       "239058": 260,
       "239072": 261,
       "239075": 262,
-      "239080": 263
+      "239080": 263,
+      "239084": 264
     },
     "urls": [
       {
@@ -423,6 +425,10 @@
       {
         "url": "https://link.bytelix.com/q07s7",
         "t": 1798452109.8872123
+      },
+      {
+        "url": "https://link.bytelix.com/pDB73",
+        "t": 1798456353.9273245
       }
     ],
     "documentos": {}
@@ -6002,6 +6008,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6730
+    },
+    "239084": {
+      "offer": {
+        "message_id": 239084,
+        "title": "Barbie Casa de Escapada de Fin de Semana con muñeca, gatito",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 36,49 €\n❌ Precio recomendado: 72,99€\n\n🔥 Barbie Casa de Escapada de Fin de Semana con muñeca y accesorios | 10 accesorios, incluidas galletas para \"hornear\", gatito, 4 zonas de juego, 2 literas y juego 360°, JMD28\n\nENLACE --> https://link.bytelix.com/pDB73\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "72,99€",
+        "final_price": "36,49 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/pDB73",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/pDB73",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/03fb70f57b42.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6731
     }
   }
 }
