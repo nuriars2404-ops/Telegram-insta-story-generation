@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334948,
+  "last_update_id": 83334950,
   "canal": {
     "enviadas": [
       238236,
@@ -221,7 +221,8 @@
       239125,
       239130,
       239143,
-      239144
+      239144,
+      239145
     ],
     "pendientes": [],
     "mensajes": {
@@ -433,7 +434,8 @@
       "239125": 270,
       "239130": 271,
       "239143": 272,
-      "239144": 273
+      "239144": 273,
+      "239145": 274
     },
     "urls": [
       {
@@ -483,6 +485,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3PTVf20",
         "t": 1798459986.9404876
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3lrU1cG",
+        "t": 1798460015.8639388
       }
     ],
     "documentos": {}
@@ -6637,6 +6643,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6766
+    },
+    "239145": {
+      "offer": {
+        "message_id": 239145,
+        "title": "Juego Real Madrid CF",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 23,99 €\n❌ Antes: 49,90€\n\n🔥 Real Madrid CF - Juego de Sábanas Pirineo Oficial 3 Piezas Tejido Polar Licencia Oficial (Encimera, Bajera y Funda de Almohada)\n\nENLACE --> https://s.click.aliexpress.com/e/_c3lrU1cG",
+        "original_price": "49,90€",
+        "final_price": "23,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3lrU1cG",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3lrU1cG",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/92d003987fe4.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6767
     }
   }
 }
