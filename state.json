@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335058,
+  "last_update_id": 83335059,
   "canal": {
     "enviadas": [
       238236,
@@ -262,7 +262,8 @@
       239236,
       239237,
       239238,
-      239239
+      239239,
+      239240
     ],
     "pendientes": [],
     "mensajes": {
@@ -514,7 +515,8 @@
       "239236": 310,
       "239237": 311,
       "239238": 312,
-      "239239": 313
+      "239239": 313,
+      "239240": 314
     },
     "urls": [
       {
@@ -724,6 +726,10 @@
       {
         "url": "https://link.bytelix.com/kFtKJ",
         "t": 1798479524.7058785
+      },
+      {
+        "url": "https://link.bytelix.com/I7GoO",
+        "t": 1798479574.477217
       }
     ],
     "documentos": {}
@@ -8253,6 +8259,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6834
+    },
+    "239240": {
+      "offer": {
+        "message_id": 239240,
+        "title": "T-Racers Mix ‘N Race Volcanosaurus Pista para Coches, 3 Pistas",
+        "discount_percent": 59,
+        "text": "💸 DESCUENTO: 59%\n✅ Precio: 16,30 €\n❌ Precio recomendado: 39,99€\n\n🔥 T-Racers Mix ‘N Race Volcanosaurus Pista para Coches de Juguete T-Racers, Contiene 1 Disparador, 3 Pistas, 1 Coche Exclusivo Nitro Rex y 4 Acrobacias\n\nENLACE --> https://link.bytelix.com/I7GoO\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,99€",
+        "final_price": "16,30 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/I7GoO",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/I7GoO",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/bc5ea17773ab.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6835
     }
   }
 }
