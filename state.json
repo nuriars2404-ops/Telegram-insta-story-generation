@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334986,
+  "last_update_id": 83334988,
   "canal": {
     "enviadas": [
       238236,
@@ -243,7 +243,8 @@
       239178,
       239179,
       239180,
-      239181
+      239181,
+      239182
     ],
     "pendientes": [],
     "mensajes": {
@@ -477,7 +478,8 @@
       "239178": 292,
       "239179": 293,
       "239180": 294,
-      "239181": 295
+      "239181": 295,
+      "239182": 296
     },
     "urls": [
       {
@@ -615,6 +617,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4tRXBU4",
         "t": 1798462420.4180157
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3Y5S2l2",
+        "t": 1798462446.012316
       }
     ],
     "documentos": {}
@@ -7519,6 +7525,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6804
+    },
+    "239182": {
+      "offer": {
+        "message_id": 239182,
+        "title": "Disney Manta Sedalina Sherpa Stitch Azul 100 x 140 cm suave",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 11,20 €\n❌ Antes: 24,99€\n\n🔥 Disney - Manta Sedalina Sherpa Stitch Azul 100 x 140 cm suave Invierno cómoda Oficial\n\nENLACE --> https://s.click.aliexpress.com/e/_c3Y5S2l2",
+        "original_price": "24,99€",
+        "final_price": "11,20 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3Y5S2l2",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3Y5S2l2",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/02a08463f6e5.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6805
     }
   }
 }
