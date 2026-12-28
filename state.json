@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334963,
+  "last_update_id": 83334965,
   "canal": {
     "enviadas": [
       238236,
@@ -230,7 +230,9 @@
       239154,
       239155,
       239156,
-      239157
+      239157,
+      239159,
+      239160
     ],
     "pendientes": [],
     "mensajes": {
@@ -451,7 +453,9 @@
       "239154": 279,
       "239155": 280,
       "239156": 281,
-      "239157": 282
+      "239157": 282,
+      "239159": 283,
+      "239160": 284
     },
     "urls": [
       {
@@ -537,6 +541,14 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3mVbh1W",
         "t": 1798460817.897797
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4LfxOgo",
+        "t": 1798460885.91896
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4Lf59My",
+        "t": 1798460893.3677428
       }
     ],
     "documentos": {}
@@ -6966,6 +6978,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6778
+    },
+    "239159": {
+      "offer": {
+        "message_id": 239159,
+        "title": "Disney Edredón Nórdico Patrulla Canina Azul Borrego y Sedalina",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 39,19 €\n❌ Antes: 79,99€\n\n🔥 Disney - Edredón Nórdico Patrulla Canina Azul Borrego y Sedalina Aterciopelada 160 x 250 cm (90 - 105 cm) Tacto Suave Cálido - Modelo 2\n\nENLACE --> https://s.click.aliexpress.com/e/_c4LfxOgo",
+        "original_price": "79,99€",
+        "final_price": "39,19 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4LfxOgo",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4LfxOgo",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/b6abf39d5d4d.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6780
+    },
+    "239160": {
+      "offer": {
+        "message_id": 239160,
+        "title": "Vivid Torral Édredón Patagonia Beige Sedalina con Borrego",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 39,19 €\n❌ Antes: 99,00€\n\n🔥 Vivid Torral - Édredón Patagonia Beige Sedalina con Borrego Ultrasuave + Fundas De Cojines* Tacto Suave Calidez confort\n\nENLACE --> https://s.click.aliexpress.com/e/_c4Lf59My",
+        "original_price": "99,00€",
+        "final_price": "39,19 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4Lf59My",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4Lf59My",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/9fe46b396cba.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6781
     }
   }
 }
