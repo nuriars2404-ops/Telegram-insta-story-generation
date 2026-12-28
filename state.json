@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335018,
+  "last_update_id": 83335019,
   "canal": {
     "enviadas": [
       238236,
@@ -254,7 +254,8 @@
       239208,
       239209,
       239212,
-      239213
+      239213,
+      239214
     ],
     "pendientes": [],
     "mensajes": {
@@ -499,7 +500,8 @@
       "239208": 303,
       "239209": 304,
       "239212": 305,
-      "239213": 306
+      "239213": 306,
+      "239214": 307
     },
     "urls": [
       {
@@ -681,6 +683,10 @@
       {
         "url": "https://link.bytelix.com/e00ZI",
         "t": 1798465450.6356914
+      },
+      {
+        "url": "https://link.bytelix.com/ucpTz",
+        "t": 1798465553.1309276
       }
     ],
     "documentos": {}
@@ -7910,6 +7916,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6818
+    },
+    "239214": {
+      "offer": {
+        "message_id": 239214,
+        "title": "L'OR Espresso Concentrate Caramel, Café Concentrado Líquido",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n🔥 L'OR Espresso Concentrate Caramel | Café Concentrado Líquido | 16 Dosis | Sabor Caramelo, 485 ml\n\nENLACE --> https://link.bytelix.com/ucpTz\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6ZuazJn8GAPqfr2FzGAHClwRnY5ibgAAiwTaxtMEpFRr_8YrVULYPIBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ucpTz",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/ucpTz",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6819
     }
   }
 }
