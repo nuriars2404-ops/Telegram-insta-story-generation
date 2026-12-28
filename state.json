@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335052,
+  "last_update_id": 83335056,
   "canal": {
     "enviadas": [
       238236,
@@ -258,7 +258,9 @@
       239214,
       239215,
       239216,
-      239226
+      239226,
+      239236,
+      239237
     ],
     "pendientes": [],
     "mensajes": {
@@ -506,7 +508,9 @@
       "239213": 306,
       "239214": 307,
       "239216": 308,
-      "239226": 309
+      "239226": 309,
+      "239236": 310,
+      "239237": 311
     },
     "urls": [
       {
@@ -700,6 +704,14 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4qzErJ2",
         "t": 1798470906.1234286
+      },
+      {
+        "url": "https://link.bytelix.com/CLFGk",
+        "t": 1798479442.1761658
+      },
+      {
+        "url": "https://link.bytelix.com/LXkSp",
+        "t": 1798479449.9846792
       }
     ],
     "documentos": {}
@@ -8104,6 +8116,81 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6827
+    },
+    "155099": {
+      "offer": {
+        "message_id": 155099,
+        "title": "MONSTER ENERGY Ultra White Bebida energética sin azúcar",
+        "discount_percent": 44,
+        "text": "DESCUENTO: 36% + CÓDIGO\n✅ Precio: 23,99 €\n❌ Antes: 42,50€\n🍀 Código: MAES153\n\n🔥 MONSTER ENERGY Ultra White Bebida energética sin azúcar,Mango Loco Bebida energética ,Original Bebida energética, 24*500 ml\n\nENLACE --> https://s.click.aliexpress.com/e/_olwxW2t",
+        "original_price": "42,50€",
+        "final_price": "23,99 €",
+        "photo_file_id": null,
+        "coupon_code": "MAES153",
+        "source_url": "https://s.click.aliexpress.com/e/_olwxW2t",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_olwxW2t",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2025/08/15/7704d6b658a8.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6829
+    },
+    "239236": {
+      "offer": {
+        "message_id": 239236,
+        "title": "Calvin Klein Cinturones casuales con hebilla de rodillo, 40 mm",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 24,60 €\n❌ Precio recomendado: 49,90€\n\n🔥 Calvin Klein Cinturones casuales con hebilla de rodillo para hombre, 40 mm, LV04D7098G, color negro (negro/plata antigua), 110\n\nVARIAS TALLAS DISPONIBLES\n\nENLACE --> https://link.bytelix.com/CLFGk\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "49,90€",
+        "final_price": "24,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/CLFGk",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/CLFGk",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/b946db8bd255.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6831
+    },
+    "239237": {
+      "offer": {
+        "message_id": 239237,
+        "title": "Adidas Unisex Adulto Baseball 3 Stripes Climaproof Hat",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 10,00 €\n❌ Precio recomendado: 20,00€\n\n🔥 adidas Unisex Adulto Baseball 3 Stripes Climaproof Hat, Black/White, S-M\n\nENLACE --> https://link.bytelix.com/LXkSp\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "20,00€",
+        "final_price": "10,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/LXkSp",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/LXkSp",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/0d50bb7bb01f.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6832
     }
   }
 }
