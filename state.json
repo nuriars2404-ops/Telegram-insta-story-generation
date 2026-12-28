@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334937,
+  "last_update_id": 83334940,
   "canal": {
     "enviadas": [
       238236,
@@ -6425,6 +6425,81 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6752
+    },
+    "239134": {
+      "offer": {
+        "message_id": 239134,
+        "title": "Real Madrid CF, Blanca o Azul Licencia Oficial",
+        "discount_percent": 61,
+        "text": "💸 DESCUENTO: 61%\n✅ Precio: 9,79 €\n❌ Antes: 24,99€\n\n🔥 Real Madrid CF - Manta de Coralina 150 x 95cm Real Madrid - Blanca o Azul Licencia Oficial\n\nENLACE --> https://s.click.aliexpress.com/e/_c3uEIuZS",
+        "original_price": "24,99€",
+        "final_price": "9,79 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3uEIuZS",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3uEIuZS",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/f2d546af679a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6753
+    },
+    "239135": {
+      "offer": {
+        "message_id": 239135,
+        "title": "Disney Edredón Nórdico Spiderman Borrego y Sedalina, Modelo 2",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 37,99 €\n❌ Antes: 79,99€\n\n🔥 Disney - Edredón Nórdico Spiderman Borrego y Sedalina Aterciopelada 160 x 250 cm (90 - 105 cm) Tacto Suave Cálido - Modelo 2\n\nENLACE --> https://s.click.aliexpress.com/e/_c44uoMtS",
+        "original_price": "79,99€",
+        "final_price": "37,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c44uoMtS",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c44uoMtS",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/529fb68c0459.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6755
+    },
+    "239136": {
+      "offer": {
+        "message_id": 239136,
+        "title": "Vivid Torral Edredón Borrego Estampado San Francisco Invierno",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 26,49 €\n❌ Antes: 59,00€\n\n🔥 Vivid Torral - Edredón Borrego Estampado San Francisco Invierno Alta Calidad Efecto Térmico Tacto Pluma Suave y Cálido 90 - 105 - 135 - 150 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c3ZbT8yg",
+        "original_price": "59,00€",
+        "final_price": "26,49 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3ZbT8yg",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3ZbT8yg",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/eb062cd7e6d2.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6757
     }
   }
 }
