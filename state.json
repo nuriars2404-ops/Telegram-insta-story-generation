@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334961,
+  "last_update_id": 83334962,
   "canal": {
     "enviadas": [
       238236,
@@ -229,7 +229,8 @@
       239150,
       239154,
       239155,
-      239156
+      239156,
+      239157
     ],
     "pendientes": [],
     "mensajes": {
@@ -449,7 +450,8 @@
       "239150": 278,
       "239154": 279,
       "239155": 280,
-      "239156": 281
+      "239156": 281,
+      "239157": 282
     },
     "urls": [
       {
@@ -531,6 +533,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3VN1iRA",
         "t": 1798460788.535945
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3mVbh1W",
+        "t": 1798460817.897797
       }
     ],
     "documentos": {}
@@ -6910,6 +6916,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6776
+    },
+    "239157": {
+      "offer": {
+        "message_id": 239157,
+        "title": "Disney Edredón Disney Minnie Mouse con Borrego y Sedalina",
+        "discount_percent": 59,
+        "text": "💸 DESCUENTO: 59%\n✅ Precio: 40,20 €\n❌ Antes: 99,00€\n\n🔥 Disney - Edredón Disney Minnie Mouse con Borrego y Sedalina Aterciopelada Invierno Licencia Oficial Disney 180 x 260 cm (90 - 105 cm) Tacto Suave Cálido\n\nENLACE --> https://s.click.aliexpress.com/e/_c3mVbh1W",
+        "original_price": "99,00€",
+        "final_price": "40,20 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3mVbh1W",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3mVbh1W",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/07f5f6ec64ed.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6777
     }
   }
 }
