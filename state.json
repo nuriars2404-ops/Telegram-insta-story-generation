@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335087,
+  "last_update_id": 83335088,
   "canal": {
     "enviadas": [
       238236,
@@ -271,7 +271,8 @@
       239253,
       239256,
       239257,
-      239258
+      239258,
+      239265
     ],
     "pendientes": [],
     "mensajes": {
@@ -532,7 +533,8 @@
       "239253": 319,
       "239256": 320,
       "239257": 321,
-      "239258": 322
+      "239258": 322,
+      "239265": 323
     },
     "urls": [
       {
@@ -774,6 +776,10 @@
       {
         "url": "https://link.bytelix.com/kKDAE",
         "t": 1798487005.864856
+      },
+      {
+        "url": "https://link.bytelix.com/x4x29",
+        "t": 1798493509.3120973
       }
     ],
     "documentos": {}
@@ -8528,6 +8534,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6843
+    },
+    "239265": {
+      "offer": {
+        "message_id": 239265,
+        "title": "ONLRICA Top Morada S, Corte knit fit, Manga larga",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 7,50 €\n❌ PRECIO RECOMENDADO:: 24,99€\n\n🔥 ONLRICA Top Morada S | Corte knit fit, Manga larga, Casual, Proceso suave a una temperatura máxima de 30°C\n\nENLACE --> https://link.bytelix.com/x4x29\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "24,99€",
+        "final_price": "7,50 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/x4x29",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/x4x29",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/9081b73f421c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6844
     }
   }
 }
