@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334958,
+  "last_update_id": 83334959,
   "canal": {
     "enviadas": [
       238236,
@@ -226,7 +226,8 @@
       239146,
       239147,
       239149,
-      239150
+      239150,
+      239154
     ],
     "pendientes": [],
     "mensajes": {
@@ -443,7 +444,8 @@
       "239146": 275,
       "239147": 276,
       "239149": 277,
-      "239150": 278
+      "239150": 278,
+      "239154": 279
     },
     "urls": [
       {
@@ -513,6 +515,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c2xDQetK",
         "t": 1798460109.1051204
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3YuUPX2",
+        "t": 1798460751.9867835
       }
     ],
     "documentos": {}
@@ -6817,6 +6823,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6772
+    },
+    "239154": {
+      "offer": {
+        "message_id": 239154,
+        "title": "Disney Edredón Avengers con Borrego y Sedalina Aterciopelada",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 44,09 €\n❌ Antes: 99,00€\n\n🔥 Disney - Edredón Avengers con Borrego y Sedalina Aterciopelada Invierno Licencia Oficial Disney 180 x 260 cm (90 - 105 cm) Tacto Suave Cálido\n\nENLACE --> https://s.click.aliexpress.com/e/_c3YuUPX2",
+        "original_price": "99,00€",
+        "final_price": "44,09 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3YuUPX2",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3YuUPX2",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/5c5dda471c07.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6774
     }
   }
 }
