@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334933,
+  "last_update_id": 83334934,
   "canal": {
     "enviadas": [
       238236,
@@ -218,7 +218,8 @@
       239114,
       239115,
       239122,
-      239125
+      239125,
+      239130
     ],
     "pendientes": [],
     "mensajes": {
@@ -427,7 +428,8 @@
       "239114": 267,
       "239115": 268,
       "239122": 269,
-      "239125": 270
+      "239125": 270,
+      "239130": 271
     },
     "urls": [
       {
@@ -465,6 +467,10 @@
       {
         "url": "https://link.bytelix.com/EEJPq",
         "t": 1798458889.235958
+      },
+      {
+        "url": "https://link.bytelix.com/u53U4",
+        "t": 1798459305.572367
       }
     ],
     "documentos": {}
@@ -6394,6 +6400,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6751
+    },
+    "239130": {
+      "offer": {
+        "message_id": 239130,
+        "title": "Faszin Planchas del Pelo 2 en 1, Calienta en 20s Plancha Pelo",
+        "discount_percent": 71,
+        "text": "💸 DESCUENTO: 71%\n✅ Precio: 39,99 €\n❌ EL PRECIO MÁS BAJO DE LOS ÚLTIMOS 30 DÍAS:: 139,99€\n\n🔥 Faszin Planchas del Pelo 2 en 1, Calienta en 20s Plancha Pelo, de Titanio con Iones Plancha de Pelo, Pantalla LCD Clara, Ideal para Alisar, Rizar y crear Ondas -Negro\n\nENLACE --> https://link.bytelix.com/u53U4\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": null,
+        "final_price": "39,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/u53U4",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/u53U4",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/30e93f53ba2d.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6752
     }
   }
 }
