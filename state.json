@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335065,
+  "last_update_id": 83335066,
   "canal": {
     "enviadas": [
       238236,
@@ -263,7 +263,8 @@
       239237,
       239238,
       239239,
-      239240
+      239240,
+      239243
     ],
     "pendientes": [],
     "mensajes": {
@@ -516,7 +517,8 @@
       "239237": 311,
       "239238": 312,
       "239239": 313,
-      "239240": 314
+      "239240": 314,
+      "239243": 315
     },
     "urls": [
       {
@@ -730,6 +732,10 @@
       {
         "url": "https://link.bytelix.com/I7GoO",
         "t": 1798479574.477217
+      },
+      {
+        "url": "https://link.bytelix.com/UL1gE",
+        "t": 1798480102.667167
       }
     ],
     "documentos": {}
@@ -8284,6 +8290,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6835
+    },
+    "239243": {
+      "offer": {
+        "message_id": 239243,
+        "title": "Princess Gofrera en Forma de Corazón, 1200 W, Zumbador sonoro",
+        "discount_percent": 59,
+        "text": "💸 DESCUENTO: 59%\n✅ Precio: 13,60 €\n❌ Precio recomendado: 32,99€\n\n🔥 Princess Gofrera en Forma de Corazón, 1200 W, Placas Antiadherentes | Superficie Ø 20 cm, Termostato con 5 ajustes, Zumbador sonoro, Mango toque frío, Pies antideslizantes, 01.132380.01.001\n\nENLACE --> https://link.bytelix.com/UL1gE\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "32,99€",
+        "final_price": "13,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/UL1gE",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/UL1gE",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/f6654fe3d6b2.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6836
     }
   }
 }
