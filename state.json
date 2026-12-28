@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334945,
+  "last_update_id": 83334948,
   "canal": {
     "enviadas": [
       238236,
@@ -219,7 +219,9 @@
       239115,
       239122,
       239125,
-      239130
+      239130,
+      239143,
+      239144
     ],
     "pendientes": [],
     "mensajes": {
@@ -429,7 +431,9 @@
       "239115": 268,
       "239122": 269,
       "239125": 270,
-      "239130": 271
+      "239130": 271,
+      "239143": 272,
+      "239144": 273
     },
     "urls": [
       {
@@ -471,6 +475,14 @@
       {
         "url": "https://link.bytelix.com/u53U4",
         "t": 1798459305.572367
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3Zxwu4Y",
+        "t": 1798459979.985841
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3PTVf20",
+        "t": 1798459986.9404876
       }
     ],
     "documentos": {}
@@ -6575,6 +6587,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": null
+    },
+    "239143": {
+      "offer": {
+        "message_id": 239143,
+        "title": "Disney Bata Coralina Stitch Rosa Capucha y Lazo Invierno Suave",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 16,99 €\n❌ Antes: 34,99€\n\n🔥 Disney - Bata Coralina Stitch Rosa Capucha y Lazo Invierno Suave Cómoda Rosa Orejas 3D\n\nENLACE --> https://s.click.aliexpress.com/e/_c3Zxwu4Y",
+        "original_price": "34,99€",
+        "final_price": "16,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3Zxwu4Y",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3Zxwu4Y",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/5e2a12986da8.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6765
+    },
+    "239144": {
+      "offer": {
+        "message_id": 239144,
+        "title": "Vivid Torral Edredón Borrego Estampado Orlando Invierno Alta",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 26,49 €\n❌ Antes: 59,00€\n\n🔥 Vivid Torral - Edredón Borrego Estampado Orlando Invierno Alta Calidad Efecto Térmico Tacto Pluma Suave y Cálido 90 - 105 - 135 - 150 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c3PTVf20",
+        "original_price": "59,00€",
+        "final_price": "26,49 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3PTVf20",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3PTVf20",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/969d56c8c998.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6766
     }
   }
 }
