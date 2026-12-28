@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334973,
+  "last_update_id": 83334974,
   "canal": {
     "enviadas": [
       238236,
@@ -238,7 +238,8 @@
       239164,
       239165,
       239167,
-      239168
+      239168,
+      239169
     ],
     "pendientes": [],
     "mensajes": {
@@ -467,7 +468,8 @@
       "239164": 287,
       "239165": 288,
       "239167": 289,
-      "239168": 290
+      "239168": 290,
+      "239169": 291
     },
     "urls": [
       {
@@ -585,6 +587,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3zYyygo",
         "t": 1798461718.951729
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4DMg5Cy",
+        "t": 1798461755.8055153
       }
     ],
     "documentos": {}
@@ -7239,6 +7245,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6789
+    },
+    "239169": {
+      "offer": {
+        "message_id": 239169,
+        "title": "Real Madrid CF",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 44,09 €\n❌ Antes: 99,00€\n\n🔥 Real Madrid CF - Edredón Borrego Sedalina Aterciopelada Modelo 2 Real Madrid CF Escudo Centrado Cama 90-105 Cm (180 x 260 Cm) Oficial\n\nENLACE --> https://s.click.aliexpress.com/e/_c4DMg5Cy",
+        "original_price": "99,00€",
+        "final_price": "44,09 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4DMg5Cy",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4DMg5Cy",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/163111ed04ef.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6790
     }
   }
 }
