@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335093,
+  "last_update_id": 83335094,
   "canal": {
     "enviadas": [
       238236,
@@ -274,7 +274,8 @@
       239258,
       239265,
       239268,
-      239269
+      239269,
+      239271
     ],
     "pendientes": [],
     "mensajes": {
@@ -537,7 +538,8 @@
       "239257": 321,
       "239258": 322,
       "239265": 323,
-      "239269": 324
+      "239269": 324,
+      "239271": 325
     },
     "urls": [
       {
@@ -787,6 +789,10 @@
       {
         "url": "https://link.bytelix.com/ugSdg",
         "t": 1798496182.6203973
+      },
+      {
+        "url": "https://link.bytelix.com/sfHJT",
+        "t": 1798496563.3954499
       }
     ],
     "documentos": {}
@@ -8616,6 +8622,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6846
+    },
+    "239271": {
+      "offer": {
+        "message_id": 239271,
+        "title": "Mattel Games UNO Show 'Em No Mercy Juego de Cartas",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 7,19 €\n❌ Precio recomendado: 14,99€\n\n🔥 Mattel Games UNO Show 'Em No Mercy Juego de Cartas, 7+, 2-6 | Incluye cartas extra, reglas especiales y penalizaciones más duras para niños, adolescentes y noches en familia, HWV18\n\nENLACE --> https://link.bytelix.com/sfHJT\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "14,99€",
+        "final_price": "7,19 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/sfHJT",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/sfHJT",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/e74f9b3f259b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6847
     }
   }
 }
