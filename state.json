@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334959,
+  "last_update_id": 83334961,
   "canal": {
     "enviadas": [
       238236,
@@ -227,7 +227,9 @@
       239147,
       239149,
       239150,
-      239154
+      239154,
+      239155,
+      239156
     ],
     "pendientes": [],
     "mensajes": {
@@ -445,7 +447,9 @@
       "239147": 276,
       "239149": 277,
       "239150": 278,
-      "239154": 279
+      "239154": 279,
+      "239155": 280,
+      "239156": 281
     },
     "urls": [
       {
@@ -519,6 +523,14 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3YuUPX2",
         "t": 1798460751.9867835
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c2vl6lsy",
+        "t": 1798460782.186782
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3VN1iRA",
+        "t": 1798460788.535945
       }
     ],
     "documentos": {}
@@ -6848,6 +6860,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6774
+    },
+    "239155": {
+      "offer": {
+        "message_id": 239155,
+        "title": "Disney Manta Sedalina Sherpa Spiderman 100 x 140 cm suave",
+        "discount_percent": 37,
+        "text": "💸 DESCUENTO: 37%\n✅ Precio: 15,67 €\n❌ Antes: 24,99€\n\n🔥 Disney - Manta Sedalina Sherpa Spiderman 100 x 140 cm suave Invierno cómoda Oficial\n\nENLACE --> https://s.click.aliexpress.com/e/_c2vl6lsy",
+        "original_price": "24,99€",
+        "final_price": "15,67 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c2vl6lsy",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2vl6lsy",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/34ec6677bd08.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6775
+    },
+    "239156": {
+      "offer": {
+        "message_id": 239156,
+        "title": "Vivid Torral Edredón Borrego Estampado Atlanta Invierno Alta",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 24,49 €\n❌ Antes: 55,00€\n\n🔥 Vivid Torral - Edredón Borrego Estampado Atlanta Invierno Alta Calidad Efecto Térmico Tacto Pluma Suave y Cálido 90 - 105 - 135 - 150 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c3VN1iRA",
+        "original_price": "55,00€",
+        "final_price": "24,49 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3VN1iRA",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3VN1iRA",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/52a63c2bdbb9.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6776
     }
   }
 }
