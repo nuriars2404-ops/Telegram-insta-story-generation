@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334980,
+  "last_update_id": 83334981,
   "canal": {
     "enviadas": [
       238236,
@@ -7370,6 +7370,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6797
+    },
+    "239176": {
+      "offer": {
+        "message_id": 239176,
+        "title": "Vivid Torral Juego de Sábanas Franela Modelo Flor Vivid Torral",
+        "discount_percent": 46,
+        "text": "💸 DESCUENTO: 46%\n✅ Precio: 34,29 €\n❌ Antes: 64,00€\n\n🔥 Vivid Torral - Juego de Sábanas Franela Modelo Flor Vivid Torral Invierno 200G/m2 100% Algodón Suave Térmicas Calidez 3 piezas Beige Verde Agua(encimera, bajera y funda de almohada) 90 - 105 - 135 - 150 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c3gZeXRa",
+        "original_price": "64,00€",
+        "final_price": "34,29 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3gZeXRa",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3gZeXRa",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/6c7536823119.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6799
     }
   }
 }
