@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334915,
+  "last_update_id": 83334916,
   "canal": {
     "enviadas": [
       238236,
@@ -213,7 +213,8 @@
       239075,
       239080,
       239084,
-      239107
+      239107,
+      239112
     ],
     "pendientes": [],
     "mensajes": {
@@ -417,7 +418,8 @@
       "239075": 262,
       "239080": 263,
       "239084": 264,
-      "239107": 265
+      "239107": 265,
+      "239112": 266
     },
     "urls": [
       {
@@ -435,6 +437,10 @@
       {
         "url": "https://link.bytelix.com/KY0Ju",
         "t": 1798458019.343223
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c44a3LtW",
+        "t": 1798458337.8041847
       }
     ],
     "documentos": {}
@@ -6239,6 +6245,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6745
+    },
+    "239112": {
+      "offer": {
+        "message_id": 239112,
+        "title": "Vivid Torral Edredón Nórdico Bicolor Liso Invierno Reversible",
+        "discount_percent": 62,
+        "text": "💸 DESCUENTO: 62%\n✅ Precio: 21,55 €\n❌ Antes: 55,99€\n\n🔥 Vivid Torral - Edredón Nórdico Bicolor Liso Invierno Reversible 400g Alta Calidad Efecto Térmico Tacto Suave y Cálido 90 - 105 - 135 - 150 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c44a3LtW",
+        "original_price": "55,99€",
+        "final_price": "21,55 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c44a3LtW",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c44a3LtW",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/5b761f48fe2a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6747
     }
   }
 }
