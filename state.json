@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334962,
+  "last_update_id": 83334963,
   "canal": {
     "enviadas": [
       238236,
@@ -6941,6 +6941,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6777
+    },
+    "239158": {
+      "offer": {
+        "message_id": 239158,
+        "title": "Juego Real Madrid C.F",
+        "discount_percent": 54,
+        "text": "💸 DESCUENTO: 54%\n✅ Precio: 27,43 €\n❌ Antes: 59,00€\n\n🔥 Real Madrid C.F. - Juego de Sábanas Verano Modelo Azul 2025 (3 Piezas) Oficial 50% Algodón/50% Poliéster\n\nENLACE --> https://s.click.aliexpress.com/e/_c4Cxfgss",
+        "original_price": "59,00€",
+        "final_price": "27,43 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4Cxfgss",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4Cxfgss",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/379b2fb5cc33.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6778
     }
   }
 }
