@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335057,
+  "last_update_id": 83335058,
   "canal": {
     "enviadas": [
       238236,
@@ -261,7 +261,8 @@
       239226,
       239236,
       239237,
-      239238
+      239238,
+      239239
     ],
     "pendientes": [],
     "mensajes": {
@@ -512,7 +513,8 @@
       "239226": 309,
       "239236": 310,
       "239237": 311,
-      "239238": 312
+      "239238": 312,
+      "239239": 313
     },
     "urls": [
       {
@@ -718,6 +720,10 @@
       {
         "url": "https://link.bytelix.com/18PPm",
         "t": 1798479485.7247314
+      },
+      {
+        "url": "https://link.bytelix.com/kFtKJ",
+        "t": 1798479524.7058785
       }
     ],
     "documentos": {}
@@ -8222,6 +8228,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6833
+    },
+    "239239": {
+      "offer": {
+        "message_id": 239239,
+        "title": "Adidas Unisex niños Disney Mickey Mouse Grand Court Kids Shoes",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 20,94 €\n❌ Precio recomendado: 45,00€\n\n🔥 adidas Unisex niños Disney Mickey Mouse Grand Court Kids Shoes, Core Black/Pure Ruby/Crew Yellow, 30 1/2 EU\n\nVARIAS TALLAS DISPONIBLES\n\nENLACE --> https://link.bytelix.com/kFtKJ\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "45,00€",
+        "final_price": "20,94 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/kFtKJ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/kFtKJ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/7553b446c6ae.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6834
     }
   }
 }
