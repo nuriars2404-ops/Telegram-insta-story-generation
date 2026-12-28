@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334928,
+  "last_update_id": 83334929,
   "canal": {
     "enviadas": [
       238236,
@@ -217,7 +217,8 @@
       239112,
       239114,
       239115,
-      239122
+      239122,
+      239125
     ],
     "pendientes": [],
     "mensajes": {
@@ -425,7 +426,8 @@
       "239112": 266,
       "239114": 267,
       "239115": 268,
-      "239122": 269
+      "239122": 269,
+      "239125": 270
     },
     "urls": [
       {
@@ -459,6 +461,10 @@
       {
         "url": "https://link.bytelix.com/vZgy6",
         "t": 1798458777.986036
+      },
+      {
+        "url": "https://link.bytelix.com/EEJPq",
+        "t": 1798458889.235958
       }
     ],
     "documentos": {}
@@ -6363,6 +6369,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6750
+    },
+    "239125": {
+      "offer": {
+        "message_id": 239125,
+        "title": "POLAROID PLD Gafas de sol de mujer negro y gris",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 33,00 €\n❌ Precio recomendado: 69,00€\n\n🔥 POLAROID PLD 2135/S Gafas de sol de mujer negro y gris\n\nENLACE --> https://link.bytelix.com/EEJPq\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "69,00€",
+        "final_price": "33,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/EEJPq",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/EEJPq",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/d83479855813.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6751
     }
   }
 }
