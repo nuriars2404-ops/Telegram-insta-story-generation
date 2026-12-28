@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334882,
+  "last_update_id": 83334883,
   "canal": {
     "enviadas": [
       238236,
@@ -210,7 +210,8 @@
       239056,
       239058,
       239072,
-      239075
+      239075,
+      239080
     ],
     "pendientes": [],
     "mensajes": {
@@ -411,16 +412,17 @@
       "239056": 259,
       "239058": 260,
       "239072": 261,
-      "239075": 262
+      "239075": 262,
+      "239080": 263
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/oyQA7",
-        "t": 1798408908.9645524
-      },
-      {
         "url": "https://link.bytelix.com/6HY4R",
         "t": 1798443106.1879585
+      },
+      {
+        "url": "https://link.bytelix.com/q07s7",
+        "t": 1798452109.8872123
       }
     ],
     "documentos": {}
@@ -5975,6 +5977,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6729
+    },
+    "239080": {
+      "offer": {
+        "message_id": 239080,
+        "title": "Lenovo 300 ratón inalámbrico Compacto",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 10,32 €\n❌ PRECIO RECOMENDADO:: 21,24€\n\n🔥 Lenovo 300 ratón inalámbrico Compacto\n\nENLACE --> https://link.bytelix.com/q07s7\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "21,24€",
+        "final_price": "10,32 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/q07s7",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/q07s7",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/c60a1c333176.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6730
     }
   }
 }
