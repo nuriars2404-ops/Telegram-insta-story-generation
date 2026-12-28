@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334967,
+  "last_update_id": 83334969,
   "canal": {
     "enviadas": [
       238236,
@@ -233,7 +233,9 @@
       239157,
       239159,
       239160,
-      239162
+      239162,
+      239163,
+      239164
     ],
     "pendientes": [],
     "mensajes": {
@@ -457,7 +459,9 @@
       "239157": 282,
       "239159": 283,
       "239160": 284,
-      "239162": 285
+      "239162": 285,
+      "239163": 286,
+      "239164": 287
     },
     "urls": [
       {
@@ -555,6 +559,14 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c2RvNiNE",
         "t": 1798461001.9309285
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3YlWBBi",
+        "t": 1798461035.3606637
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4FQFDyk",
+        "t": 1798461041.7538297
       }
     ],
     "documentos": {}
@@ -7084,6 +7096,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6784
+    },
+    "239163": {
+      "offer": {
+        "message_id": 239163,
+        "title": "Disney Bata Coralina Princesas Capucha y Lazo Invierno Suave",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 15,60 €\n❌ Antes: 34,99€\n\n🔥 Disney - Bata Coralina Princesas Capucha y Lazo Invierno Suave Cómoda Roja Dorada\n\nENLACE --> https://s.click.aliexpress.com/e/_c3YlWBBi",
+        "original_price": "34,99€",
+        "final_price": "15,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3YlWBBi",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3YlWBBi",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/b2a295e9912f.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6785
+    },
+    "239164": {
+      "offer": {
+        "message_id": 239164,
+        "title": "Real Madrid CF",
+        "discount_percent": 57,
+        "text": "💸 DESCUENTO: 57%\n✅ Precio: 16,60 €\n❌ Antes: 38,99€\n\n🔥 Real Madrid CF - Manta Sedalina Sherpa 100 x 140 cm (3 Modelos)\n\nENLACE --> https://s.click.aliexpress.com/e/_c4FQFDyk",
+        "original_price": "38,99€",
+        "final_price": "16,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4FQFDyk",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4FQFDyk",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/93058e14cc7e.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6786
     }
   }
 }
