@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334954,
+  "last_update_id": 83334955,
   "canal": {
     "enviadas": [
       238236,
@@ -225,7 +225,8 @@
       239145,
       239146,
       239147,
-      239149
+      239149,
+      239150
     ],
     "pendientes": [],
     "mensajes": {
@@ -441,7 +442,8 @@
       "239145": 274,
       "239146": 275,
       "239147": 276,
-      "239149": 277
+      "239149": 277,
+      "239150": 278
     },
     "urls": [
       {
@@ -507,6 +509,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3eYeMrA",
         "t": 1798460080.5523458
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c2xDQetK",
+        "t": 1798460109.1051204
       }
     ],
     "documentos": {}
@@ -6761,6 +6767,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6770
+    },
+    "239150": {
+      "offer": {
+        "message_id": 239150,
+        "title": "Juego Real Madrid CF, Suave, Resistente y Diseño Exclusivo",
+        "discount_percent": 35,
+        "text": "💸 DESCUENTO: 35%\n✅ Precio: 23,99 €\n❌ Antes: 37,00€\n\n🔥 Real Madrid CF - Juego de Sábanas Verano 3 Piezas 100% Microfibra Oficial Real Madrid CF 2026 Modelo 2 Azul Blanco – Suave, Resistente y Diseño Exclusivo, Escudo\n\nENLACE --> https://s.click.aliexpress.com/e/_c2xDQetK",
+        "original_price": "37,00€",
+        "final_price": "23,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c2xDQetK",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2xDQetK",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/fc783c1b7042.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6771
     }
   }
 }
