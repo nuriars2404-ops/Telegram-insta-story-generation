@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335090,
+  "last_update_id": 83335091,
   "canal": {
     "enviadas": [
       238236,
@@ -272,7 +272,8 @@
       239256,
       239257,
       239258,
-      239265
+      239265,
+      239268
     ],
     "pendientes": [],
     "mensajes": {
@@ -538,10 +539,6 @@
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/q07s7",
-        "t": 1798452109.8872123
-      },
-      {
         "url": "https://link.bytelix.com/pDB73",
         "t": 1798456353.9273245
       },
@@ -780,6 +777,10 @@
       {
         "url": "https://link.bytelix.com/x4x29",
         "t": 1798493509.3120973
+      },
+      {
+        "url": "https://link.amazon/B027i8brP",
+        "t": 1798495680.8366406
       }
     ],
     "documentos": {}
@@ -8559,6 +8560,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6844
+    },
+    "239268": {
+      "offer": {
+        "message_id": 239268,
+        "title": "¡¡ NUEVA PROMOCIÓN JUGUETES AMAZON !!",
+        "discount_percent": 40,
+        "text": "¡¡ NUEVA PROMOCIÓN JUGUETES AMAZON !!\n\nAhorra un 40% llegando a 40€ de compra \n\nIdeal para rematar los regalitos de Reyes magos!\n\nVER PROMO -> https://link.amazon/B027i8brP",
+        "original_price": null,
+        "final_price": "40€",
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6akazLdhmlNrosJvPeT8f6GPoqKfL4AAp4UaxtopZFR0J_n4qNS1eIBAAMCAAN5AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.amazon/B027i8brP",
+        "size": null,
+        "affiliate_url": "https://link.amazon/B027i8brP",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "PROMO",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6845
     }
   }
 }
