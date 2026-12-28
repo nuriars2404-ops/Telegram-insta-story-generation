@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335016,
+  "last_update_id": 83335017,
   "canal": {
     "enviadas": [
       238236,
@@ -252,7 +252,8 @@
       239199,
       239207,
       239208,
-      239209
+      239209,
+      239212
     ],
     "pendientes": [],
     "mensajes": {
@@ -495,7 +496,8 @@
       "239199": 301,
       "239207": 302,
       "239208": 303,
-      "239209": 304
+      "239209": 304,
+      "239212": 305
     },
     "urls": [
       {
@@ -669,6 +671,10 @@
       {
         "url": "https://link.bytelix.com/wMl6o",
         "t": 1798465092.5400574
+      },
+      {
+        "url": "https://link.bytelix.com/cDE86",
+        "t": 1798465383.9745271
       }
     ],
     "documentos": {}
@@ -7848,6 +7854,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6816
+    },
+    "239212": {
+      "offer": {
+        "message_id": 239212,
+        "title": "Cuétara Tosta Rica Chocoguay + 17% gratis",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 Cuétara Tosta Rica Chocoguay 144g + 17% gratis\n\nENLACE --> https://link.bytelix.com/cDE86\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6ZsazJnRpvUZ-JQc_LhsvLSUE_mUd8AAioTaxtMEpFRfQNXX38BKjcBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/cDE86",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/cDE86",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6817
     }
   }
 }
