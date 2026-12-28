@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335011,
+  "last_update_id": 83335012,
   "canal": {
     "enviadas": [
       238236,
@@ -249,7 +249,8 @@
       239189,
       239195,
       239196,
-      239199
+      239199,
+      239207
     ],
     "pendientes": [],
     "mensajes": {
@@ -489,7 +490,8 @@
       "239189": 298,
       "239195": 299,
       "239196": 300,
-      "239199": 301
+      "239199": 301,
+      "239207": 302
     },
     "urls": [
       {
@@ -651,6 +653,10 @@
       {
         "url": "https://link.bytelix.com/V20Pb",
         "t": 1798463889.5602837
+      },
+      {
+        "url": "https://link.bytelix.com/UyJMM",
+        "t": 1798464765.9056177
       }
     ],
     "documentos": {}
@@ -7755,6 +7761,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6813
+    },
+    "239207": {
+      "offer": {
+        "message_id": 239207,
+        "title": "NESCAFÉ Dolce Gusto Café con Leche Descafeinado, 90 cápsulas",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 NESCAFÉ Dolce Gusto Café con Leche Descafeinado, 90 cápsulas (3x30), 900 g | Café con leche, intensidad 7, a base de leche y café descafeinado, suaves notas de cereales tostados y avellana, café robusta\n\nENLACE --> https://link.bytelix.com/UyJMM\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6ZnazJk5Ad6SekWlif42Z2DZWnq_bAAAiQTaxtMEpFRxIWmuqygX8YBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/UyJMM",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/UyJMM",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6814
     }
   }
 }
