@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334984,
+  "last_update_id": 83334986,
   "canal": {
     "enviadas": [
       238236,
@@ -241,7 +241,9 @@
       239168,
       239169,
       239178,
-      239179
+      239179,
+      239180,
+      239181
     ],
     "pendientes": [],
     "mensajes": {
@@ -473,7 +475,9 @@
       "239168": 290,
       "239169": 291,
       "239178": 292,
-      "239179": 293
+      "239179": 293,
+      "239180": 294,
+      "239181": 295
     },
     "urls": [
       {
@@ -603,6 +607,14 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c2uX2dc4",
         "t": 1798462382.8265882
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3PJAaXW",
+        "t": 1798462413.0505075
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4tRXBU4",
+        "t": 1798462420.4180157
       }
     ],
     "documentos": {}
@@ -7457,6 +7469,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6802
+    },
+    "239180": {
+      "offer": {
+        "message_id": 239180,
+        "title": "Arditex Manta de Coralina de 150 x Fischer Price Mattel",
+        "discount_percent": 47,
+        "text": "💸 DESCUENTO: 47%\n✅ Precio: 4,79 €\n❌ Antes: 8,99€\n\n🔥 Arditex - Manta de Coralina de 150 x 95cm Fischer Price Mattel - Animales: León Elefanta Conejo Tigre Oso\n\nENLACE --> https://s.click.aliexpress.com/e/_c3PJAaXW",
+        "original_price": "8,99€",
+        "final_price": "4,79 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3PJAaXW",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3PJAaXW",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/fb71da995bfa.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6803
+    },
+    "239181": {
+      "offer": {
+        "message_id": 239181,
+        "title": "Disney Bata Coralina Mickey Mouse Capucha y Lazo Invierno",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 16,65 €\n❌ Antes: 34,99€\n\n🔥 Disney - Bata Coralina Mickey Mouse Capucha y Lazo Invierno Suave Cómoda Rojo Negro Orejas 3D\n\nENLACE --> https://s.click.aliexpress.com/e/_c4tRXBU4",
+        "original_price": "34,99€",
+        "final_price": "16,65 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4tRXBU4",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4tRXBU4",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/e55517173a37.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6804
     }
   }
 }
