@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334983,
+  "last_update_id": 83334984,
   "canal": {
     "enviadas": [
       238236,
@@ -240,7 +240,8 @@
       239167,
       239168,
       239169,
-      239178
+      239178,
+      239179
     ],
     "pendientes": [],
     "mensajes": {
@@ -471,7 +472,8 @@
       "239167": 289,
       "239168": 290,
       "239169": 291,
-      "239178": 292
+      "239178": 292,
+      "239179": 293
     },
     "urls": [
       {
@@ -597,6 +599,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c39EVxyG",
         "t": 1798462355.5217717
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c2uX2dc4",
+        "t": 1798462382.8265882
       }
     ],
     "documentos": {}
@@ -7426,6 +7432,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6801
+    },
+    "239179": {
+      "offer": {
+        "message_id": 239179,
+        "title": "Disney Manta Sedalina Sherpa Princesas 100 x 140 cm suave",
+        "discount_percent": 37,
+        "text": "💸 DESCUENTO: 37%\n✅ Precio: 15,67 €\n❌ Antes: 24,99€\n\n🔥 Disney - Manta Sedalina Sherpa Princesas 100 x 140 cm suave Invierno cómoda Oficial\n\nENLACE --> https://s.click.aliexpress.com/e/_c2uX2dc4",
+        "original_price": "24,99€",
+        "final_price": "15,67 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c2uX2dc4",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2uX2dc4",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/c15c3234c57b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6802
     }
   }
 }
