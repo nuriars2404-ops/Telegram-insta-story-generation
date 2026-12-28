@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334924,
+  "last_update_id": 83334926,
   "canal": {
     "enviadas": [
       238236,
@@ -216,7 +216,8 @@
       239107,
       239112,
       239114,
-      239115
+      239115,
+      239122
     ],
     "pendientes": [],
     "mensajes": {
@@ -423,7 +424,8 @@
       "239107": 265,
       "239112": 266,
       "239114": 267,
-      "239115": 268
+      "239115": 268,
+      "239122": 269
     },
     "urls": [
       {
@@ -453,6 +455,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3mn8q9K",
         "t": 1798458558.4027667
+      },
+      {
+        "url": "https://link.bytelix.com/vZgy6",
+        "t": 1798458777.986036
       }
     ],
     "documentos": {}
@@ -6332,6 +6338,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6749
+    },
+    "239122": {
+      "offer": {
+        "message_id": 239122,
+        "title": "Set Melissa & Doug, Blockables, Safari para unir y Jugar",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 9,90 €\n❌ Precio recomendado: 24,99€\n\n🔥 Melissa & Doug, Blockables, Safari para unir y Jugar, Set de Juego de Bloques de construcción de Madera conectables para Mezclar y Combinar, Juguete para niños y niñas en Edad Preescolar (34 Piezas)\n\nENLACE --> https://link.bytelix.com/vZgy6\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "24,99€",
+        "final_price": "9,90 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/vZgy6",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/vZgy6",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/961b56971934.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6750
     }
   }
 }
