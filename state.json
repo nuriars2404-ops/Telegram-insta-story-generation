@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335013,
+  "last_update_id": 83335014,
   "canal": {
     "enviadas": [
       238236,
@@ -251,7 +251,8 @@
       239196,
       239199,
       239207,
-      239208
+      239208,
+      239209
     ],
     "pendientes": [],
     "mensajes": {
@@ -493,7 +494,8 @@
       "239196": 300,
       "239199": 301,
       "239207": 302,
-      "239208": 303
+      "239208": 303,
+      "239209": 304
     },
     "urls": [
       {
@@ -663,6 +665,10 @@
       {
         "url": "https://link.bytelix.com/qkQSa",
         "t": 1798465005.9798138
+      },
+      {
+        "url": "https://link.bytelix.com/wMl6o",
+        "t": 1798465092.5400574
       }
     ],
     "documentos": {}
@@ -7817,6 +7823,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6815
+    },
+    "239209": {
+      "offer": {
+        "message_id": 239209,
+        "title": "Lactovit Gel de Ducha Nutritivo Piel Normal y Seca, 550 ml",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n🔥 Lactovit - Gel de Ducha Nutritivo ProLactic10 Piel Normal y Seca - 550 ml | Estimula la producción de colágeno y elastina y está testado bajo control dermatológico para toda la familia\n\nENLACE --> https://link.bytelix.com/wMl6o\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6ZpazJmLblkShK3DGWvLrkXIdy5hIQAAiYTaxtMEpFRc8py6nFUkb0BAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/wMl6o",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/wMl6o",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6816
     }
   }
 }
