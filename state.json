@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335071,
+  "last_update_id": 83335072,
   "canal": {
     "enviadas": [
       238236,
@@ -265,7 +265,8 @@
       239239,
       239240,
       239243,
-      239248
+      239248,
+      239249
     ],
     "pendientes": [],
     "mensajes": {
@@ -520,7 +521,8 @@
       "239239": 313,
       "239240": 314,
       "239243": 315,
-      "239248": 316
+      "239248": 316,
+      "239249": 317
     },
     "urls": [
       {
@@ -742,6 +744,10 @@
       {
         "url": "https://link.bytelix.com/vu47F",
         "t": 1798480298.3801131
+      },
+      {
+        "url": "https://link.bytelix.com/OfwaV",
+        "t": 1798480339.2304492
       }
     ],
     "documentos": {}
@@ -8346,6 +8352,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6837
+    },
+    "239249": {
+      "offer": {
+        "message_id": 239249,
+        "title": "Jada Radio Control Stitch Buggy 1:24, 2 Canales, Función Turbo",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 19,75 €\n❌ Precio recomendado: 39,95€\n\n🔥 Jada Radio Control Stitch Buggy 1:24, 2 Canales, Frecuencia 2.4 GHz, Función Turbo, Figura No Extraíble, para Niños 6 Años y mas (9336369314R00)\n\nENLACE --> https://link.bytelix.com/OfwaV\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,95€",
+        "final_price": "19,75 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/OfwaV",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/OfwaV",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/ed144f104a29.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6838
     }
   }
 }
