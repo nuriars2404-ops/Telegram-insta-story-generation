@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335003,
+  "last_update_id": 83335005,
   "canal": {
     "enviadas": [
       238236,
@@ -248,7 +248,8 @@
       239185,
       239189,
       239195,
-      239196
+      239196,
+      239199
     ],
     "pendientes": [],
     "mensajes": {
@@ -487,7 +488,8 @@
       "239185": 297,
       "239189": 298,
       "239195": 299,
-      "239196": 300
+      "239196": 300,
+      "239199": 301
     },
     "urls": [
       {
@@ -645,6 +647,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3lu9otw",
         "t": 1798463750.812223
+      },
+      {
+        "url": "https://link.bytelix.com/V20Pb",
+        "t": 1798463889.5602837
       }
     ],
     "documentos": {}
@@ -7724,6 +7730,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": null
+    },
+    "239199": {
+      "offer": {
+        "message_id": 239199,
+        "title": "NYX Smushy Matte Bálsamo Labial Modulable Mate Difuminado",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50% + CR\n✅ Precio: 3,99 €\n❌ Precio recomendado: 7,95€\n\n🔥 NYX Smushy Matte Bálsamo Labial Modulable Mate Difuminado, Soft Sorbe | Ceramidas de Azúcar y Arroz Mochi, Suaviza, Hidrata y Protege, Cobertura Ligera, a Media, Aplicador de Silicona, Smushy Matte\n\nENLACE --> https://link.bytelix.com/V20Pb\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "7,95€",
+        "final_price": "3,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/V20Pb",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/V20Pb",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/149069ed2725.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6813
     }
   }
 }
