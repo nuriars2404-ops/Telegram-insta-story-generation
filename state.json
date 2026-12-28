@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334966,
+  "last_update_id": 83334967,
   "canal": {
     "enviadas": [
       238236,
@@ -232,7 +232,8 @@
       239156,
       239157,
       239159,
-      239160
+      239160,
+      239162
     ],
     "pendientes": [],
     "mensajes": {
@@ -455,7 +456,8 @@
       "239156": 281,
       "239157": 282,
       "239159": 283,
-      "239160": 284
+      "239160": 284,
+      "239162": 285
     },
     "urls": [
       {
@@ -549,6 +551,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4Lf59My",
         "t": 1798460893.3677428
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c2RvNiNE",
+        "t": 1798461001.9309285
       }
     ],
     "documentos": {}
@@ -7053,6 +7059,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6782
+    },
+    "239162": {
+      "offer": {
+        "message_id": 239162,
+        "title": "Vivid Torral Juego de Sábanas Franela Vivid Torral Invierno",
+        "discount_percent": 42,
+        "text": "💸 DESCUENTO: 42%\n✅ Precio: 34,29 €\n❌ Antes: 59,00€\n\n🔥 Vivid Torral - Juego de Sábanas Franela Vivid Torral Invierno 200G/m2 100% Algodón Suave Térmicas Calidez 90 - 105 - 135 - 150 - 180 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c2RvNiNE",
+        "original_price": "59,00€",
+        "final_price": "34,29 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c2RvNiNE",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2RvNiNE",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/71c399e837e9.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6784
     }
   }
 }
