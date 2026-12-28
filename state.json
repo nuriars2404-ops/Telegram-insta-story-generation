@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335032,
+  "last_update_id": 83335033,
   "canal": {
     "enviadas": [
       238236,
@@ -257,7 +257,8 @@
       239213,
       239214,
       239215,
-      239216
+      239216,
+      239226
     ],
     "pendientes": [],
     "mensajes": {
@@ -504,7 +505,8 @@
       "239212": 305,
       "239213": 306,
       "239214": 307,
-      "239216": 308
+      "239216": 308,
+      "239226": 309
     },
     "urls": [
       {
@@ -694,6 +696,10 @@
       {
         "url": "https://link.bytelix.com/sg6tB",
         "t": 1798465744.1676502
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4qzErJ2",
+        "t": 1798470906.1234286
       }
     ],
     "documentos": {}
@@ -7998,6 +8004,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6821
+    },
+    "239226": {
+      "offer": {
+        "message_id": 239226,
+        "title": "WOOMAX Spidey y su superequipo pizarra caballete infantil",
+        "discount_percent": 15,
+        "text": "💸 DESCUENTO: 15%\n✅ Precio: 26,66 €\n❌ Antes: 31,45€\n\n🔥 WOOMAX - Spidey y su superequipo pizarra caballete infantil 2 en 1, juguetes para niños, doble cara, blanca y negra, todo en uno, con tizas, borrador, rotulador, regalos para niños y niñas, +4 años\n\nENLACE --> https://s.click.aliexpress.com/e/_c4qzErJ2",
+        "original_price": "31,45€",
+        "final_price": "26,66 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4qzErJ2",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4qzErJ2",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/430880c430f9.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6822
     }
   }
 }
