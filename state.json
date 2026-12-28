@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334972,
+  "last_update_id": 83334973,
   "canal": {
     "enviadas": [
       238236,
@@ -237,7 +237,8 @@
       239163,
       239164,
       239165,
-      239167
+      239167,
+      239168
     ],
     "pendientes": [],
     "mensajes": {
@@ -465,7 +466,8 @@
       "239163": 286,
       "239164": 287,
       "239165": 288,
-      "239167": 289
+      "239167": 289,
+      "239168": 290
     },
     "urls": [
       {
@@ -579,6 +581,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3TzgFNQ",
         "t": 1798461092.9741647
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3zYyygo",
+        "t": 1798461718.951729
       }
     ],
     "documentos": {}
@@ -7208,6 +7214,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6788
+    },
+    "239168": {
+      "offer": {
+        "message_id": 239168,
+        "title": "Vivid Torral Juego de Sábanas Coralina Cuna Osito Luna Vivid",
+        "discount_percent": 44,
+        "text": "💸 DESCUENTO: 44%\n✅ Precio: 16,65 €\n❌ Antes: 29,99€\n\n🔥 Vivid Torral - Juego de Sábanas Coralina Cuna Osito Luna Vivid Torral 3 Piezas Extrasuave Cálido Aterciopelado\n\nENLACE --> https://s.click.aliexpress.com/e/_c3zYyygo",
+        "original_price": "29,99€",
+        "final_price": "16,65 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3zYyygo",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3zYyygo",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/d599591abdda.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6789
     }
   }
 }
