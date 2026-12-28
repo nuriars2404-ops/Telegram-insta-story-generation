@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335034,
+  "last_update_id": 83335036,
   "canal": {
     "enviadas": [
       238236,
@@ -8054,6 +8054,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6823
+    },
+    "239228": {
+      "offer": {
+        "message_id": 239228,
+        "title": "Disney Colcha Bouti Mickey Mouse Modelo 3 Verano Disney 170 x",
+        "discount_percent": 65,
+        "text": "💸 DESCUENTO: 65%\n✅ Precio: 15,67 €\n❌ Antes: 45,00€\n\n🔥 Disney - Colcha Bouti Mickey Mouse Modelo 3 Verano Disney 170 x 250 Cm (Cama 90 - 105 Cm) Rosa, Flores\n\nENLACE --> https://s.click.aliexpress.com/e/_c3xluyha",
+        "original_price": "45,00€",
+        "final_price": "15,67 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3xluyha",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3xluyha",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/c23a4d0371b6.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6825
+    },
+    "239229": {
+      "offer": {
+        "message_id": 239229,
+        "title": "Disney Colcha Bouti Minnie Mouse Modelo 3 Verano Disney 170 x",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 67%\n✅ Precio: 14,69 €\n❌ Antes: 45,00€\n\n🔥 Disney - Colcha Bouti Minnie Mouse Modelo 3 Verano Disney 170 x 250 Cm (Cama 90 - 105 Cm) Rosa, Flores\n\nENLACE --> https://s.click.aliexpress.com/e/_c4DAjJlq",
+        "original_price": "45,00€",
+        "final_price": "14,69 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4DAjJlq",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4DAjJlq",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/560b1332c5f1.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6827
     }
   }
 }
