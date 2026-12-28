@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334873,
+  "last_update_id": 83334877,
   "canal": {
     "enviadas": [
       238236,
@@ -209,7 +209,8 @@
       239054,
       239056,
       239058,
-      239072
+      239072,
+      239075
     ],
     "pendientes": [],
     "mensajes": {
@@ -409,96 +410,17 @@
       "239054": 258,
       "239056": 259,
       "239058": 260,
-      "239072": 261
+      "239072": 261,
+      "239075": 262
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/6TQoe",
-        "t": 1798375401.9645245
-      },
-      {
-        "url": "https://link.bytelix.com/njxi4",
-        "t": 1798376515.0409076
-      },
-      {
-        "url": "https://link.bytelix.com/ruMl5",
-        "t": 1798376691.1419432
-      },
-      {
-        "url": "https://link.bytelix.com/waSSh",
-        "t": 1798377051.1346998
-      },
-      {
-        "url": "https://link.bytelix.com/1L8r7",
-        "t": 1798377480.4440658
-      },
-      {
-        "url": "https://link.amazon/B0jeulJ9Q]",
-        "t": 1798378405.2313986
-      },
-      {
-        "url": "https://link.bytelix.com/677A5",
-        "t": 1798378744.9453635
-      },
-      {
-        "url": "https://link.bytelix.com/0MpuT",
-        "t": 1798378874.7759736
-      },
-      {
-        "url": "https://link.bytelix.com/tiwBf",
-        "t": 1798383704.8074949
-      },
-      {
-        "url": "https://link.bytelix.com/nhZ4a",
-        "t": 1798384935.8463335
-      },
-      {
-        "url": "https://link.bytelix.com/OIV70",
-        "t": 1798385166.8835077
-      },
-      {
-        "url": "https://link.bytelix.com/AVdGb",
-        "t": 1798385362.0450995
-      },
-      {
-        "url": "https://link.bytelix.com/M2jKK",
-        "t": 1798385940.6461904
-      },
-      {
-        "url": "https://link.bytelix.com/c4RI1",
-        "t": 1798386115.1704075
-      },
-      {
-        "url": "https://link.bytelix.com/NjkGc",
-        "t": 1798386396.0274603
-      },
-      {
-        "url": "https://link.bytelix.com/UzPxf",
-        "t": 1798386655.0503588
-      },
-      {
-        "url": "https://link.bytelix.com/NLBcY",
-        "t": 1798386715.98068
-      },
-      {
-        "url": "https://link.bytelix.com/CQYzA",
-        "t": 1798387010.7861233
-      },
-      {
-        "url": "https://link.bytelix.com/kGgHc",
-        "t": 1798388077.5343988
-      },
-      {
-        "url": "https://link.bytelix.com/26ViB",
-        "t": 1798388197.8549173
-      },
-      {
-        "url": "https://link.bytelix.com/yQWvR",
-        "t": 1798388302.5447617
-      },
-      {
         "url": "https://link.bytelix.com/oyQA7",
         "t": 1798408908.9645524
+      },
+      {
+        "url": "https://link.bytelix.com/6HY4R",
+        "t": 1798443106.1879585
       }
     ],
     "documentos": {}
@@ -6028,6 +5950,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6728
+    },
+    "239075": {
+      "offer": {
+        "message_id": 239075,
+        "title": "Adidas Unisex Adulto Initiation Shoes",
+        "discount_percent": 56,
+        "text": "💸 DESCUENTO: 56%\n✅ Precio: 35,00 €\n❌ PRECIO RECOMENDADO:: 80,00€\n\n🔥 adidas Unisex Adulto Initiation Shoes, Grey Three/Grey Five/Grey Two, 43 1/3 EU\n\nENLACE --> https://link.bytelix.com/6HY4R\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "80,00€",
+        "final_price": "35,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/6HY4R",
+        "size": "43 1/3",
+        "affiliate_url": "https://link.bytelix.com/6HY4R",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/4e5573901958.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6729
     }
   }
 }
