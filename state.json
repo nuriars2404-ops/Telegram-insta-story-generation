@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334989,
+  "last_update_id": 83334990,
   "canal": {
     "enviadas": [
       238236,
@@ -244,7 +244,8 @@
       239179,
       239180,
       239181,
-      239182
+      239182,
+      239185
     ],
     "pendientes": [],
     "mensajes": {
@@ -479,7 +480,8 @@
       "239179": 293,
       "239180": 294,
       "239181": 295,
-      "239182": 296
+      "239182": 296,
+      "239185": 297
     },
     "urls": [
       {
@@ -621,6 +623,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3Y5S2l2",
         "t": 1798462446.012316
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3djeKVa",
+        "t": 1798462507.6583896
       }
     ],
     "documentos": {}
@@ -7575,6 +7581,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6806
+    },
+    "239185": {
+      "offer": {
+        "message_id": 239185,
+        "title": "Disney Bata Coralina Spiderman Capucha y Lazo Invierno Suave",
+        "discount_percent": 54,
+        "text": "💸 DESCUENTO: 54%\n✅ Precio: 15,99 €\n❌ Antes: 34,99€\n\n🔥 Disney - Bata Coralina Spiderman Capucha y Lazo Invierno Suave Cómoda Rojo Celeste\n\nENLACE --> https://s.click.aliexpress.com/e/_c3djeKVa",
+        "original_price": "34,99€",
+        "final_price": "15,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3djeKVa",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3djeKVa",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/c483ae2432e6.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6808
     }
   }
 }
