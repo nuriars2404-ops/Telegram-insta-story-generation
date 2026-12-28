@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334907,
+  "last_update_id": 83334909,
   "canal": {
     "enviadas": [
       238236,
@@ -6108,6 +6108,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6736
+    },
+    "239104": {
+      "offer": {
+        "message_id": 239104,
+        "title": "LATTAFA Khamrah Eau de Parfum 100 ml– Perfume Árabe Oriental",
+        "discount_percent": 18,
+        "text": "💸 DESCUENTO: 18%\n✅ Precio: 21,20 €\n❌ Antes: 25,99€\n\n🔥 LATTAFA Khamrah Eau de Parfum 100 ml– Perfume Árabe Oriental Dulce Unisex\n\nENLACE --> https://s.click.aliexpress.com/e/_c3T2ua4Y",
+        "original_price": "25,99€",
+        "final_price": "21,20 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3T2ua4Y",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3T2ua4Y",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/4f8889a08848.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": null
+    },
+    "239105": {
+      "offer": {
+        "message_id": 239105,
+        "title": "Ameerat al arab 100 ml ASDAAF, MADE IN DUBAI",
+        "discount_percent": 19,
+        "text": "💸 DESCUENTO: 19%\n✅ Precio: 18,57 €\n❌ Antes: 22,99€\n\n🔥 Ameerat al arab 100 ml ASDAAF - LATTAFA Princesas de Arabia Perfumes mujer - MADE IN DUBAI - perfumes árabes originales\n\nENLACE --> https://s.click.aliexpress.com/e/_c4URArcG",
+        "original_price": "22,99€",
+        "final_price": "18,57 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4URArcG",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4URArcG",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/111093c47052.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6740
     }
   }
 }
