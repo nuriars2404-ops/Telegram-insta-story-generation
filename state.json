@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335017,
+  "last_update_id": 83335018,
   "canal": {
     "enviadas": [
       238236,
@@ -253,7 +253,8 @@
       239207,
       239208,
       239209,
-      239212
+      239212,
+      239213
     ],
     "pendientes": [],
     "mensajes": {
@@ -497,7 +498,8 @@
       "239207": 302,
       "239208": 303,
       "239209": 304,
-      "239212": 305
+      "239212": 305,
+      "239213": 306
     },
     "urls": [
       {
@@ -675,6 +677,10 @@
       {
         "url": "https://link.bytelix.com/cDE86",
         "t": 1798465383.9745271
+      },
+      {
+        "url": "https://link.bytelix.com/e00ZI",
+        "t": 1798465450.6356914
       }
     ],
     "documentos": {}
@@ -7879,6 +7885,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6817
+    },
+    "239213": {
+      "offer": {
+        "message_id": 239213,
+        "title": "ARTIACH Dinosaurus Choco Blanco",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 ARTIACH Dinosaurus Choco Blanco 264g (6 bolsitas)\n\nENLACE --> https://link.bytelix.com/e00ZI\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6ZtazJnjOcX-y9wMUd2h11yie157rMAAisTaxtMEpFREJcRMNsNXuYBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/e00ZI",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/e00ZI",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6818
     }
   }
 }
