@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334993,
+  "last_update_id": 83334994,
   "canal": {
     "enviadas": [
       238236,
@@ -245,7 +245,8 @@
       239180,
       239181,
       239182,
-      239185
+      239185,
+      239189
     ],
     "pendientes": [],
     "mensajes": {
@@ -481,7 +482,8 @@
       "239180": 294,
       "239181": 295,
       "239182": 296,
-      "239185": 297
+      "239185": 297,
+      "239189": 298
     },
     "urls": [
       {
@@ -627,6 +629,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3djeKVa",
         "t": 1798462507.6583896
+      },
+      {
+        "url": "https://link.bytelix.com/wfXrX",
+        "t": 1798463050.277446
       }
     ],
     "documentos": {}
@@ -7606,6 +7612,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6808
+    },
+    "239189": {
+      "offer": {
+        "message_id": 239189,
+        "title": "7D Afeitadora Cabeza Hombre, Calva en Seco y Húmedo",
+        "discount_percent": 71,
+        "text": "💸 DESCUENTO: 71%\n✅ Precio: 49,99 €\n❌ El precio más bajo de los últimos 30 días: 169,99€\n\n🔥 7D Afeitadora Cabeza Hombre, Máquina Afeitar Cabeza Rotativas Flotantes, Afeitadora para Calva en Seco y Húmedo, 3 Velocidades, Pantalla LED, Autonomía 90mins, Resistente al Agua, IPX7, USB-C, Negro\n\nENLACE --> https://link.bytelix.com/wfXrX\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": "49,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/wfXrX",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/wfXrX",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/849ce21bf814.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6809
     }
   }
 }
