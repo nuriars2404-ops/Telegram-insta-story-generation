@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335073,
+  "last_update_id": 83335074,
   "canal": {
     "enviadas": [
       238236,
@@ -266,7 +266,8 @@
       239240,
       239243,
       239248,
-      239249
+      239249,
+      239251
     ],
     "pendientes": [],
     "mensajes": {
@@ -522,7 +523,8 @@
       "239240": 314,
       "239243": 315,
       "239248": 316,
-      "239249": 317
+      "239249": 317,
+      "239251": 318
     },
     "urls": [
       {
@@ -748,6 +750,10 @@
       {
         "url": "https://link.bytelix.com/OfwaV",
         "t": 1798480339.2304492
+      },
+      {
+        "url": "https://link.bytelix.com/Hw1nE",
+        "t": 1798481839.3019445
       }
     ],
     "documentos": {}
@@ -8377,6 +8383,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6838
+    },
+    "239251": {
+      "offer": {
+        "message_id": 239251,
+        "title": "Pack DORA LA EXPLORADORA, Aventura Acuática Dora y Botas",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 3,90 €\n❌ Precio recomendado: 12,99€\n\n🔥 DORA LA EXPLORADORA - Pack de Aventura Acuática Dora y Botas: 2 Figuras Articuladas + Flotador de Juguete - 6073670 - Juguetes Niña 3 años + - Regalo Niña 3 años + - Juegos Infantiles\n\nENLACE --> https://link.bytelix.com/Hw1nE\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "12,99€",
+        "final_price": "3,90 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Hw1nE",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Hw1nE",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/4288dbf1f9bb.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6839
     }
   }
 }
