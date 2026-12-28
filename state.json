@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335091,
+  "last_update_id": 83335092,
   "canal": {
     "enviadas": [
       238236,
@@ -273,7 +273,8 @@
       239257,
       239258,
       239265,
-      239268
+      239268,
+      239269
     ],
     "pendientes": [],
     "mensajes": {
@@ -535,7 +536,8 @@
       "239256": 320,
       "239257": 321,
       "239258": 322,
-      "239265": 323
+      "239265": 323,
+      "239269": 324
     },
     "urls": [
       {
@@ -781,6 +783,10 @@
       {
         "url": "https://link.amazon/B027i8brP",
         "t": 1798495680.8366406
+      },
+      {
+        "url": "https://link.bytelix.com/ugSdg",
+        "t": 1798496182.6203973
       }
     ],
     "documentos": {}
@@ -8585,6 +8591,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6845
+    },
+    "239269": {
+      "offer": {
+        "message_id": 239269,
+        "title": "Tiro al Plato Nerf",
+        "discount_percent": 58,
+        "text": "💸 DESCUENTO: 58%\n✅ Precio: 24,99 €\n❌ Precio recomendado: 59,99€\n\n🔥 Tiro al Plato Nerf\n\nENLACE --> https://link.bytelix.com/ugSdg\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "59,99€",
+        "final_price": "24,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ugSdg",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/ugSdg",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/0337f9672f40.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6846
     }
   }
 }
