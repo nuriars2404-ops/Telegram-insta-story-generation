@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334950,
+  "last_update_id": 83334952,
   "canal": {
     "enviadas": [
       238236,
@@ -222,7 +222,9 @@
       239130,
       239143,
       239144,
-      239145
+      239145,
+      239146,
+      239147
     ],
     "pendientes": [],
     "mensajes": {
@@ -435,7 +437,9 @@
       "239130": 271,
       "239143": 272,
       "239144": 273,
-      "239145": 274
+      "239145": 274,
+      "239146": 275,
+      "239147": 276
     },
     "urls": [
       {
@@ -489,6 +493,14 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3lrU1cG",
         "t": 1798460015.8639388
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4DS7Juk",
+        "t": 1798460041.9712617
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c38ibbtO",
+        "t": 1798460048.4105442
       }
     ],
     "documentos": {}
@@ -6668,6 +6680,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6767
+    },
+    "239146": {
+      "offer": {
+        "message_id": 239146,
+        "title": "Disney Bata Coralina Minnie Mouse Capucha y Lazo Invierno",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 17,63 €\n❌ Antes: 34,99€\n\n🔥 Disney - Bata Coralina Minnie Mouse Capucha y Lazo Invierno Suave Cómoda Rosa Orejas 3D\n\nENLACE --> https://s.click.aliexpress.com/e/_c4DS7Juk",
+        "original_price": "34,99€",
+        "final_price": "17,63 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4DS7Juk",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4DS7Juk",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/596818d283c8.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6768
+    },
+    "239147": {
+      "offer": {
+        "message_id": 239147,
+        "title": "Disney Juego De Sábanas Coralina Invierno Stitch Rosa Modelo",
+        "discount_percent": 59,
+        "text": "💸 DESCUENTO: 59%\n✅ Precio: 24,49 €\n❌ Antes: 59,99€\n\n🔥 Disney - Juego De Sábanas Coralina Invierno Stitch Rosa Modelo 2 Infantil Tacto suave Aterciopelado (90 - 105 cm)\n\nENLACE --> https://s.click.aliexpress.com/e/_c38ibbtO",
+        "original_price": "59,99€",
+        "final_price": "24,49 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c38ibbtO",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c38ibbtO",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/c80aa376afd5.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6769
     }
   }
 }
