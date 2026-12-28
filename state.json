@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335000,
+  "last_update_id": 83335003,
   "canal": {
     "enviadas": [
       238236,
@@ -247,7 +247,8 @@
       239182,
       239185,
       239189,
-      239195
+      239195,
+      239196
     ],
     "pendientes": [],
     "mensajes": {
@@ -485,7 +486,8 @@
       "239182": 296,
       "239185": 297,
       "239189": 298,
-      "239195": 299
+      "239195": 299,
+      "239196": 300
     },
     "urls": [
       {
@@ -639,6 +641,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3qIlkE8",
         "t": 1798463680.9562728
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3lu9otw",
+        "t": 1798463750.812223
       }
     ],
     "documentos": {}
@@ -7693,6 +7699,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6812
+    },
+    "239196": {
+      "offer": {
+        "message_id": 239196,
+        "title": "Real Madrid CF",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 24,39 €\n❌ Antes: 49,90€\n\n🔥 Real Madrid CF - Cortina Estampada Azul Real Madrid CF Oficial 150 x 260 cm unidad 8 ojales Con estampación escudos Real Madrid (Unidad)\n\nENLACE --> https://s.click.aliexpress.com/e/_c3lu9otw",
+        "original_price": "49,90€",
+        "final_price": "24,39 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3lu9otw",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3lu9otw",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/de7c35d9907a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": null
     }
   }
 }
