@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334955,
+  "last_update_id": 83334956,
   "canal": {
     "enviadas": [
       238236,
@@ -6792,6 +6792,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6771
+    },
+    "239151": {
+      "offer": {
+        "message_id": 239151,
+        "title": "Disney Juego De Sábanas Coralina Invierno Mickey Mouse Modelo",
+        "discount_percent": 61,
+        "text": "💸 DESCUENTO: 61%\n✅ Precio: 23,20 €\n❌ Antes: 59,99€\n\n🔥 Disney - Juego De Sábanas Coralina Invierno Mickey Mouse Modelo 2 Infantil Tacto suave Aterciopelado (90 - 105 cm)\n\nENLACE --> https://s.click.aliexpress.com/e/_c4WYtsWG",
+        "original_price": "59,99€",
+        "final_price": "23,20 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4WYtsWG",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4WYtsWG",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/71c9ab4d22de.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6772
     }
   }
 }
