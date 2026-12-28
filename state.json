@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334970,
+  "last_update_id": 83334972,
   "canal": {
     "enviadas": [
       238236,
@@ -236,7 +236,8 @@
       239162,
       239163,
       239164,
-      239165
+      239165,
+      239167
     ],
     "pendientes": [],
     "mensajes": {
@@ -463,7 +464,8 @@
       "239162": 285,
       "239163": 286,
       "239164": 287,
-      "239165": 288
+      "239165": 288,
+      "239167": 289
     },
     "urls": [
       {
@@ -573,6 +575,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c45JsFzO",
         "t": 1798461067.4408731
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3TzgFNQ",
+        "t": 1798461092.9741647
       }
     ],
     "documentos": {}
@@ -7177,6 +7183,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6787
+    },
+    "239167": {
+      "offer": {
+        "message_id": 239167,
+        "title": "Disney Edredón Nórdico Stitch Rosa Borrego y Sedalina",
+        "discount_percent": 54,
+        "text": "💸 DESCUENTO: 54%\n✅ Precio: 36,99 €\n❌ Antes: 79,99€\n\n🔥 Disney - Edredón Nórdico Stitch Rosa Borrego y Sedalina Aterciopelada 160 x 250 cm (90 - 105 cm) Tacto Suave Cálido - Modelo 2\n\nENLACE --> https://s.click.aliexpress.com/e/_c3TzgFNQ",
+        "original_price": "79,99€",
+        "final_price": "36,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3TzgFNQ",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3TzgFNQ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/2719d7bc189b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6788
     }
   }
 }
