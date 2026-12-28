@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335079,
+  "last_update_id": 83335080,
   "canal": {
     "enviadas": [
       238236,
@@ -269,7 +269,8 @@
       239249,
       239251,
       239253,
-      239256
+      239256,
+      239257
     ],
     "pendientes": [],
     "mensajes": {
@@ -528,7 +529,8 @@
       "239249": 317,
       "239251": 318,
       "239253": 319,
-      "239256": 320
+      "239256": 320,
+      "239257": 321
     },
     "urls": [
       {
@@ -762,6 +764,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3nQp62G",
         "t": 1798486770.9964638
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4mIXBeu",
+        "t": 1798486803.0080814
       }
     ],
     "documentos": {}
@@ -8466,6 +8472,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6841
+    },
+    "239257": {
+      "offer": {
+        "message_id": 239257,
+        "title": "Mesa Plegable Resina Reforzada Nyana Home, Camping",
+        "discount_percent": 31,
+        "text": "💸 DESCUENTO: 31%\n✅ Precio: 27,62 €\n❌ Antes: 39,90€\n\n🔥 Mesa Plegable Resina Reforzada Nyana Home 180x74x74cm | Camping, Jardín y Eventos | Acero y Pies Antideslizantes | Carga Hasta 150kg | 2-8 Personas\n\nENLACE --> https://s.click.aliexpress.com/e/_c4mIXBeu",
+        "original_price": "39,90€",
+        "final_price": "27,62 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4mIXBeu",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4mIXBeu",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/9bfd0093245c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6842
     }
   }
 }
