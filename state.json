@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334969,
+  "last_update_id": 83334970,
   "canal": {
     "enviadas": [
       238236,
@@ -235,7 +235,8 @@
       239160,
       239162,
       239163,
-      239164
+      239164,
+      239165
     ],
     "pendientes": [],
     "mensajes": {
@@ -461,7 +462,8 @@
       "239160": 284,
       "239162": 285,
       "239163": 286,
-      "239164": 287
+      "239164": 287,
+      "239165": 288
     },
     "urls": [
       {
@@ -567,6 +569,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4FQFDyk",
         "t": 1798461041.7538297
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c45JsFzO",
+        "t": 1798461067.4408731
       }
     ],
     "documentos": {}
@@ -7146,6 +7152,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6786
+    },
+    "239165": {
+      "offer": {
+        "message_id": 239165,
+        "title": "Vivid Torral Edredón Borrego Estampado Seattle Invierno Alta",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 24,49 €\n❌ Antes: 55,00€\n\n🔥 Vivid Torral - Edredón Borrego Estampado Seattle Invierno Alta Calidad Efecto Térmico Tacto Pluma Suave y Cálido 90 - 105 - 135 - 150 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c45JsFzO",
+        "original_price": "55,00€",
+        "final_price": "24,49 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c45JsFzO",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c45JsFzO",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/77e910d62117.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6787
     }
   }
 }
