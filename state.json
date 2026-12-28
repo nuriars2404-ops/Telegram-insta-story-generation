@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334988,
+  "last_update_id": 83334989,
   "canal": {
     "enviadas": [
       238236,
@@ -7550,6 +7550,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6805
+    },
+    "239184": {
+      "offer": {
+        "message_id": 239184,
+        "title": "Disney Bata Coralina Iron Man Capucha y Lazo Invierno Suave",
+        "discount_percent": 58,
+        "text": "💸 DESCUENTO: 58%\n✅ Precio: 14,60 €\n❌ Antes: 34,99€\n\n🔥 Disney - Bata Coralina Iron Man Capucha y Lazo Invierno Suave Cómoda Roja Dorada\n\nENLACE --> https://s.click.aliexpress.com/e/_c4USf9SY",
+        "original_price": "34,99€",
+        "final_price": "14,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4USf9SY",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4USf9SY",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/56dd063853d8.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6806
     }
   }
 }
