@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334918,
+  "last_update_id": 83334919,
   "canal": {
     "enviadas": [
       238236,
@@ -215,7 +215,8 @@
       239084,
       239107,
       239112,
-      239114
+      239114,
+      239115
     ],
     "pendientes": [],
     "mensajes": {
@@ -421,7 +422,8 @@
       "239084": 264,
       "239107": 265,
       "239112": 266,
-      "239114": 267
+      "239114": 267,
+      "239115": 268
     },
     "urls": [
       {
@@ -447,6 +449,10 @@
       {
         "url": "https://link.bytelix.com/A9DmD",
         "t": 1798458440.6547377
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3mn8q9K",
+        "t": 1798458558.4027667
       }
     ],
     "documentos": {}
@@ -6301,6 +6307,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6748
+    },
+    "239115": {
+      "offer": {
+        "message_id": 239115,
+        "title": "Manta invernal de borrego con acabado premium",
+        "discount_percent": 18,
+        "text": "💸 DESCUENTO: 18%\n✅ Precio: 15,60 €\n❌ Antes: 18,99€\n\n🔥 Manta invernal de borrego con acabado premium, doble capa para máximo calor, perfecta como regalo o para uso diario en casa\n\nENLACE --> https://s.click.aliexpress.com/e/_c3mn8q9K",
+        "original_price": "18,99€",
+        "final_price": "15,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3mn8q9K",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3mn8q9K",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/33774ac9b12f.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6749
     }
   }
 }
