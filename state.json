@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335094,
+  "last_update_id": 83335095,
   "canal": {
     "enviadas": [
       238236,
@@ -275,7 +275,8 @@
       239265,
       239268,
       239269,
-      239271
+      239271,
+      239272
     ],
     "pendientes": [],
     "mensajes": {
@@ -539,7 +540,8 @@
       "239258": 322,
       "239265": 323,
       "239269": 324,
-      "239271": 325
+      "239271": 325,
+      "239272": 326
     },
     "urls": [
       {
@@ -793,6 +795,10 @@
       {
         "url": "https://link.bytelix.com/sfHJT",
         "t": 1798496563.3954499
+      },
+      {
+        "url": "https://link.bytelix.com/z1jHT",
+        "t": 1798497121.8842635
       }
     ],
     "documentos": {}
@@ -8647,6 +8653,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6847
+    },
+    "239272": {
+      "offer": {
+        "message_id": 239272,
+        "title": "Donerton 2027 Auriculares Inalambricos Bluetooth 5.4 HiFi",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 26,99 €\n❌ PRECIO RECOMENDADO:: 89,99€\n\n🔥 Donerton 2027 Auriculares Inalambricos Bluetooth 5.4 HiFi Estéreo, 48H Auriculares inalámbricos con ENC Cancelacion Ruido, Pantalla LED/Carga Rápida Tipo-C/IP7 Impermeable/para iOS/Android, Azul\n\nENLACE --> https://link.bytelix.com/z1jHT\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "89,99€",
+        "final_price": "26,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/z1jHT",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/z1jHT",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/e7d9dc745f5f.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6848
     }
   }
 }
