@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334965,
+  "last_update_id": 83334966,
   "canal": {
     "enviadas": [
       238236,
@@ -7028,6 +7028,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6781
+    },
+    "239161": {
+      "offer": {
+        "message_id": 239161,
+        "title": "Vivid Torral Edredón Reversible Button Beige y Blanco",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 67%\n✅ Precio: 29,39 €\n❌ Antes: 89,00€\n\n🔥 Vivid Torral - Edredón Reversible Button Beige y Blanco Ultrasuave Premium Vivid Torral (Cama 90 - 105 - 135 - 150 cm) 4 colores (no incluye fundas de cojines)\n\nENLACE --> https://s.click.aliexpress.com/e/_c3C10fDW",
+        "original_price": "89,00€",
+        "final_price": "29,39 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3C10fDW",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3C10fDW",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/b1477c82f586.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6782
     }
   }
 }
