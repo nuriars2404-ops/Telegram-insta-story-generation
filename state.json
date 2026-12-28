@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335012,
+  "last_update_id": 83335013,
   "canal": {
     "enviadas": [
       238236,
@@ -250,7 +250,8 @@
       239195,
       239196,
       239199,
-      239207
+      239207,
+      239208
     ],
     "pendientes": [],
     "mensajes": {
@@ -491,7 +492,8 @@
       "239195": 299,
       "239196": 300,
       "239199": 301,
-      "239207": 302
+      "239207": 302,
+      "239208": 303
     },
     "urls": [
       {
@@ -657,6 +659,10 @@
       {
         "url": "https://link.bytelix.com/UyJMM",
         "t": 1798464765.9056177
+      },
+      {
+        "url": "https://link.bytelix.com/qkQSa",
+        "t": 1798465005.9798138
       }
     ],
     "documentos": {}
@@ -7786,6 +7792,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6814
+    },
+    "239208": {
+      "offer": {
+        "message_id": 239208,
+        "title": "L'Oréal Paris Elvive Bond Repair Pre-Champú Tensor de Keratina",
+        "discount_percent": 50,
+        "text": "2° unidad al 50% ‼\nSELECCIONA dos productos de la promo y ahorra 50% en uno de los productos.\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n🔥 L'Oréal Paris Elvive Bond Repair Pre-Champú Tensor de Keratina, 200ml | Para Pelo Dañado, Fortalece Los Enlaces Dañados, Revierte el Daño Capilar, 3x menos rotura, Rutina Reparadora\n\nENLACE --> https://link.bytelix.com/qkQSa\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6ZoazJl1Zi6Z0QLIdsr7TOnjlrcxsoAAiUTaxtMEpFRRi57pIVzKD0BAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/qkQSa",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/qkQSa",
+        "is_second_unit": true,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6815
     }
   }
 }
