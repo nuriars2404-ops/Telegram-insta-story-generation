@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334917,
+  "last_update_id": 83334918,
   "canal": {
     "enviadas": [
       238236,
@@ -214,7 +214,8 @@
       239080,
       239084,
       239107,
-      239112
+      239112,
+      239114
     ],
     "pendientes": [],
     "mensajes": {
@@ -419,7 +420,8 @@
       "239080": 263,
       "239084": 264,
       "239107": 265,
-      "239112": 266
+      "239112": 266,
+      "239114": 267
     },
     "urls": [
       {
@@ -441,6 +443,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c44a3LtW",
         "t": 1798458337.8041847
+      },
+      {
+        "url": "https://link.bytelix.com/A9DmD",
+        "t": 1798458440.6547377
       }
     ],
     "documentos": {}
@@ -6270,6 +6276,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6747
+    },
+    "239114": {
+      "offer": {
+        "message_id": 239114,
+        "title": "Altavoz Amazon Echo Dot, Antracita, inteligente Bluetooth",
+        "discount_percent": 62,
+        "text": "💸 DESCUENTO: 62%\n✅ Precio: 34,63 €\n❌ Precio recomendado: 89,99€\n\n🔥 Amazon Echo Dot (5.ª gen.), Antracita | Altavoz inteligente Bluetooth, Wifi, Con sonido más potente y de mayor amplitud, Con acceso anticipado a Alexa+\n\nENLACE --> https://link.bytelix.com/A9DmD\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "89,99€",
+        "final_price": "34,63 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/A9DmD",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/A9DmD",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/623140a74f67.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6748
     }
   }
 }
