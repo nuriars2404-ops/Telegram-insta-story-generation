@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335080,
+  "last_update_id": 83335081,
   "canal": {
     "enviadas": [
       238236,
@@ -270,7 +270,8 @@
       239251,
       239253,
       239256,
-      239257
+      239257,
+      239258
     ],
     "pendientes": [],
     "mensajes": {
@@ -530,7 +531,8 @@
       "239251": 318,
       "239253": 319,
       "239256": 320,
-      "239257": 321
+      "239257": 321,
+      "239258": 322
     },
     "urls": [
       {
@@ -768,6 +770,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4mIXBeu",
         "t": 1798486803.0080814
+      },
+      {
+        "url": "https://link.bytelix.com/kKDAE",
+        "t": 1798487005.864856
       }
     ],
     "documentos": {}
@@ -8497,6 +8503,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6842
+    },
+    "239258": {
+      "offer": {
+        "message_id": 239258,
+        "title": "Barbie en Cascanueces Daisy Bailarina Muñeca, vestido rosa",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 12,59 €\n❌ Precio recomendado: 26,99€\n\n🔥 Barbie en Cascanueces Daisy Bailarina Muñeca | Con vestido rosa, sombrero, tobillos articulados y bastón de caramelo, JLW52\n\nENLACE --> https://link.bytelix.com/kKDAE\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "26,99€",
+        "final_price": "12,59 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/kKDAE",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/kKDAE",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/71046377097a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6843
     }
   }
 }
