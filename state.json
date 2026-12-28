@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335075,
+  "last_update_id": 83335076,
   "canal": {
     "enviadas": [
       238236,
@@ -267,7 +267,8 @@
       239243,
       239248,
       239249,
-      239251
+      239251,
+      239253
     ],
     "pendientes": [],
     "mensajes": {
@@ -524,7 +525,8 @@
       "239243": 315,
       "239248": 316,
       "239249": 317,
-      "239251": 318
+      "239251": 318,
+      "239253": 319
     },
     "urls": [
       {
@@ -754,6 +756,10 @@
       {
         "url": "https://link.bytelix.com/Hw1nE",
         "t": 1798481839.3019445
+      },
+      {
+        "url": "https://link.bytelix.com/d14J6",
+        "t": 1798483764.556358
       }
     ],
     "documentos": {}
@@ -8408,6 +8414,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6839
+    },
+    "239253": {
+      "offer": {
+        "message_id": 239253,
+        "title": "Juguete Circuito de Tren Eléctrico Infantil 51 Piezas",
+        "discount_percent": 75,
+        "text": "💸 DESCUENTO: 75%\n✅ Precio: 9,99 €\n❌ Precio recomendado: 39,99€\n\n🔥 Circuito de Tren Eléctrico Infantil 51 Piezas, Pista 3D Dinosaurio | Antigravedad 360° con Túnel Volcán, Tren Recargable USB, Juguete Construcción Stem DIY, Regalo Niños Niñas\n\nENLACE --> https://link.bytelix.com/d14J6\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,99€",
+        "final_price": "9,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/d14J6",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/d14J6",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/92cd8f33729a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6840
     }
   }
 }
