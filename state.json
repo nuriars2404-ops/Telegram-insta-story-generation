@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83334900,
+  "last_update_id": 83334902,
   "canal": {
     "enviadas": [
       238236,
@@ -6033,6 +6033,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6731
+    },
+    "239098": {
+      "offer": {
+        "message_id": 239098,
+        "title": "Robot aspirador limpiacristales eléctrico ES con control",
+        "discount_percent": 64,
+        "text": "💸 DESCUENTO: 64%\n✅ Precio: 21,59 €\n❌ Antes: 59,63€\n\n🔥 Robot aspirador limpiacristales eléctrico ES con control remoto para ventanas\n\nENLACE --> https://s.click.aliexpress.com/e/_c43b96QG",
+        "original_price": "59,63€",
+        "final_price": "21,59 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c43b96QG",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c43b96QG",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/28/fac1456604a3.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6732
     }
   }
 }
