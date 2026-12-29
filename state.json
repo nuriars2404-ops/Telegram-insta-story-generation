@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335137,
+  "last_update_id": 83335138,
   "canal": {
     "enviadas": [
       238236,
@@ -8579,6 +8579,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6854
+    },
+    "239306": {
+      "offer": {
+        "message_id": 239306,
+        "title": "RAMYPOKET Cinta de Correr Plegable Para Oficina",
+        "discount_percent": 15,
+        "text": "✅ Precio: 96,96 €\n\n🔥 RAMYPOKET Cinta de Correr Plegable Para Oficina con Inclinacion 15%, 1-10KM/H,3.0HP, Control Mediante Aplicacion y Pantalla LED de Tres ventanas, 150KG.Caminadora Electrica Para Casa, Apto Para Personas de 170 cm\n\nENLACE --> https://s.click.aliexpress.com/e/_c3Eft9ji",
+        "original_price": null,
+        "final_price": "96,96 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3Eft9ji",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3Eft9ji",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/c4da4f773907.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6855
     }
   }
 }
