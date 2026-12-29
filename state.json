@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335205,
+  "last_update_id": 83335206,
   "canal": {
     "enviadas": [
       238236,
@@ -291,7 +291,8 @@
       239356,
       239362,
       239365,
-      239368
+      239368,
+      239370
     ],
     "pendientes": [],
     "mensajes": {
@@ -570,7 +571,8 @@
       "239353": 337,
       "239356": 338,
       "239365": 339,
-      "239368": 340
+      "239368": 340,
+      "239370": 341
     },
     "urls": [
       {
@@ -632,6 +634,10 @@
       {
         "url": "https://link.bytelix.com/sg6tB",
         "t": 1798564915.4056454
+      },
+      {
+        "url": "https://link.bytelix.com/mjwsx",
+        "t": 1798567303.6200821
       }
     ],
     "documentos": {}
@@ -8961,6 +8967,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6868
+    },
+    "239370": {
+      "offer": {
+        "message_id": 239370,
+        "title": "Zapatillas Skechers Go Walk Joy Regular, Mujer, Grey Charcoal",
+        "discount_percent": 62,
+        "text": "💸 DESCUENTO: 62%\n✅ Precio: 23,04 €\n❌ PRECIO RECOMENDADO:: 59,95€\n\n🔥 Skechers Go Walk Joy Regular, Zapatillas, Mujer, Grey Charcoal, 36\n\nENLACE --> https://link.bytelix.com/mjwsx\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "59,95€",
+        "final_price": "23,04 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/mjwsx",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/mjwsx",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/254c1e624656.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6869
     }
   }
 }
