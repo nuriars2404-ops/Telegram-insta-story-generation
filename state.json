@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335157,
+  "last_update_id": 83335158,
   "canal": {
     "enviadas": [
       238236,
@@ -282,7 +282,8 @@
       239299,
       239305,
       239312,
-      239317
+      239317,
+      239325
     ],
     "pendientes": [],
     "mensajes": {
@@ -553,7 +554,8 @@
       "239299": 329,
       "239305": 330,
       "239312": 331,
-      "239317": 332
+      "239317": 332,
+      "239325": 333
     },
     "urls": [
       {
@@ -579,6 +581,10 @@
       {
         "url": "https://link.bytelix.com/yH4ut",
         "t": 1798547926.6371162
+      },
+      {
+        "url": "https://link.bytelix.com/tTin6",
+        "t": 1798549522.7001145
       }
     ],
     "documentos": {}
@@ -8683,6 +8689,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6859
+    },
+    "239325": {
+      "offer": {
+        "message_id": 239325,
+        "title": "Robot iRobot Roomba 115 Combo con Base AutoEmpty",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 169,00 €\n❌ Precio recomendado: 349,00€\n\n🔥 iRobot Roomba 115 Combo con Base AutoEmpty, Robot 2en1, Potencia de succión 15000 Pascales, Cepillo Lateral Flexible, Mopa de fregado extendida, 90 días autonomía, Navegación Clearview LiDAR, Blanco\n\nENLACE --> https://link.bytelix.com/tTin6\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "349,00€",
+        "final_price": "169,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/tTin6",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/tTin6",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/5805f921b5d7.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6861
     }
   }
 }
