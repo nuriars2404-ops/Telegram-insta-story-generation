@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335136,
+  "last_update_id": 83335137,
   "canal": {
     "enviadas": [
       238236,
@@ -279,7 +279,8 @@
       239272,
       239273,
       239275,
-      239299
+      239299,
+      239305
     ],
     "pendientes": [],
     "mensajes": {
@@ -547,17 +548,10 @@
       "239272": 326,
       "239273": 327,
       "239275": 328,
-      "239299": 329
+      "239299": 329,
+      "239305": 330
     },
     "urls": [
-      {
-        "url": "https://link.amazon/B027i8brP",
-        "t": 1798495680.8366406
-      },
-      {
-        "url": "https://link.bytelix.com/ugSdg",
-        "t": 1798496182.6203973
-      },
       {
         "url": "https://link.bytelix.com/sfHJT",
         "t": 1798496563.3954499
@@ -577,6 +571,10 @@
       {
         "url": "https://link.bytelix.com/El8M2",
         "t": 1798538500.272131
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3BPZfSY",
+        "t": 1798539408.614224
       }
     ],
     "documentos": {}
@@ -8556,6 +8554,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6852
+    },
+    "239305": {
+      "offer": {
+        "message_id": 239305,
+        "title": "Nivel de entrada de impresora 3D EasyThreed compatible",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 69,39 €\n❌ Antes: 144,56€\n\n🔥 Nivel de entrada de impresora 3D EasyThreed compatible con filamento PLA TPU de 1,75 mm incluye adaptador de corriente.\n\nENLACE --> https://s.click.aliexpress.com/e/_c3BPZfSY",
+        "original_price": "144,56€",
+        "final_price": "69,39 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3BPZfSY",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3BPZfSY",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/c2a955d28f9c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6854
     }
   }
 }
