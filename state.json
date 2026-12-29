@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335210,
+  "last_update_id": 83335213,
   "canal": {
     "enviadas": [
       238236,
@@ -292,7 +292,8 @@
       239362,
       239365,
       239368,
-      239370
+      239370,
+      239374
     ],
     "pendientes": [],
     "mensajes": {
@@ -572,17 +573,10 @@
       "239356": 338,
       "239365": 339,
       "239368": 340,
-      "239370": 341
+      "239370": 341,
+      "239374": 342
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/jksZq",
-        "t": 1798527703.0370584
-      },
-      {
-        "url": "https://link.bytelix.com/PfkxH",
-        "t": 1798530151.160509
-      },
       {
         "url": "https://link.bytelix.com/El8M2",
         "t": 1798538500.272131
@@ -638,6 +632,10 @@
       {
         "url": "https://link.bytelix.com/mjwsx",
         "t": 1798567303.6200821
+      },
+      {
+        "url": "https://link.bytelix.com/FhJCm",
+        "t": 1798574510.5321898
       }
     ],
     "documentos": {}
@@ -8992,6 +8990,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6869
+    },
+    "239374": {
+      "offer": {
+        "message_id": 239374,
+        "title": "Lacoste SWEATSHIRT MARINE S",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 65,00 €\n❌ PRECIO RECOMENDADO:: 130,00€\n\n🔥 Lacoste SWEATSHIRT SH9801-00-166 MARINE S\n\nENLACE --> https://link.bytelix.com/FhJCm\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "130,00€",
+        "final_price": "65,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/FhJCm",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/FhJCm",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/a1305db30e47.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6870
     }
   }
 }
