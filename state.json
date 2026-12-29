@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335189,
+  "last_update_id": 83335190,
   "canal": {
     "enviadas": [
       238236,
@@ -287,7 +287,8 @@
       239328,
       239333,
       239344,
-      239353
+      239353,
+      239356
     ],
     "pendientes": [],
     "mensajes": {
@@ -563,7 +564,8 @@
       "239328": 334,
       "239333": 335,
       "239344": 336,
-      "239353": 337
+      "239353": 337,
+      "239356": 338
     },
     "urls": [
       {
@@ -609,6 +611,10 @@
       {
         "url": "https://link.bytelix.com/xrk06",
         "t": 1798553541.1578655
+      },
+      {
+        "url": "https://link.bytelix.com/efs17",
+        "t": 1798553716.2077236
       }
     ],
     "documentos": {}
@@ -8838,6 +8844,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": null
+    },
+    "239356": {
+      "offer": {
+        "message_id": 239356,
+        "title": "PUMA teamGOAL 23 Teambag S Bolsa Deporte, Unisex-Adult, Black",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 19,46 €\n❌ Precio recomendado: 39,95€\n\n🔥 PUMA teamGOAL 23 Teambag S Bolsa Deporte, Unisex-Adult, Black, 24 x 23 x 46 cm\n\nENLACE --> https://link.bytelix.com/efs17\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "39,95€",
+        "final_price": "19,46 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/efs17",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/efs17",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/a865db3bbff1.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6865
     }
   }
 }
