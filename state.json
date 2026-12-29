@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335098,
+  "last_update_id": 83335099,
   "canal": {
     "enviadas": [
       238236,
@@ -277,7 +277,8 @@
       239269,
       239271,
       239272,
-      239273
+      239273,
+      239275
     ],
     "pendientes": [],
     "mensajes": {
@@ -543,17 +544,10 @@
       "239269": 324,
       "239271": 325,
       "239272": 326,
-      "239273": 327
+      "239273": 327,
+      "239275": 328
     },
     "urls": [
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3nQp62G",
-        "t": 1798486770.9964638
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c4mIXBeu",
-        "t": 1798486803.0080814
-      },
       {
         "url": "https://link.bytelix.com/kKDAE",
         "t": 1798487005.864856
@@ -581,6 +575,10 @@
       {
         "url": "https://link.bytelix.com/jksZq",
         "t": 1798527703.0370584
+      },
+      {
+        "url": "https://link.bytelix.com/PfkxH",
+        "t": 1798530151.160509
       }
     ],
     "documentos": {}
@@ -8485,6 +8483,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6849
+    },
+    "239275": {
+      "offer": {
+        "message_id": 239275,
+        "title": "Reloj Inteligente Hombre Mujer",
+        "discount_percent": 77,
+        "text": "💸 DESCUENTO: 43% + CODIGO\n✅ Precio: 20,99 €\n❌ Precio recomendado: 89,99€\n🍀 Código: F77U85BJ\n\n🔥 Reloj Inteligente Hombre Mujer, 1.85\" Smartwatch Mujer para iPhone/Samsung/Android,Relojes con Whatsapp Notificaciones,110+ Modos Deportivos Smart Watch con SpO2/Pulsómetro/Monitor de Sueño\n\nENLACE --> https://link.bytelix.com/PfkxH\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "89,99€",
+        "final_price": "20,99 €",
+        "photo_file_id": null,
+        "coupon_code": "F77U85BJ",
+        "source_url": "https://link.bytelix.com/PfkxH",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/PfkxH",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/120918a46815.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6850
     }
   }
 }
