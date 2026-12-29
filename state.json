@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335149,
+  "last_update_id": 83335150,
   "canal": {
     "enviadas": [
       238236,
@@ -281,7 +281,8 @@
       239275,
       239299,
       239305,
-      239312
+      239312,
+      239317
     ],
     "pendientes": [],
     "mensajes": {
@@ -551,13 +552,10 @@
       "239275": 328,
       "239299": 329,
       "239305": 330,
-      "239312": 331
+      "239312": 331,
+      "239317": 332
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/z1jHT",
-        "t": 1798497121.8842635
-      },
       {
         "url": "https://link.bytelix.com/jksZq",
         "t": 1798527703.0370584
@@ -577,6 +575,10 @@
       {
         "url": "https://link.bytelix.com/2Acap",
         "t": 1798540300.4051127
+      },
+      {
+        "url": "https://link.bytelix.com/yH4ut",
+        "t": 1798547926.6371162
       }
     ],
     "documentos": {}
@@ -8631,6 +8633,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6857
+    },
+    "239317": {
+      "offer": {
+        "message_id": 239317,
+        "title": "Suonie Plata Amor Corazón 26 Letra Inicial Alfabeto A-Z",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 5,92 €\n❌ Precio recomendado: 11,99€\n\n🔥 Suonie Plata Amor Corazón 26 Letra Inicial Alfabeto A-Z Pulsera Joyería Regalo Ajustable Para Hija Hijo Hermanas Amigos Madre Colega Amante Cumpleaños Navidad (A)\n\nENLACE --> https://link.bytelix.com/yH4ut\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "11,99€",
+        "final_price": "5,92 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/yH4ut",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/yH4ut",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/4f1e9f7e1662.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6858
     }
   }
 }
