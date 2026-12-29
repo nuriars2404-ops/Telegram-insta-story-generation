@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335195,
+  "last_update_id": 83335196,
   "canal": {
     "enviadas": [
       238236,
@@ -288,7 +288,8 @@
       239333,
       239344,
       239353,
-      239356
+      239356,
+      239362
     ],
     "pendientes": [],
     "mensajes": {
@@ -615,6 +616,10 @@
       {
         "url": "https://link.bytelix.com/efs17",
         "t": 1798553716.2077236
+      },
+      {
+        "url": "https://link.bytelix.com/mh2RB",
+        "t": 1798554823.407243
       }
     ],
     "documentos": {}
@@ -8869,6 +8874,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6865
+    },
+    "239362": {
+      "offer": {
+        "message_id": 239362,
+        "title": "HOMCOM Árbol de Navidad con 1036 Ramas 48 Adornos Decorativos",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 48% + CUPÓN\n✅ Precio: 16,48 €\n❌ Precio recomendado: 36,99€\n\n🔥 HOMCOM Árbol de Navidad 210cm con 1036 Ramas 48 Adornos Decorativos Verde | Artificial Pino, Soporte Metálico, Árbol Realista, para Decoración Casa/Oficina/Fiesta\n\nENLACE --> https://link.bytelix.com/mh2RB\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "36,99€",
+        "final_price": "16,48 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/mh2RB",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/mh2RB",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/efd26b29c998.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6866
     }
   }
 }
