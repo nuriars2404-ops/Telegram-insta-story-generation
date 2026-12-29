@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335128,
+  "last_update_id": 83335131,
   "canal": {
     "enviadas": [
       238236,
@@ -278,7 +278,8 @@
       239271,
       239272,
       239273,
-      239275
+      239275,
+      239299
     ],
     "pendientes": [],
     "mensajes": {
@@ -545,17 +546,10 @@
       "239271": 325,
       "239272": 326,
       "239273": 327,
-      "239275": 328
+      "239275": 328,
+      "239299": 329
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/kKDAE",
-        "t": 1798487005.864856
-      },
-      {
-        "url": "https://link.bytelix.com/x4x29",
-        "t": 1798493509.3120973
-      },
       {
         "url": "https://link.amazon/B027i8brP",
         "t": 1798495680.8366406
@@ -579,6 +573,10 @@
       {
         "url": "https://link.bytelix.com/PfkxH",
         "t": 1798530151.160509
+      },
+      {
+        "url": "https://link.bytelix.com/El8M2",
+        "t": 1798538500.272131
       }
     ],
     "documentos": {}
@@ -8508,6 +8506,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6850
+    },
+    "239299": {
+      "offer": {
+        "message_id": 239299,
+        "title": "Juguete Comansi Aqua Flyder, Agua y Exterior para Piscina",
+        "discount_percent": 58,
+        "text": "💸 DESCUENTO: 58%\n✅ Precio: 6,33 €\n❌ PRECIO RECOMENDADO:: 14,99€\n\n🔥 Comansi Aqua Flyder - Juguete de Agua y Exterior para Piscina - Seis Modos\n\nENLACE --> https://link.bytelix.com/El8M2\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "14,99€",
+        "final_price": "6,33 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/El8M2",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/El8M2",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/8fce7356aef9.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6851
     }
   }
 }
