@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335165,
+  "last_update_id": 83335166,
   "canal": {
     "enviadas": [
       238236,
@@ -284,7 +284,8 @@
       239312,
       239317,
       239325,
-      239328
+      239328,
+      239333
     ],
     "pendientes": [],
     "mensajes": {
@@ -557,7 +558,8 @@
       "239312": 331,
       "239317": 332,
       "239325": 333,
-      "239328": 334
+      "239328": 334,
+      "239333": 335
     },
     "urls": [
       {
@@ -591,6 +593,10 @@
       {
         "url": "https://link.bytelix.com/8OJ1Y",
         "t": 1798549738.7710493
+      },
+      {
+        "url": "https://link.bytelix.com/3PTUu",
+        "t": 1798550227.1128762
       }
     ],
     "documentos": {}
@@ -8745,6 +8751,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6862
+    },
+    "239333": {
+      "offer": {
+        "message_id": 239333,
+        "title": "Skechers Mujer Arch Fit Summits Soft Shimmer Slip-In",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 35,78 €\n❌ Antes: 79,99€\n\n🔥 Skechers Mujer Arch Fit Summits Soft Shimmer Slip-In Entrenador, Slate Mesh Silver Trim, 41 EU\n\nTALLA 41\n\nENLACE --> https://link.bytelix.com/3PTUu\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "79,99€",
+        "final_price": "35,78 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/3PTUu",
+        "size": "41",
+        "affiliate_url": "https://link.bytelix.com/3PTUu",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/9951ae249161.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6863
     }
   }
 }
