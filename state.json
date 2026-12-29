@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335216,
+  "last_update_id": 83335217,
   "canal": {
     "enviadas": [
       238236,
@@ -293,7 +293,8 @@
       239365,
       239368,
       239370,
-      239374
+      239374,
+      239378
     ],
     "pendientes": [],
     "mensajes": {
@@ -574,7 +575,8 @@
       "239365": 339,
       "239368": 340,
       "239370": 341,
-      "239374": 342
+      "239374": 342,
+      "239378": 343
     },
     "urls": [
       {
@@ -636,6 +638,10 @@
       {
         "url": "https://link.bytelix.com/FhJCm",
         "t": 1798574510.5321898
+      },
+      {
+        "url": "https://link.bytelix.com/EzCgp",
+        "t": 1798581693.6744652
       }
     ],
     "documentos": {}
@@ -9015,6 +9021,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6870
+    },
+    "239378": {
+      "offer": {
+        "message_id": 239378,
+        "title": "Barbien Cascanueces Daisy Bailarina Muñeca, Vestido Rosa",
+        "discount_percent": 53,
+        "text": "💸 DESCUENTO: 53%\n✅ Precio: 12,59 €\n❌ PRECIO RECOMENDADO:: 26,99€\n\n🔥 Barbien Cascanueces Daisy Bailarina Muñeca | con Vestido Rosa, Sombrero, Tobillos articulados y bastón de Caramelo, JLW52\n\nENLACE --> https://link.bytelix.com/EzCgp\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "26,99€",
+        "final_price": "12,59 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/EzCgp",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/EzCgp",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/0ab9751c5b5a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6871
     }
   }
 }
