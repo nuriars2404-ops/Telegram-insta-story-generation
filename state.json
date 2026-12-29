@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335160,
+  "last_update_id": 83335161,
   "canal": {
     "enviadas": [
       238236,
@@ -283,7 +283,8 @@
       239305,
       239312,
       239317,
-      239325
+      239325,
+      239328
     ],
     "pendientes": [],
     "mensajes": {
@@ -555,7 +556,8 @@
       "239305": 330,
       "239312": 331,
       "239317": 332,
-      "239325": 333
+      "239325": 333,
+      "239328": 334
     },
     "urls": [
       {
@@ -585,6 +587,10 @@
       {
         "url": "https://link.bytelix.com/tTin6",
         "t": 1798549522.7001145
+      },
+      {
+        "url": "https://link.bytelix.com/8OJ1Y",
+        "t": 1798549738.7710493
       }
     ],
     "documentos": {}
@@ -8714,6 +8720,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6861
+    },
+    "239328": {
+      "offer": {
+        "message_id": 239328,
+        "title": "Vans Mochila Unisex Old Skool, Aluminio",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 24,00 €\n❌ Precio recomendado: 48,00€\n\n🔥 Vans Mochila Unisex Old Skool, Aluminio, M\n\nENLACE --> https://link.bytelix.com/8OJ1Y\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "48,00€",
+        "final_price": "24,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/8OJ1Y",
+        "size": "M",
+        "affiliate_url": "https://link.bytelix.com/8OJ1Y",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/29/00c5249265f4.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6862
     }
   }
 }
