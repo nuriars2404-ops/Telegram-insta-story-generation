@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335236,
+  "last_update_id": 83335237,
   "canal": {
     "enviadas": [
       238236,
@@ -296,7 +296,8 @@
       239374,
       239378,
       239383,
-      239387
+      239387,
+      239391
     ],
     "pendientes": [],
     "mensajes": {
@@ -580,7 +581,8 @@
       "239374": 342,
       "239378": 343,
       "239383": 344,
-      "239387": 345
+      "239387": 345,
+      "239391": 346
     },
     "urls": [
       {
@@ -590,6 +592,10 @@
       {
         "url": "https://link.bytelix.com/Rxv2t",
         "t": 1798626706.2023506
+      },
+      {
+        "url": "https://link.bytelix.com/Ekl4h",
+        "t": 1798633912.8116872
       }
     ],
     "documentos": {}
@@ -9044,6 +9050,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6873
+    },
+    "239391": {
+      "offer": {
+        "message_id": 239391,
+        "title": "Kappa Dido Sweat, Size S",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 18,60 €\n❌ PRECIO RECOMENDADO:: 38,00€\n\n🔥 Kappa Dido Sweat | Size S\n\nENLACE --> https://link.bytelix.com/Ekl4h\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "38,00€",
+        "final_price": "18,60 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Ekl4h",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Ekl4h",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/30/e70e79c855f4.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6874
     }
   }
 }
