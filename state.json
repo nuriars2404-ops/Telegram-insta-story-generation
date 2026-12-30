@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335249,
+  "last_update_id": 83335250,
   "canal": {
     "enviadas": [
       238236,
@@ -299,7 +299,8 @@
       239387,
       239391,
       239396,
-      239401
+      239401,
+      239402
     ],
     "pendientes": [],
     "mensajes": {
@@ -586,7 +587,8 @@
       "239387": 345,
       "239391": 346,
       "239396": 347,
-      "239401": 348
+      "239401": 348,
+      "239402": 349
     },
     "urls": [
       {
@@ -608,6 +610,10 @@
       {
         "url": "https://link.bytelix.com/nzt1P",
         "t": 1798648937.60963
+      },
+      {
+        "url": "https://link.bytelix.com/Fm7tE",
+        "t": 1798649831.3133163
       }
     ],
     "documentos": {}
@@ -9137,6 +9143,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6876
+    },
+    "239402": {
+      "offer": {
+        "message_id": 239402,
+        "title": "Cazadora JACK & JONES Hybrid Jacket Hybrid Jacket Black m",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 29,64 €\n❌ Precio recomendado: 59,99€\n\n🔥 JACK & JONES Hybrid Jacket Hybrid Jacket Black m Black 1 M | Cazadora ligera cortavientos de entretiempo e invierno, relleno sintético, puños elásticos, bolsillos con cremallera\n\nTALLA M\n\nENLACE --> https://link.bytelix.com/Fm7tE\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "59,99€",
+        "final_price": "29,64 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Fm7tE",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Fm7tE",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/30/e68e24bea52e.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6877
     }
   }
 }
