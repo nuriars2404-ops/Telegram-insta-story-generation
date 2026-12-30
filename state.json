@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335232,
+  "last_update_id": 83335233,
   "canal": {
     "enviadas": [
       238236,
@@ -295,7 +295,8 @@
       239370,
       239374,
       239378,
-      239383
+      239383,
+      239387
     ],
     "pendientes": [],
     "mensajes": {
@@ -578,16 +579,17 @@
       "239370": 341,
       "239374": 342,
       "239378": 343,
-      "239383": 344
+      "239383": 344,
+      "239387": 345
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/EzCgp",
-        "t": 1798581693.6744652
-      },
-      {
         "url": "https://link.bytelix.com/3Lrny",
         "t": 1798619506.9526
+      },
+      {
+        "url": "https://link.bytelix.com/Rxv2t",
+        "t": 1798626706.2023506
       }
     ],
     "documentos": {}
@@ -9017,6 +9019,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6872
+    },
+    "239387": {
+      "offer": {
+        "message_id": 239387,
+        "title": "2027 Power Bank para Magsafe iPhone, Gris",
+        "discount_percent": 64,
+        "text": "💸 DESCUENTO: 64%\n✅ Precio: 24,99 €\n❌ PRECIO RECOMENDADO:: 69,99€\n\n🔥 2027 Power Bank para Magsafe iPhone,Bateria Externa Carga Rapida 10000mah Magnetico Cargador Portatil for i-Phone con 22.5w USB-C Cable, Soporte Plegable Powerbank para iPhone Air 18 17 16 15 14,Gris\n\nENLACE --> https://link.bytelix.com/Rxv2t\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "69,99€",
+        "final_price": "24,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Rxv2t",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Rxv2t",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/30/04f6f2c45921.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6873
     }
   }
 }
