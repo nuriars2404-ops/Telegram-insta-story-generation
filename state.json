@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335228,
+  "last_update_id": 83335229,
   "canal": {
     "enviadas": [
       238236,
@@ -294,7 +294,8 @@
       239368,
       239370,
       239374,
-      239378
+      239378,
+      239383
     ],
     "pendientes": [],
     "mensajes": {
@@ -576,72 +577,17 @@
       "239368": 340,
       "239370": 341,
       "239374": 342,
-      "239378": 343
+      "239378": 343,
+      "239383": 344
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/El8M2",
-        "t": 1798538500.272131
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3BPZfSY",
-        "t": 1798539408.614224
-      },
-      {
-        "url": "https://link.bytelix.com/2Acap",
-        "t": 1798540300.4051127
-      },
-      {
-        "url": "https://link.bytelix.com/yH4ut",
-        "t": 1798547926.6371162
-      },
-      {
-        "url": "https://link.bytelix.com/tTin6",
-        "t": 1798549522.7001145
-      },
-      {
-        "url": "https://link.bytelix.com/8OJ1Y",
-        "t": 1798549738.7710493
-      },
-      {
-        "url": "https://link.bytelix.com/3PTUu",
-        "t": 1798550227.1128762
-      },
-      {
-        "url": "https://link.bytelix.com/FVTld",
-        "t": 1798552227.8572953
-      },
-      {
-        "url": "https://link.bytelix.com/xrk06",
-        "t": 1798553541.1578655
-      },
-      {
-        "url": "https://link.bytelix.com/efs17",
-        "t": 1798553716.2077236
-      },
-      {
-        "url": "https://link.bytelix.com/mh2RB",
-        "t": 1798554823.407243
-      },
-      {
-        "url": "https://link.bytelix.com/ZJkMI",
-        "t": 1798560652.855792
-      },
-      {
-        "url": "https://link.bytelix.com/sg6tB",
-        "t": 1798564915.4056454
-      },
-      {
-        "url": "https://link.bytelix.com/mjwsx",
-        "t": 1798567303.6200821
-      },
-      {
-        "url": "https://link.bytelix.com/FhJCm",
-        "t": 1798574510.5321898
-      },
-      {
         "url": "https://link.bytelix.com/EzCgp",
         "t": 1798581693.6744652
+      },
+      {
+        "url": "https://link.bytelix.com/3Lrny",
+        "t": 1798619506.9526
       }
     ],
     "documentos": {}
@@ -9046,6 +8992,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6871
+    },
+    "239383": {
+      "offer": {
+        "message_id": 239383,
+        "title": "Secador pelo profesional con iones, Hair Dryer Iónico",
+        "discount_percent": 65,
+        "text": "💸 DESCUENTO: 65%\n✅ Precio: 69,98 €\n❌ EL PRECIO MÁS BAJO DE LOS ÚLTIMOS 30 DÍAS:: 199,99€\n\n🔥 Secador pelo profesional con iones, Hair Dryer Iónico - Motor 110.000 RPM | Flujo 50 m/s para Secado 3x Rápido, 200M Iones Negativos, 12 Configuraciones con Pantalla LED, Ligero y Silencioso\n\nENLACE --> https://link.bytelix.com/3Lrny\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": null,
+        "final_price": "69,98 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/3Lrny",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/3Lrny",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/30/2e9dbece63ba.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6872
     }
   }
 }
