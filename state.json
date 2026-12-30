@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335243,
+  "last_update_id": 83335244,
   "canal": {
     "enviadas": [
       238236,
@@ -297,7 +297,8 @@
       239378,
       239383,
       239387,
-      239391
+      239391,
+      239396
     ],
     "pendientes": [],
     "mensajes": {
@@ -582,7 +583,8 @@
       "239378": 343,
       "239383": 344,
       "239387": 345,
-      "239391": 346
+      "239391": 346,
+      "239396": 347
     },
     "urls": [
       {
@@ -596,6 +598,10 @@
       {
         "url": "https://link.bytelix.com/Ekl4h",
         "t": 1798633912.8116872
+      },
+      {
+        "url": "https://link.bytelix.com/ddqGv",
+        "t": 1798641134.409999
       }
     ],
     "documentos": {}
@@ -9075,6 +9081,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6874
+    },
+    "239396": {
+      "offer": {
+        "message_id": 239396,
+        "title": "Rieker Greece Womens Ankle Boots 39 EU Combi Negro",
+        "discount_percent": 64,
+        "text": "💸 DESCUENTO: 64%\n✅ Precio: 28,80 €\n❌ PRECIO RECOMENDADO:: 79,95€\n\n🔥 Rieker Greece Womens Ankle Boots 39 EU Combi Negro\n\nENLACE --> https://link.bytelix.com/ddqGv\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "79,95€",
+        "final_price": "28,80 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/ddqGv",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/ddqGv",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/30/bdba216be8d0.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6875
     }
   }
 }
