@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335255,
+  "last_update_id": 83335256,
   "canal": {
     "enviadas": [
       238236,
@@ -300,7 +300,8 @@
       239391,
       239396,
       239401,
-      239402
+      239402,
+      239407
     ],
     "pendientes": [],
     "mensajes": {
@@ -588,7 +589,8 @@
       "239391": 346,
       "239396": 347,
       "239401": 348,
-      "239402": 349
+      "239402": 349,
+      "239407": 350
     },
     "urls": [
       {
@@ -614,6 +616,10 @@
       {
         "url": "https://link.bytelix.com/Fm7tE",
         "t": 1798649831.3133163
+      },
+      {
+        "url": "https://link.bytelix.com/Irf04",
+        "t": 1798654250.9950867
       }
     ],
     "documentos": {}
@@ -9168,6 +9174,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6877
+    },
+    "239407": {
+      "offer": {
+        "message_id": 239407,
+        "title": "Amazon Kids Tablet 8, Turquesa, Pantalla HD de 8",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 114,00 €\n❌ Precio recomendado: 229,99€\n\n🔥 Amazon Kids Tablet 8 (última generación), Turquesa | Pantalla HD de 8,7″, Funda rígida fina, Batería para todo el día, Más 1 año de Kids+ con vídeos, apps, juegos y audiolibros\n\nENLACE --> https://link.bytelix.com/Irf04\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "229,99€",
+        "final_price": "114,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Irf04",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Irf04",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/30/e6a3f86ae709.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6878
     }
   }
 }
