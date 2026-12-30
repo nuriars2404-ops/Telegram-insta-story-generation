@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335248,
+  "last_update_id": 83335249,
   "canal": {
     "enviadas": [
       238236,
@@ -298,7 +298,8 @@
       239383,
       239387,
       239391,
-      239396
+      239396,
+      239401
     ],
     "pendientes": [],
     "mensajes": {
@@ -584,7 +585,8 @@
       "239383": 344,
       "239387": 345,
       "239391": 346,
-      "239396": 347
+      "239396": 347,
+      "239401": 348
     },
     "urls": [
       {
@@ -602,6 +604,10 @@
       {
         "url": "https://link.bytelix.com/ddqGv",
         "t": 1798641134.409999
+      },
+      {
+        "url": "https://link.bytelix.com/nzt1P",
+        "t": 1798648937.60963
       }
     ],
     "documentos": {}
@@ -9106,6 +9112,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6875
+    },
+    "239401": {
+      "offer": {
+        "message_id": 239401,
+        "title": "¡Descuentos del 50% en PRODUCTOS TOP VENTAS!",
+        "discount_percent": 50,
+        "text": "🚨¡¡OS ESPERO A LAS 18:00!!🚨\nEstrenamos promo de MIRAVIA con las HORAS LOCAS!!\n\n🎁🐪👑👑 YA VIENEN LOS REYES 👑👑🐪🎁\n\n(COMENTAD el post con un 👍🏼 para que llegue a más gente y nadie se pierda nada!)\n\n📅 Del 30/01 AL 06/01 📅\n\n✨ ¡Descuentos del 50% en PRODUCTOS TOP VENTAS!✨\n\n🎟 TENEMOS CUPONES EXCLUSIVOS DE LA PROMO, COGEDLOS!🎟\n\n⚡ Rápido, que los cupones son limitados ⚡\n\n➡ ENLACE:   https://link.bytelix.com/nzt1P\n\n\n📲 No olvidéis uniros a nuestros canales de TELEGRAM para no perderos ningún chollazo:\n\n🔹 Canal principal:\n\nhttps://t.me/superchollazosysorteos\n\n🔹 Canal Miravia:\n\nhttps://t.me/superchollazosmiravia",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6cpazU0TeZFj9lycyK-azo9XoTz828AAt4SaxvjR6lRDrlE_Cr4oLIBAAMCAAN5AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/nzt1P",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/nzt1P",
+        "is_second_unit": false,
+        "personal_note": "¡¡OS ESPERO A LAS 18:00!! Estrenamos promo de MIRAVIA con las HORAS LOCAS!! YA VIENEN LOS REYES (COMENTAD el post con un  para que llegue a más gente y nadie se pierda nada!) Del 30/01 AL 06/01",
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6876
     }
   }
 }
