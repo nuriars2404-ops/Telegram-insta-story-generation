@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335297,
+  "last_update_id": 83335298,
   "canal": {
     "enviadas": [
       238236,
@@ -309,7 +309,8 @@
       239430,
       239431,
       239432,
-      239433
+      239433,
+      239443
     ],
     "pendientes": [],
     "mensajes": {
@@ -606,7 +607,8 @@
       "239430": 355,
       "239431": 356,
       "239432": 357,
-      "239433": 358
+      "239433": 358,
+      "239443": 359
     },
     "urls": [
       {
@@ -640,6 +642,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3yrFLJi",
         "t": 1798708017.9363656
+      },
+      {
+        "url": "https://link.bytelix.com/wZkjX",
+        "t": 1798722096.471615
       }
     ],
     "documentos": {}
@@ -9419,6 +9425,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6886
+    },
+    "239443": {
+      "offer": {
+        "message_id": 239443,
+        "title": "2026 Reloj Inteligente Hombre Mujer 1.85\"HD, Pulsómetro, SpO2",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 26,99 €\n❌ EL PRECIO MÁS BAJO DE LOS ÚLTIMOS 30 DÍAS:: 89,99€\n\n🔥 2026 Reloj Inteligente Hombre Mujer 1.85\"HD, Llamadas Bluetooth, Smartwatch Deportivo con 110+ Modos, Pulsómetro, SpO2, Monitor de Sueño, 200+Esferas, Música, Cámara Remota, Alarma y Voz, IP68, 300mAh\n\nENLACE --> https://link.bytelix.com/wZkjX\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": null,
+        "final_price": "26,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/wZkjX",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/wZkjX",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/187458916243.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6887
     }
   }
 }
