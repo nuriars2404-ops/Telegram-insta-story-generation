@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335375,
+  "last_update_id": 83335376,
   "canal": {
     "enviadas": [
       238236,
@@ -320,7 +320,8 @@
       239505,
       239513,
       239514,
-      239517
+      239517,
+      239519
     ],
     "pendientes": [],
     "mensajes": {
@@ -628,37 +629,10 @@
       "239505": 366,
       "239513": 367,
       "239514": 368,
-      "239517": 369
+      "239517": 369,
+      "239519": 370
     },
     "urls": [
-      {
-        "url": "https://link.bytelix.com/fbEil",
-        "t": 1798707250.0843928
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c2vCZDPE",
-        "t": 1798707557.8550096
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c4KHyvFE",
-        "t": 1798707591.95516
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3eTuEnm",
-        "t": 1798707732.9488788
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c32Ajj4y",
-        "t": 1798707738.7842095
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3USKAyu",
-        "t": 1798707990.7930117
-      },
-      {
-        "url": "https://s.click.aliexpress.com/e/_c3yrFLJi",
-        "t": 1798708017.9363656
-      },
       {
         "url": "https://link.bytelix.com/wZkjX",
         "t": 1798722096.471615
@@ -702,6 +676,10 @@
       {
         "url": "https://link.bytelix.com/kHu2K",
         "t": 1798749102.2264884
+      },
+      {
+        "url": "https://link.bytelix.com/PxnUR",
+        "t": 1798752702.480886
       }
     ],
     "documentos": {}
@@ -9781,6 +9759,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6899
+    },
+    "239519": {
+      "offer": {
+        "message_id": 239519,
+        "title": "Tommy Hilfiger Vulcanized Sneaker Mujer Low con Logotipo",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 35,68 €\n❌ PRECIO RECOMENDADO:: 79,90€\n\n🔥 Tommy Hilfiger Vulcanized Sneaker Mujer Low con Logotipo, Marrón (Ornamental Red/Porcelain Pink), 36\n\nENLACE --> https://link.bytelix.com/PxnUR\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "79,90€",
+        "final_price": "35,68 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/PxnUR",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/PxnUR",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/f85cd97900e5.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6900
     }
   }
 }
