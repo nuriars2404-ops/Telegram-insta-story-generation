@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335368,
+  "last_update_id": 83335369,
   "canal": {
     "enviadas": [
       238236,
@@ -317,7 +317,8 @@
       239477,
       239489,
       239502,
-      239505
+      239505,
+      239513
     ],
     "pendientes": [],
     "mensajes": {
@@ -622,7 +623,8 @@
       "239477": 363,
       "239489": 364,
       "239502": 365,
-      "239505": 366
+      "239505": 366,
+      "239513": 367
     },
     "urls": [
       {
@@ -688,6 +690,10 @@
       {
         "url": "https://link.bytelix.com/bXKs9",
         "t": 1798734991.279262
+      },
+      {
+        "url": "https://link.bytelix.com/DWpr0",
+        "t": 1798741909.2468157
       }
     ],
     "documentos": {}
@@ -9692,6 +9698,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6896
+    },
+    "239513": {
+      "offer": {
+        "message_id": 239513,
+        "title": "Boland 02522 Gafas de fiesta Rock n Roll Star, plástico",
+        "discount_percent": 74,
+        "text": "💸 DESCUENTO: 74%\n✅ Precio: 1,89 €\n❌ PRECIO MEDIANO:: 7,31€\n\n🔥 Boland 02522 - Gafas de fiesta Rock n Roll Star, de plástico, divertidas gafas sin graduación, gafas para disfraces de carnaval, disfraz de superestrella, carnaval y fiesta temática\n\nENLACE --> https://link.bytelix.com/DWpr0\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "7,31€",
+        "final_price": "1,89 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/DWpr0",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/DWpr0",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/c9c9023b536e.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6897
     }
   }
 }
