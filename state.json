@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335307,
+  "last_update_id": 83335308,
   "canal": {
     "enviadas": [
       238236,
@@ -310,7 +310,8 @@
       239431,
       239432,
       239433,
-      239443
+      239443,
+      239452
     ],
     "pendientes": [],
     "mensajes": {
@@ -608,7 +609,8 @@
       "239431": 356,
       "239432": 357,
       "239433": 358,
-      "239443": 359
+      "239443": 359,
+      "239452": 360
     },
     "urls": [
       {
@@ -646,6 +648,10 @@
       {
         "url": "https://link.bytelix.com/wZkjX",
         "t": 1798722096.471615
+      },
+      {
+        "url": "https://link.bytelix.com/lUWoQ",
+        "t": 1798727370.1860707
       }
     ],
     "documentos": {}
@@ -9450,6 +9456,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6887
+    },
+    "239452": {
+      "offer": {
+        "message_id": 239452,
+        "title": "Reseña personal",
+        "discount_percent": 0,
+        "text": "🔥 Garnier Color Sensation Coloración Permanente, Tono 6.0 Rubio Oscuro | Pigmentos Intensos Enriquecidos con Nácar, Cobertura Completa de Canas, Cabello Suave y Sedoso, Uso Sencillo, Color Sensation\n\nENLACE --> https://link.bytelix.com/lUWoQ\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6dcazZmml99UflbZgrjlGPf7EKseHkAApwWaxvjR7FRt_bupNelO7wBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/lUWoQ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/lUWoQ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": true,
+        "review_quote": "Garnier Color Sensation Coloración Permanente, Tono 6.0 Rubio Oscuro | Pigmentos Intensos Enriquecidos con Nácar, Cobertura Completa de Canas, Cabello Suave y Sedoso, Uso Sencillo, Color Sensation",
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": "personal"
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6888
     }
   }
 }
