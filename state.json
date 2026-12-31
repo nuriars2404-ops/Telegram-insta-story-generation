@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335344,
+  "last_update_id": 83335345,
   "canal": {
     "enviadas": [
       238236,
@@ -314,7 +314,8 @@
       239452,
       239453,
       239466,
-      239477
+      239477,
+      239489
     ],
     "pendientes": [],
     "mensajes": {
@@ -616,7 +617,8 @@
       "239452": 360,
       "239453": 361,
       "239466": 362,
-      "239477": 363
+      "239477": 363,
+      "239489": 364
     },
     "urls": [
       {
@@ -670,6 +672,10 @@
       {
         "url": "https://link.bytelix.com/QXbWz",
         "t": 1798731024.089702
+      },
+      {
+        "url": "https://link.bytelix.com/TbD6v",
+        "t": 1798733051.5436344
       }
     ],
     "documentos": {}
@@ -9599,6 +9605,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6893
+    },
+    "239489": {
+      "offer": {
+        "message_id": 239489,
+        "title": "Perfume Hugo Deep Red Eau de Parfum para Mujer",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 65% + CUPON\n✅ Precio: 33,10 €\n❌ Precio recomendado: 99,00€\n\n🔥 Hugo Deep Red Eau de Parfum para Mujer | Perfume floral y especiado con clementina, naranja sanguina, flor de jengibre y vainilla, fragancia sensual y atrevida.\n\nENLACE --> https://link.bytelix.com/TbD6v\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "99,00€",
+        "final_price": "33,10 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/TbD6v",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/TbD6v",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/cd657080a6a5.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6894
     }
   }
 }
