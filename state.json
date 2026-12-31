@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335323,
+  "last_update_id": 83335324,
   "canal": {
     "enviadas": [
       238236,
@@ -9543,6 +9543,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6890
+    },
+    "239468": {
+      "offer": {
+        "message_id": 239468,
+        "title": "Logitech Silent Bluetooth Mouse, Wireless, Compact",
+        "discount_percent": 51,
+        "text": "💸 DESCUENTO: 51%\n✅ Precio: 11,30 €\n❌ Antes: 22,99€\n\n🔥 Logitech M240 Silent Bluetooth Mouse, Wireless, Compact | Laptop, Smooth Tracking, 18 Month Battery, Windows, macOS, ChromeOS, Compatible with PC, Mac, Laptops, Tablets - Graphite\n\nENLACE --> https://link.bytelix.com/Efxrx\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "22,99€",
+        "final_price": "11,30 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Efxrx",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Efxrx",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/3671e5ec04c8.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6891
     }
   }
 }
