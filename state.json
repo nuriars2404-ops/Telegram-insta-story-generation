@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335369,
+  "last_update_id": 83335370,
   "canal": {
     "enviadas": [
       238236,
@@ -318,7 +318,8 @@
       239489,
       239502,
       239505,
-      239513
+      239513,
+      239514
     ],
     "pendientes": [],
     "mensajes": {
@@ -624,7 +625,8 @@
       "239489": 364,
       "239502": 365,
       "239505": 366,
-      "239513": 367
+      "239513": 367,
+      "239514": 368
     },
     "urls": [
       {
@@ -694,6 +696,10 @@
       {
         "url": "https://link.bytelix.com/DWpr0",
         "t": 1798741909.2468157
+      },
+      {
+        "url": "https://link.bytelix.com/D0Tz8",
+        "t": 1798743713.6195576
       }
     ],
     "documentos": {}
@@ -9723,6 +9729,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6897
+    },
+    "239514": {
+      "offer": {
+        "message_id": 239514,
+        "title": "NORTHWEEK Gafas de Sol Polarizadas REGULAR para hombre y mujer",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 14,99 €\n❌ PRECIO RECOMENDADO:: 29,99€\n\n🔥 NORTHWEEK Gafas de Sol Polarizadas REGULAR para hombre y mujer\n\nENLACE --> https://link.bytelix.com/D0Tz8\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "29,99€",
+        "final_price": "14,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/D0Tz8",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/D0Tz8",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/cde2cf3c297b.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6898
     }
   }
 }
