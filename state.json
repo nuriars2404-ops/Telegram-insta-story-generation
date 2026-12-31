@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335357,
+  "last_update_id": 83335359,
   "canal": {
     "enviadas": [
       238236,
@@ -315,7 +315,8 @@
       239453,
       239466,
       239477,
-      239489
+      239489,
+      239502
     ],
     "pendientes": [],
     "mensajes": {
@@ -618,7 +619,8 @@
       "239453": 361,
       "239466": 362,
       "239477": 363,
-      "239489": 364
+      "239489": 364,
+      "239502": 365
     },
     "urls": [
       {
@@ -676,6 +678,10 @@
       {
         "url": "https://link.bytelix.com/TbD6v",
         "t": 1798733051.5436344
+      },
+      {
+        "url": "https://link.bytelix.com/jzHCq",
+        "t": 1798734678.3985722
       }
     ],
     "documentos": {}
@@ -9630,6 +9636,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6894
+    },
+    "239502": {
+      "offer": {
+        "message_id": 239502,
+        "title": "Pack Cillit Bang Spray limpiador quitagrasas, baños",
+        "discount_percent": 61,
+        "text": "💸 DESCUENTO: 61%\n✅ Precio: 5,01 €\n❌ Precio mediano: 12,94€\n\n🔥 Cillit Bang - Spray limpiador quitagrasas, para cocinas y spray Suciedad y manchas de humedad, para baños - Pack 2 x 750 ml\n\nENLACE --> https://link.bytelix.com/jzHCq\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "12,94€",
+        "final_price": "5,01 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/jzHCq",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/jzHCq",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/82a878f9e4c6.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6895
     }
   }
 }
