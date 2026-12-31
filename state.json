@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335280,
+  "last_update_id": 83335282,
   "canal": {
     "enviadas": [
       238236,
@@ -305,7 +305,9 @@
       239420,
       239424,
       239427,
-      239428
+      239428,
+      239430,
+      239431
     ],
     "pendientes": [],
     "mensajes": {
@@ -598,7 +600,9 @@
       "239420": 351,
       "239424": 352,
       "239427": 353,
-      "239428": 354
+      "239428": 354,
+      "239430": 355,
+      "239431": 356
     },
     "urls": [
       {
@@ -616,6 +620,14 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4KHyvFE",
         "t": 1798707591.95516
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3eTuEnm",
+        "t": 1798707732.9488788
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c32Ajj4y",
+        "t": 1798707738.7842095
       }
     ],
     "documentos": {}
@@ -9295,6 +9307,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6882
+    },
+    "239430": {
+      "offer": {
+        "message_id": 239430,
+        "title": "WOOMAX Pizarra de madera Disney con doble cara para niños",
+        "discount_percent": 17,
+        "text": "💸 DESCUENTO: 17%\n✅ Precio: 22,74 €\n❌ Antes: 27,45€\n\n🔥 WOOMAX - Pizarra de madera Disney con doble cara para niños, diseño de Minnie y Mickey, mide 37,5x65 cm, incluye tizas, borrador y rotulador, ideal para dibujar y escribir, recomendada a partir de 4 años\n\nENLACE --> https://s.click.aliexpress.com/e/_c3eTuEnm",
+        "original_price": "27,45€",
+        "final_price": "22,74 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3eTuEnm",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3eTuEnm",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/11421ccd6fcb.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6883
+    },
+    "239431": {
+      "offer": {
+        "message_id": 239431,
+        "title": "Juego SONGMICS Perchas de Terciopelo, 50 Piezas",
+        "discount_percent": 21,
+        "text": "💸 DESCUENTO: 21%\n✅ Precio: 15,85 €\n❌ Antes: 19,99€\n\n🔥 SONGMICS Perchas de Terciopelo, Juego de 50 Piezas, Antideslizantes, Ranuras para Hombros, Barra para Pantalones, Gancho Giratorio 360°, 0,6 cm de Grosor, 43 cm Largo, Gris/Negro Clásico/Rosa Claro/Blanco Clásico\n\nENLACE --> https://s.click.aliexpress.com/e/_c32Ajj4y",
+        "original_price": "19,99€",
+        "final_price": "15,85 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c32Ajj4y",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c32Ajj4y",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/4b0ece870621.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6884
     }
   }
 }
