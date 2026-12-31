@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335270,
+  "last_update_id": 83335271,
   "canal": {
     "enviadas": [
       238236,
@@ -301,7 +301,8 @@
       239396,
       239401,
       239402,
-      239407
+      239407,
+      239420
     ],
     "pendientes": [],
     "mensajes": {
@@ -590,36 +591,13 @@
       "239396": 347,
       "239401": 348,
       "239402": 349,
-      "239407": 350
+      "239407": 350,
+      "239420": 351
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/3Lrny",
-        "t": 1798619506.9526
-      },
-      {
-        "url": "https://link.bytelix.com/Rxv2t",
-        "t": 1798626706.2023506
-      },
-      {
-        "url": "https://link.bytelix.com/Ekl4h",
-        "t": 1798633912.8116872
-      },
-      {
-        "url": "https://link.bytelix.com/ddqGv",
-        "t": 1798641134.409999
-      },
-      {
-        "url": "https://link.bytelix.com/nzt1P",
-        "t": 1798648937.60963
-      },
-      {
-        "url": "https://link.bytelix.com/Fm7tE",
-        "t": 1798649831.3133163
-      },
-      {
-        "url": "https://link.bytelix.com/Irf04",
-        "t": 1798654250.9950867
+        "url": "https://link.bytelix.com/R4NOw",
+        "t": 1798704105.744725
       }
     ],
     "documentos": {}
@@ -9199,6 +9177,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6878
+    },
+    "239420": {
+      "offer": {
+        "message_id": 239420,
+        "title": "Joma Combi M/C, T-Shirt Hombre, Coral Flúor",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 5,20 €\n❌ PRECIO RECOMENDADO:: 11,60€\n\n🔥 Joma Combi M/C, T-Shirt Hombre, Coral Flúor, XXS\n\nENLACE --> https://link.bytelix.com/R4NOw\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "11,60€",
+        "final_price": "5,20 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/R4NOw",
+        "size": "XXS",
+        "affiliate_url": "https://link.bytelix.com/R4NOw",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/52f3fe177db3.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6879
     }
   }
 }
