@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335360,
+  "last_update_id": 83335361,
   "canal": {
     "enviadas": [
       238236,
@@ -316,7 +316,8 @@
       239466,
       239477,
       239489,
-      239502
+      239502,
+      239505
     ],
     "pendientes": [],
     "mensajes": {
@@ -620,7 +621,8 @@
       "239466": 362,
       "239477": 363,
       "239489": 364,
-      "239502": 365
+      "239502": 365,
+      "239505": 366
     },
     "urls": [
       {
@@ -682,6 +684,10 @@
       {
         "url": "https://link.bytelix.com/jzHCq",
         "t": 1798734678.3985722
+      },
+      {
+        "url": "https://link.bytelix.com/bXKs9",
+        "t": 1798734991.279262
       }
     ],
     "documentos": {}
@@ -9661,6 +9667,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6895
+    },
+    "239505": {
+      "offer": {
+        "message_id": 239505,
+        "title": "Beurer BF 500 báscula de baño digital con Bluetooth, etc",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 24,99 €\n❌ Precio recomendado: 49,99€\n\n🔥 Beurer BF 500 báscula de baño digital con Bluetooth y aplicación, con medición de grasa corporal, porcentaje muscular, necesidad calórica, etc. transferencia de datos a Apple Health y otros\n\nENLACE --> https://link.bytelix.com/bXKs9\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "49,99€",
+        "final_price": "24,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/bXKs9",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/bXKs9",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/836f60936efe.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6896
     }
   }
 }
