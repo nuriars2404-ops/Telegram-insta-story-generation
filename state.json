@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335332,
+  "last_update_id": 83335333,
   "canal": {
     "enviadas": [
       238236,
@@ -313,7 +313,8 @@
       239443,
       239452,
       239453,
-      239466
+      239466,
+      239477
     ],
     "pendientes": [],
     "mensajes": {
@@ -614,7 +615,8 @@
       "239443": 359,
       "239452": 360,
       "239453": 361,
-      "239466": 362
+      "239466": 362,
+      "239477": 363
     },
     "urls": [
       {
@@ -664,6 +666,10 @@
       {
         "url": "https://link.bytelix.com/pa1jD",
         "t": 1798729374.46742
+      },
+      {
+        "url": "https://link.bytelix.com/QXbWz",
+        "t": 1798731024.089702
       }
     ],
     "documentos": {}
@@ -9568,6 +9574,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6891
+    },
+    "239477": {
+      "offer": {
+        "message_id": 239477,
+        "title": "Aparato Radiofrecuencia Facial, Antiacné",
+        "discount_percent": 62,
+        "text": "💸 DESCUENTO: 62%\n✅ Precio: 94,99 €\n❌ Precio mediano: 249,99€\n\n🔥 Aparato Radiofrecuencia Facial, 5 en 1 Masajeador Facial de Microcorriente, Dispositivo Eléctrico de Belleza Antiarrugas, Antiacné, Reafirmante y Lifting para Rostro y Cuello (verde)\n\nENLACE --> https://link.bytelix.com/QXbWz\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "249,99€",
+        "final_price": "94,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/QXbWz",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/QXbWz",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/37c23a508905.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6893
     }
   }
 }
