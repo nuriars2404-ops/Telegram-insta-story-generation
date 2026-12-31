@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335283,
+  "last_update_id": 83335284,
   "canal": {
     "enviadas": [
       238236,
@@ -308,7 +308,8 @@
       239428,
       239430,
       239431,
-      239432
+      239432,
+      239433
     ],
     "pendientes": [],
     "mensajes": {
@@ -604,7 +605,8 @@
       "239428": 354,
       "239430": 355,
       "239431": 356,
-      "239432": 357
+      "239432": 357,
+      "239433": 358
     },
     "urls": [
       {
@@ -634,6 +636,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c3USKAyu",
         "t": 1798707990.7930117
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c3yrFLJi",
+        "t": 1798708017.9363656
       }
     ],
     "documentos": {}
@@ -9388,6 +9394,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6885
+    },
+    "239433": {
+      "offer": {
+        "message_id": 239433,
+        "title": "Mi Ko Mi Ka Perchero de pie con banco para zapatos y ganchos",
+        "discount_percent": 27,
+        "text": "💸 DESCUENTO: 27%\n✅ Precio: 14,63 €\n❌ Antes: 19,99€\n\n🔥 Mi Ko Mi Ka Perchero de pie con banco para zapatos y ganchos extraíbles - Mueble de entrada multifuncional (80 x 25 x 154 cm, Negro/Blanco) Mikomika Estanteria Entrada Zapato(ZAPATO-001 H6)\n\nENLACE --> https://s.click.aliexpress.com/e/_c3yrFLJi",
+        "original_price": "19,99€",
+        "final_price": "14,63 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c3yrFLJi",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3yrFLJi",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/3b4789000738.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6886
     }
   }
 }
