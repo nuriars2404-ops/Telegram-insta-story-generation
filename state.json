@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335278,
+  "last_update_id": 83335279,
   "canal": {
     "enviadas": [
       238236,
@@ -304,7 +304,8 @@
       239407,
       239420,
       239424,
-      239427
+      239427,
+      239428
     ],
     "pendientes": [],
     "mensajes": {
@@ -596,7 +597,8 @@
       "239407": 350,
       "239420": 351,
       "239424": 352,
-      "239427": 353
+      "239427": 353,
+      "239428": 354
     },
     "urls": [
       {
@@ -610,6 +612,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c2vCZDPE",
         "t": 1798707557.8550096
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4KHyvFE",
+        "t": 1798707591.95516
       }
     ],
     "documentos": {}
@@ -9264,6 +9270,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6881
+    },
+    "239428": {
+      "offer": {
+        "message_id": 239428,
+        "title": "Chaqueta SONGMICS Perchas de Terciopelo, Paquete de 50",
+        "discount_percent": 15,
+        "text": "💸 DESCUENTO: 15%\n✅ Precio: 16,99 €\n❌ Antes: 19,99€\n\n🔥 SONGMICS Perchas de Terciopelo, Paquete de 50, Antideslizantes, 0.6 cm Espesor, Espacio MÍnimo, Ganchos Giratorios de 360°, 43,5 cm Ancho, para Abrigo, Chaqueta, Vestido, PantalÓn, Blanco\n\nENLACE --> https://s.click.aliexpress.com/e/_c4KHyvFE",
+        "original_price": "19,99€",
+        "final_price": "16,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://s.click.aliexpress.com/e/_c4KHyvFE",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4KHyvFE",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2026/12/31/f2c19aac6662.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6882
     }
   }
 }
