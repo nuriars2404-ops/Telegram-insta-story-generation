@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335384,
+  "last_update_id": 83335385,
   "canal": {
     "enviadas": [
       238236,
@@ -321,7 +321,8 @@
       239513,
       239514,
       239517,
-      239519
+      239519,
+      239528
     ],
     "pendientes": [],
     "mensajes": {
@@ -630,56 +631,13 @@
       "239513": 367,
       "239514": 368,
       "239517": 369,
-      "239519": 370
+      "239519": 370,
+      "239528": 371
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/wZkjX",
-        "t": 1798722096.471615
-      },
-      {
-        "url": "https://link.bytelix.com/lUWoQ",
-        "t": 1798727370.1860707
-      },
-      {
-        "url": "https://link.bytelix.com/jGzl4",
-        "t": 1798727499.413845
-      },
-      {
-        "url": "https://link.bytelix.com/pa1jD",
-        "t": 1798729374.46742
-      },
-      {
-        "url": "https://link.bytelix.com/QXbWz",
-        "t": 1798731024.089702
-      },
-      {
-        "url": "https://link.bytelix.com/TbD6v",
-        "t": 1798733051.5436344
-      },
-      {
-        "url": "https://link.bytelix.com/jzHCq",
-        "t": 1798734678.3985722
-      },
-      {
-        "url": "https://link.bytelix.com/bXKs9",
-        "t": 1798734991.279262
-      },
-      {
-        "url": "https://link.bytelix.com/DWpr0",
-        "t": 1798741909.2468157
-      },
-      {
-        "url": "https://link.bytelix.com/D0Tz8",
-        "t": 1798743713.6195576
-      },
-      {
-        "url": "https://link.bytelix.com/kHu2K",
-        "t": 1798749102.2264884
-      },
-      {
-        "url": "https://link.bytelix.com/PxnUR",
-        "t": 1798752702.480886
+        "url": "https://link.bytelix.com/leOsO",
+        "t": 1798797702.3299098
       }
     ],
     "documentos": {}
@@ -9784,6 +9742,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6900
+    },
+    "239528": {
+      "offer": {
+        "message_id": 239528,
+        "title": "Skechers Mujer Go Walk Glide-Step 2.0 Belah Slip-In ENTRENADOR",
+        "discount_percent": 55,
+        "text": "💸 DESCUENTO: 55%\n✅ Precio: 50,00 €\n❌ PRECIO RECOMENDADO:: 109,95€\n\n🔥 Skechers Mujer Go Walk Glide-Step 2.0 Belah Slip-In ENTRENADOR, Black Textile/Trim, 41 EU\n\nENLACE --> https://link.bytelix.com/leOsO\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "109,95€",
+        "final_price": "50,00 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/leOsO",
+        "size": "41",
+        "affiliate_url": "https://link.bytelix.com/leOsO",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/01/d1252133b14c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6901
     }
   }
 }
