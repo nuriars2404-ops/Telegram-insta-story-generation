@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335395,
+  "last_update_id": 83335396,
   "canal": {
     "enviadas": [
       238236,
@@ -323,7 +323,8 @@
       239517,
       239519,
       239528,
-      239529
+      239529,
+      239537
     ],
     "pendientes": [],
     "mensajes": {
@@ -634,7 +635,8 @@
       "239517": 369,
       "239519": 370,
       "239528": 371,
-      "239529": 372
+      "239529": 372,
+      "239537": 373
     },
     "urls": [
       {
@@ -644,6 +646,10 @@
       {
         "url": "https://link.bytelix.com/4LUfI",
         "t": 1798799507.834044
+      },
+      {
+        "url": "https://link.bytelix.com/X7oky",
+        "t": 1798813900.2331586
       }
     ],
     "documentos": {}
@@ -9798,6 +9804,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6902
+    },
+    "239537": {
+      "offer": {
+        "message_id": 239537,
+        "title": "Adidas Hombre Barreda Decode Shoes",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 42,50 €\n❌ PRECIO RECOMENDADO:: 85,00€\n\n🔥 adidas Hombre Barreda Decode Shoes, Collegiate Green/Off White/Collegiate Green, 43 1/3 EU\n\nENLACE --> https://link.bytelix.com/X7oky\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "85,00€",
+        "final_price": "42,50 €",
+        "photo_file_id": null,
+        "coupon_code": "SHOES",
+        "source_url": "https://link.bytelix.com/X7oky",
+        "size": "43 1/3",
+        "affiliate_url": "https://link.bytelix.com/X7oky",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/01/5dc448c1a2a1.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6903
     }
   }
 }
