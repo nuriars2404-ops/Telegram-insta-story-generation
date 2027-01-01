@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335410,
+  "last_update_id": 83335411,
   "canal": {
     "enviadas": [
       238236,
@@ -324,7 +324,8 @@
       239519,
       239528,
       239529,
-      239537
+      239537,
+      239548
     ],
     "pendientes": [],
     "mensajes": {
@@ -636,7 +637,8 @@
       "239519": 370,
       "239528": 371,
       "239529": 372,
-      "239537": 373
+      "239537": 373,
+      "239548": 374
     },
     "urls": [
       {
@@ -650,6 +652,10 @@
       {
         "url": "https://link.bytelix.com/X7oky",
         "t": 1798813900.2331586
+      },
+      {
+        "url": "https://link.bytelix.com/xkpMN",
+        "t": 1798833711.578839
       }
     ],
     "documentos": {}
@@ -9829,6 +9835,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6903
+    },
+    "239548": {
+      "offer": {
+        "message_id": 239548,
+        "title": "Set Mattel Brick Shop Masters del Universo Choque en Snake",
+        "discount_percent": 67,
+        "text": "💸 DESCUENTO: 67%\n✅ Precio: 17,88 €\n❌ PRECIO RECOMENDADO:: 54,99€\n\n🔥 Mattel Brick Shop Masters del Universo Choque en Snake Mountain | Set de construcción, 636 piezas y 12 figuras, Skeletor y He-Man, para coleccionistas adultos y +13 años, JMB31\n\nENLACE --> https://link.bytelix.com/xkpMN\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "54,99€",
+        "final_price": "17,88 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/xkpMN",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/xkpMN",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/01/2cec0df4483d.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6904
     }
   }
 }
