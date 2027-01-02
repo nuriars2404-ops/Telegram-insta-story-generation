@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335519,
+  "last_update_id": 83335521,
   "canal": {
     "enviadas": [
       238236,
@@ -347,7 +347,8 @@
       239633,
       239639,
       239641,
-      239647
+      239647,
+      239649
     ],
     "pendientes": [],
     "mensajes": {
@@ -681,7 +682,8 @@
       "239633": 392,
       "239639": 393,
       "239641": 394,
-      "239647": 395
+      "239647": 395,
+      "239649": 396
     },
     "urls": [
       {
@@ -767,6 +769,10 @@
       {
         "url": "https://link.bytelix.com/Xlzwp",
         "t": 1798905700.5960274
+      },
+      {
+        "url": "https://link.bytelix.com/HGSBv",
+        "t": 1798909300.025412
       }
     ],
     "documentos": {}
@@ -10571,6 +10577,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6930
+    },
+    "239649": {
+      "offer": {
+        "message_id": 239649,
+        "title": "Pack Oral-B iO 2 Cepillos de Dientes Eléctricos, Negro Y Rosa",
+        "discount_percent": 52,
+        "text": "💸 DESCUENTO: 52%\n✅ Precio: 69,95 €\n❌ PRECIO RECOMENDADO:: 144,95€\n\n🔥 Oral-B iO 2 Cepillos de Dientes Eléctricos, Negro Y Rosa, Pack de 2 | Cepillo Dental con 2 Cabezales, 1 Estuche de Viaje, 1 Portarrecambios, 3 Modos de Cepillado, Sensor de Presión y Temporizador\n\nENLACE --> https://link.bytelix.com/HGSBv\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "144,95€",
+        "final_price": "69,95 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/HGSBv",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/HGSBv",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/2388eea2f8d8.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6931
     }
   }
 }
