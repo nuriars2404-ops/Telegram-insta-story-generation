@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335490,
+  "last_update_id": 83335491,
   "canal": {
     "enviadas": [
       238236,
@@ -339,7 +339,8 @@
       239595,
       239596,
       239603,
-      239605
+      239605,
+      239624
     ],
     "pendientes": [],
     "mensajes": {
@@ -665,7 +666,8 @@
       "239595": 384,
       "239596": 385,
       "239603": 386,
-      "239605": 387
+      "239605": 387,
+      "239624": 388
     },
     "urls": [
       {
@@ -719,6 +721,10 @@
       {
         "url": "https://link.bytelix.com/0CyOX",
         "t": 1798892151.5227473
+      },
+      {
+        "url": "https://link.bytelix.com/aR7SZ",
+        "t": 1798894782.463349
       }
     ],
     "documentos": {}
@@ -10323,6 +10329,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6922
+    },
+    "239624": {
+      "offer": {
+        "message_id": 239624,
+        "title": "L'Oréal Paris Revitalift Filler Crema de Noche con Ácido",
+        "discount_percent": 58,
+        "text": "💸 DESCUENTO: 58% + CR\n✅ Precio: 9,27 €\n❌ Precio recomendado: 21,90€\n\n🔥 L'Oréal Paris Revitalift Filler Crema de Noche con Ácido Hialurónico, 50ml | Ácido Hialurónico, Crema de Noche Hidratante Antiedad, Rellena y Reduce Arrugas, Textura Ligera No Grasa Revitalift Filler\n\nENLACE --> https://link.bytelix.com/aR7SZ\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "21,90€",
+        "final_price": "9,27 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/aR7SZ",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/aR7SZ",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/7b2198210393.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6923
     }
   }
 }
