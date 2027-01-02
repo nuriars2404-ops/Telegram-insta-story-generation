@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335427,
+  "last_update_id": 83335429,
   "canal": {
     "enviadas": [
       238236,
@@ -325,7 +325,9 @@
       239528,
       239529,
       239537,
-      239548
+      239548,
+      239562,
+      239563
     ],
     "pendientes": [],
     "mensajes": {
@@ -638,24 +640,13 @@
       "239528": 371,
       "239529": 372,
       "239537": 373,
-      "239548": 374
+      "239548": 374,
+      "239562": 375
     },
     "urls": [
       {
-        "url": "https://link.bytelix.com/leOsO",
-        "t": 1798797702.3299098
-      },
-      {
-        "url": "https://link.bytelix.com/4LUfI",
-        "t": 1798799507.834044
-      },
-      {
-        "url": "https://link.bytelix.com/X7oky",
-        "t": 1798813900.2331586
-      },
-      {
-        "url": "https://link.bytelix.com/xkpMN",
-        "t": 1798833711.578839
+        "url": "https://link.bytelix.com/Hw1nE",
+        "t": 1798886224.6391428
       }
     ],
     "documentos": {}
@@ -9860,6 +9851,56 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6904
+    },
+    "239562": {
+      "offer": {
+        "message_id": 239562,
+        "title": "Pack DORA LA EXPLORADORA, Aventura Acuática Dora y Botas",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 3,90 €\n❌ Precio recomendado: 12,99€\n\n🔥 DORA LA EXPLORADORA - Pack de Aventura Acuática Dora y Botas: 2 Figuras Articuladas + Flotador de Juguete - 6073670 - Juguetes Niña 3 años + - Regalo Niña 3 años + - Juegos Infantiles\n\nENLACE --> https://link.bytelix.com/Hw1nE\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "12,99€",
+        "final_price": "3,90 €",
+        "photo_file_id": "BQACAgQAAx0CWbveigABA6fKazjTNEF-aQW6HR7XLYUfhRJfEO8AAnwhAALVBMhRKXIFOxriMmU9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Hw1nE",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Hw1nE",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6905
+    },
+    "239563": {
+      "offer": {
+        "message_id": 239563,
+        "title": "Pack DORA LA EXPLORADORA, Aventura Acuática Dora y Botas",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 3,90 €\n❌ Precio recomendado: 12,99€\n\n🔥 DORA LA EXPLORADORA - Pack de Aventura Acuática Dora y Botas: 2 Figuras Articuladas + Flotador de Juguete - 6073670 - Juguetes Niña 3 años + - Regalo Niña 3 años + - Juegos Infantiles\n\nENLACE --> https://link.bytelix.com/Hw1nE\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "12,99€",
+        "final_price": "3,90 €",
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6fLazjTQdNgi-ZxVYEAAWoPpB8TKe6sAAIvEmsb1QTIUQXKEUEvXeawAQADAgADeAADPQQ",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Hw1nE",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Hw1nE",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6906
     }
   }
 }
