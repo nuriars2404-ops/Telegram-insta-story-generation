@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335510,
+  "last_update_id": 83335512,
   "canal": {
     "enviadas": [
       238236,
@@ -345,7 +345,8 @@
       239628,
       239632,
       239633,
-      239639
+      239639,
+      239641
     ],
     "pendientes": [],
     "mensajes": {
@@ -677,7 +678,8 @@
       "239628": 390,
       "239632": 391,
       "239633": 392,
-      "239639": 393
+      "239639": 393,
+      "239641": 394
     },
     "urls": [
       {
@@ -755,6 +757,10 @@
       {
         "url": "https://link.bytelix.com/dLTzW",
         "t": 1798902483.0005333
+      },
+      {
+        "url": "https://link.bytelix.com/RLGLs",
+        "t": 1798902692.100439
       }
     ],
     "documentos": {}
@@ -10509,6 +10515,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6928
+    },
+    "239641": {
+      "offer": {
+        "message_id": 239641,
+        "title": "Calentador de Tazas de café, ajustes de Temperatura",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 14,85 €\n❌ Precio mediano: 29,99€\n\n🔥 Calentador de Tazas de café, Calentador eléctrico de Velas con Apagado automático, Calentador de Tazas para Escritorio de Oficina, ajustes de Temperatura, Calentador de Tazas eléctrico para Bebidas\n\nENLACE --> https://link.bytelix.com/RLGLs\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "29,99€",
+        "final_price": "14,85 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/RLGLs",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/RLGLs",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/d92efb4fa774.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6929
     }
   }
 }
