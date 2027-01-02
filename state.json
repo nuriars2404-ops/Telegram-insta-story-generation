@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335452,
+  "last_update_id": 83335453,
   "canal": {
     "enviadas": [
       238236,
@@ -333,7 +333,8 @@
       239575,
       239577,
       239578,
-      239579
+      239579,
+      239587
     ],
     "pendientes": [],
     "mensajes": {
@@ -653,7 +654,8 @@
       "239575": 378,
       "239577": 379,
       "239578": 380,
-      "239579": 381
+      "239579": 381,
+      "239587": 382
     },
     "urls": [
       {
@@ -683,6 +685,10 @@
       {
         "url": "https://link.bytelix.com/8JT1U",
         "t": 1798888010.683047
+      },
+      {
+        "url": "https://link.bytelix.com/Ca5qR",
+        "t": 1798889001.3268876
       }
     ],
     "documentos": {}
@@ -10137,6 +10143,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6915
+    },
+    "239587": {
+      "offer": {
+        "message_id": 239587,
+        "title": "Rimmel London Scandaleyes Reloaded Máscara de Pestañas, 12 ml",
+        "discount_percent": 57,
+        "text": "💸 DESCUENTO: 57% + CR + CUPON\n✅ Precio: 2,94 €\n❌ Precio recomendado: 9,73€\n\n🔥 Rimmel London Scandaleyes Reloaded Máscara de Pestañas, 001 Black, 12 ml\n\nENLACE --> https://link.bytelix.com/Ca5qR\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "9,73€",
+        "final_price": "2,94 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Ca5qR",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Ca5qR",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/939d95d9e361.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6917
     }
   }
 }
