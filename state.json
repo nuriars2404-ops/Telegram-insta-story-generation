@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335429,
+  "last_update_id": 83335430,
   "canal": {
     "enviadas": [
       238236,
@@ -327,7 +327,8 @@
       239537,
       239548,
       239562,
-      239563
+      239563,
+      239564
     ],
     "pendientes": [],
     "mensajes": {
@@ -641,12 +642,17 @@
       "239529": 372,
       "239537": 373,
       "239548": 374,
-      "239562": 375
+      "239562": 375,
+      "239564": 376
     },
     "urls": [
       {
         "url": "https://link.bytelix.com/Hw1nE",
         "t": 1798886224.6391428
+      },
+      {
+        "url": "https://link.bytelix.com/HpxvU",
+        "t": 1798886567.1194293
       }
     ],
     "documentos": {}
@@ -9901,6 +9907,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6906
+    },
+    "239564": {
+      "offer": {
+        "message_id": 239564,
+        "title": "OhO Elite Open Ear Smart Glasses, 10H Playtime, Music Playback",
+        "discount_percent": 70,
+        "text": "💸 DESCUENTO: 70%\n✅ Precio: 15,45 €\n❌ Antes: 51,99€\n\n🔥 OhO Elite Open Ear Smart Glasses, Z87.1 Lightweight Bluetooth Sunglasses | 10H Playtime, Hands-Free Calling, Music Playback, Voice Control, UV400 Photochromic Lens, Unisex for Daily Wear & Outdoor Use\n\nENLACE --> https://link.bytelix.com/HpxvU\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "51,99€",
+        "final_price": "15,45 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/HpxvU",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/HpxvU",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/01375e96957a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6907
     }
   }
 }
