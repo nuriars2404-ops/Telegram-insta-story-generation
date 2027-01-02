@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335517,
+  "last_update_id": 83335518,
   "canal": {
     "enviadas": [
       238236,
@@ -346,7 +346,8 @@
       239632,
       239633,
       239639,
-      239641
+      239641,
+      239647
     ],
     "pendientes": [],
     "mensajes": {
@@ -679,7 +680,8 @@
       "239632": 391,
       "239633": 392,
       "239639": 393,
-      "239641": 394
+      "239641": 394,
+      "239647": 395
     },
     "urls": [
       {
@@ -761,6 +763,10 @@
       {
         "url": "https://link.bytelix.com/RLGLs",
         "t": 1798902692.100439
+      },
+      {
+        "url": "https://link.bytelix.com/Xlzwp",
+        "t": 1798905700.5960274
       }
     ],
     "documentos": {}
@@ -10540,6 +10546,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6929
+    },
+    "239647": {
+      "offer": {
+        "message_id": 239647,
+        "title": "Rimmel London Scandaleyes Waterproof Khol Kajal Liners Tono 1",
+        "discount_percent": 65,
+        "text": "💸 DESCUENTO: 65%\n✅ Precio: 3,10 €\n❌ PRECIO RECOMENDADO:: 8,77€\n\n🔥 Rimmel London Scandaleyes Waterproof Khol Kajal Liners Tono 1, 1.3g - 1 unidad\n\nENLACE --> https://link.bytelix.com/Xlzwp\n\nLOS MÁS VENDIDOS DE ESTE GRUPO EN UN MISMO LUGAR --> https://www.amazon.es/shop/superchollazos_y_sorteos",
+        "original_price": "8,77€",
+        "final_price": "3,10 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/Xlzwp",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/Xlzwp",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/e90d8004981a.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6930
     }
   }
 }
