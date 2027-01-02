@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335502,
+  "last_update_id": 83335503,
   "canal": {
     "enviadas": [
       238236,
@@ -342,7 +342,8 @@
       239605,
       239624,
       239627,
-      239628
+      239628,
+      239632
     ],
     "pendientes": [],
     "mensajes": {
@@ -671,7 +672,8 @@
       "239605": 387,
       "239624": 388,
       "239627": 389,
-      "239628": 390
+      "239628": 390,
+      "239632": 391
     },
     "urls": [
       {
@@ -737,6 +739,10 @@
       {
         "url": "https://link.bytelix.com/sANVX",
         "t": 1798895656.7772303
+      },
+      {
+        "url": "https://link.bytelix.com/REmzl",
+        "t": 1798901180.43667
       }
     ],
     "documentos": {}
@@ -10416,6 +10422,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6925
+    },
+    "239632": {
+      "offer": {
+        "message_id": 239632,
+        "title": "L'Oréal Paris Elvive Bond Repair Sérum Sin Aclarado para Pelo",
+        "discount_percent": 0,
+        "text": "3❌2\n\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo\n\n\n🔥 L'Oréal Paris Elvive Bond Repair Sérum Sin Aclarado para Pelo Dañado, 150ml | Para Pelo Dañado,Protege los Enlaces del Cabello y Sella la Fibra Capilar con Brillo, Rutina Reparadora, Elvive Bond Repair\n\nENLACE --> https://link.bytelix.com/REmzl\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6gQazkNpBReFA0xUaXzzmqjypOZEoEAAtsWaxuiHchRJeOonZNSyokBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/REmzl",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/REmzl",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6926
     }
   }
 }
