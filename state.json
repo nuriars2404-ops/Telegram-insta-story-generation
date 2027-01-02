@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335493,
+  "last_update_id": 83335494,
   "canal": {
     "enviadas": [
       238236,
@@ -340,7 +340,8 @@
       239596,
       239603,
       239605,
-      239624
+      239624,
+      239627
     ],
     "pendientes": [],
     "mensajes": {
@@ -667,7 +668,8 @@
       "239596": 385,
       "239603": 386,
       "239605": 387,
-      "239624": 388
+      "239624": 388,
+      "239627": 389
     },
     "urls": [
       {
@@ -725,6 +727,10 @@
       {
         "url": "https://link.bytelix.com/aR7SZ",
         "t": 1798894782.463349
+      },
+      {
+        "url": "https://link.amazon/B0imS5JAK",
+        "t": 1798895283.9879196
       }
     ],
     "documentos": {}
@@ -10354,6 +10360,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6923
+    },
+    "239627": {
+      "offer": {
+        "message_id": 239627,
+        "title": "¡CHOLLAZO DE BELLEZA EN AMAZON!",
+        "discount_percent": 0,
+        "text": "¡CHOLLAZO DE BELLEZA EN AMAZON! \n\n ¡Tenemos PROMOCIÓN 3x2 en productos de cosmética y cuidado personal!\n\nMarcas como L'Oréal Paris, Garnier y Elvive con un montón de productos para elegir.\n ¡Aprovecha para reponer tus favoritos, probar algo nuevo o darte un caprichito!\n\n¡Añade 3 productos participantes y paga solo 2!\n\nOS DEJO AQUÍ EL ENLACE A LA PROMO:\n https://link.amazon/B0imS5JAK\nhttps://link.amazon/B0imS5JAK",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6gLazj2mrC3kqUKFB-Po6D2OUsUlrEAArUWaxuiHchR1KIo0OlIwfsBAAMCAAN5AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.amazon/B0imS5JAK",
+        "size": null,
+        "affiliate_url": "https://link.amazon/B0imS5JAK",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6924
     }
   }
 }
