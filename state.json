@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335440,
+  "last_update_id": 83335441,
   "canal": {
     "enviadas": [
       238236,
@@ -329,7 +329,8 @@
       239562,
       239563,
       239564,
-      239573
+      239573,
+      239575
     ],
     "pendientes": [],
     "mensajes": {
@@ -645,7 +646,8 @@
       "239548": 374,
       "239562": 375,
       "239564": 376,
-      "239573": 377
+      "239573": 377,
+      "239575": 378
     },
     "urls": [
       {
@@ -659,6 +661,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c37ESIy4",
         "t": 1798887632.942422
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c4UaD3q8",
+        "t": 1798887751.8238943
       }
     ],
     "documentos": {}
@@ -9988,6 +9994,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6910
+    },
+    "239575": {
+      "offer": {
+        "message_id": 239575,
+        "title": "Coca-Cola Sabor Original",
+        "discount_percent": 33,
+        "text": "💸 DESCUENTO: 30% + CODIGO\n✅ Precio: 16,04 €\n❌ Antes: 23,99€\n🍀 Código: ESTWM02\n\n🔥 Coca-Cola Sabor Original,Coca-Cola Zero Azúcar refresco de cola Pack de 24*330 ml\n\nENLACE --> https://s.click.aliexpress.com/e/_c4UaD3q8",
+        "original_price": "23,99€",
+        "final_price": "16,04 €",
+        "photo_file_id": null,
+        "coupon_code": "ESTWM02",
+        "source_url": "https://s.click.aliexpress.com/e/_c4UaD3q8",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4UaD3q8",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/95bc4b875d0c.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6911
     }
   }
 }
