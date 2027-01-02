@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335443,
+  "last_update_id": 83335444,
   "canal": {
     "enviadas": [
       238236,
@@ -331,7 +331,8 @@
       239564,
       239573,
       239575,
-      239577
+      239577,
+      239578
     ],
     "pendientes": [],
     "mensajes": {
@@ -649,7 +650,8 @@
       "239564": 376,
       "239573": 377,
       "239575": 378,
-      "239577": 379
+      "239577": 379,
+      "239578": 380
     },
     "urls": [
       {
@@ -671,6 +673,10 @@
       {
         "url": "https://link.bytelix.com/bIWFa",
         "t": 1798887885.954522
+      },
+      {
+        "url": "https://link.bytelix.com/KoqVo",
+        "t": 1798887925.8724885
       }
     ],
     "documentos": {}
@@ -10050,6 +10056,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6912
+    },
+    "239578": {
+      "offer": {
+        "message_id": 239578,
+        "title": "Mr Wonderful Libreta A4, Lo sueño, anoto ¡y lo cumplo!",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 4,25 €\n❌ Precio recomendado: 8,50€\n\n🔥 Mr. Wonderful - Libreta A4 - Lo sueño, lo anoto ¡y lo cumplo! - Libreta de Notas con encuadernación en Espiral y Tapa Dura - Incluye hoja de Pegatinas - 80 hojas\n\nENLACE --> https://link.bytelix.com/KoqVo\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "8,50€",
+        "final_price": "4,25 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/KoqVo",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/KoqVo",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/f64a64b0b8ef.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6913
     }
   }
 }
