@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335470,
+  "last_update_id": 83335471,
   "canal": {
     "enviadas": [
       238236,
@@ -338,7 +338,8 @@
       239592,
       239595,
       239596,
-      239603
+      239603,
+      239605
     ],
     "pendientes": [],
     "mensajes": {
@@ -663,7 +664,8 @@
       "239592": 383,
       "239595": 384,
       "239596": 385,
-      "239603": 386
+      "239603": 386,
+      "239605": 387
     },
     "urls": [
       {
@@ -713,6 +715,10 @@
       {
         "url": "https://link.bytelix.com/HlSKt",
         "t": 1798892009.4553082
+      },
+      {
+        "url": "https://link.bytelix.com/0CyOX",
+        "t": 1798892151.5227473
       }
     ],
     "documentos": {}
@@ -10292,6 +10298,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6921
+    },
+    "239605": {
+      "offer": {
+        "message_id": 239605,
+        "title": "RIENOK S2 Altavoz Bluetooth Portátil, Radio FM, Impermeable",
+        "discount_percent": 60,
+        "text": "💸 DESCUENTO: 60%\n✅ Precio: 9,99 €\n❌ Precio recomendado: 24,99€\n\n🔥 RIENOK S2 Altavoz Bluetooth Portátil, Radio FM, Apoya Memoria USB Teal | Bluetooth 5.3, Impermeable, Emparejamiento Estéreo, Apoya Tarjeta TF, Memoria USB, AUX para Fiesta Viaje Regalos\n\nENLACE --> https://link.bytelix.com/0CyOX\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "24,99€",
+        "final_price": "9,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/0CyOX",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/0CyOX",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/47c7fc9c572d.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6922
     }
   }
 }
