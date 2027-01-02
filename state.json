@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335449,
+  "last_update_id": 83335450,
   "canal": {
     "enviadas": [
       238236,
@@ -10112,6 +10112,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6914
+    },
+    "239584": {
+      "offer": {
+        "message_id": 239584,
+        "title": "EASYTOUR Maleta Avión Equipaje de Mano Viaje Cabina Trolley",
+        "discount_percent": 30,
+        "text": "💸 DESCUENTO: 30% + CODIGO\n✅ Precio: 22,63 €\n❌ Antes: 31,99€\n🍀 Código: ESTWM02\n\n🔥 EASYTOUR Maleta Avión Equipaje de Mano Viaje Cabina Trolley ABS Rígida 4 Ruedas Maleta de cabina rigida con asa telescopica 55x35x20CM\n\nENLACE --> https://s.click.aliexpress.com/e/_c3TZe4Qo",
+        "original_price": "31,99€",
+        "final_price": "22,63 €",
+        "photo_file_id": null,
+        "coupon_code": "ESTWM02",
+        "source_url": "https://s.click.aliexpress.com/e/_c3TZe4Qo",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3TZe4Qo",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/4c9722c27650.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6915
     }
   }
 }
