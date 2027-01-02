@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335437,
+  "last_update_id": 83335438,
   "canal": {
     "enviadas": [
       238236,
@@ -9932,6 +9932,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6907
+    },
+    "239572": {
+      "offer": {
+        "message_id": 239572,
+        "title": "Pack Aceite Oliva Virgen Extra -3 X Garrafa 5L, Origen Jaén",
+        "discount_percent": 33,
+        "text": "💸 DESCUENTO: 30% + CODIGO\n✅ Precio: 63,60 €\n❌ Antes: 95,00€\n🍀 Código: ESTWM02\n\n🔥 Pack Aceite Oliva Virgen Extra -3 X Garrafa 5L (15L total) - Origen Jaén - Andalucía - Aceite Cooperativa OLEOESTRELLA\n\nENLACE --> https://s.click.aliexpress.com/e/_c2xnmL7m",
+        "original_price": "95,00€",
+        "final_price": "63,60 €",
+        "photo_file_id": null,
+        "coupon_code": "ESTWM02",
+        "source_url": "https://s.click.aliexpress.com/e/_c2xnmL7m",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2xnmL7m",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/4665fb74afcf.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6908
     }
   }
 }
