@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335468,
+  "last_update_id": 83335469,
   "canal": {
     "enviadas": [
       238236,
@@ -337,7 +337,8 @@
       239587,
       239592,
       239595,
-      239596
+      239596,
+      239603
     ],
     "pendientes": [],
     "mensajes": {
@@ -661,7 +662,8 @@
       "239587": 382,
       "239592": 383,
       "239595": 384,
-      "239596": 385
+      "239596": 385,
+      "239603": 386
     },
     "urls": [
       {
@@ -707,6 +709,10 @@
       {
         "url": "https://link.bytelix.com/YQISk",
         "t": 1798891407.3179183
+      },
+      {
+        "url": "https://link.bytelix.com/HlSKt",
+        "t": 1798892009.4553082
       }
     ],
     "documentos": {}
@@ -10261,6 +10267,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6920
+    },
+    "239603": {
+      "offer": {
+        "message_id": 239603,
+        "title": "L'Oréal Paris Age Perfect Sérum Le Duo Antiarrugas",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 13,94 €\n❌ Precio recomendado: 27,75€\n\n🔥 L'Oréal Paris Age Perfect Sérum Le Duo Antiarrugas Rejuvenecedor, 30ml | Péptidos de Colágeno, Vitaminas B3 y C, Efecto Reafirmante, Rejuvenecedor, Antiarrugas, Antiedad, Piel más Suave y Luminosa\n\nENLACE --> https://link.bytelix.com/HlSKt\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "27,75€",
+        "final_price": "13,94 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/HlSKt",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/HlSKt",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/1d30b005e489.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6921
     }
   }
 }
