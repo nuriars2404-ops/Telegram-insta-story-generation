@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335442,
+  "last_update_id": 83335443,
   "canal": {
     "enviadas": [
       238236,
@@ -330,7 +330,8 @@
       239563,
       239564,
       239573,
-      239575
+      239575,
+      239577
     ],
     "pendientes": [],
     "mensajes": {
@@ -647,7 +648,8 @@
       "239562": 375,
       "239564": 376,
       "239573": 377,
-      "239575": 378
+      "239575": 378,
+      "239577": 379
     },
     "urls": [
       {
@@ -665,6 +667,10 @@
       {
         "url": "https://s.click.aliexpress.com/e/_c4UaD3q8",
         "t": 1798887751.8238943
+      },
+      {
+        "url": "https://link.bytelix.com/bIWFa",
+        "t": 1798887885.954522
       }
     ],
     "documentos": {}
@@ -10019,6 +10025,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6911
+    },
+    "239577": {
+      "offer": {
+        "message_id": 239577,
+        "title": "Mr Wonderful Libreta A4 Turquesa, 80 páginas, Tapa Extradura",
+        "discount_percent": 59,
+        "text": "💸 DESCUENTO: 59%\n✅ Precio: 2,88 €\n❌ Antes: 6,99€\n\n🔥 Mr. Wonderful - Libreta A4 Turquesa - Hojas de Cuadrícula y Microperforadas - 80 páginas - Tapa Extradura - Encuadrenación en Espiral - Incluye pegatinas\n\nENLACE --> https://link.bytelix.com/bIWFa\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "6,99€",
+        "final_price": "2,88 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/bIWFa",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/bIWFa",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/b2b1dfd15142.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6912
     }
   }
 }
