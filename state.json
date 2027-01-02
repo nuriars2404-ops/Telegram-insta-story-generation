@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335494,
+  "last_update_id": 83335496,
   "canal": {
     "enviadas": [
       238236,
@@ -341,7 +341,8 @@
       239603,
       239605,
       239624,
-      239627
+      239627,
+      239628
     ],
     "pendientes": [],
     "mensajes": {
@@ -669,7 +670,8 @@
       "239603": 386,
       "239605": 387,
       "239624": 388,
-      "239627": 389
+      "239627": 389,
+      "239628": 390
     },
     "urls": [
       {
@@ -731,6 +733,10 @@
       {
         "url": "https://link.amazon/B0imS5JAK",
         "t": 1798895283.9879196
+      },
+      {
+        "url": "https://link.bytelix.com/sANVX",
+        "t": 1798895656.7772303
       }
     ],
     "documentos": {}
@@ -10385,6 +10391,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6924
+    },
+    "239628": {
+      "offer": {
+        "message_id": 239628,
+        "title": "L'Oréal Paris Revitalift Clásico Sérum Reparador con Pro",
+        "discount_percent": 0,
+        "text": "3❌2!\nSELECCIONA tres PRODUCTOS iguales o combinados de la promo y llévate tres productos y pagando dos!!\n\nOs dejo un enlace a un producto y hacer click en \"comprar artículos seleccionados\" para ver todos los productos de la promo.\n\n\n\n🔥 L'Oréal Paris Revitalift Clásico Sérum Reparador con Pro Retinol, 30ml | Vitamina B5, Adenosina Elasti Péptidos, Reduce Arrugas, Refuerza Barrera Cutánea, Hidratación Profunda, Revitalift\n\nENLACE --> https://link.bytelix.com/sANVX\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": null,
+        "final_price": null,
+        "photo_file_id": "AgACAgQAAx0CWbveigABA6gMazj4EpcoBW5Gq7u5hTqBuXwWseMAArcWaxuiHchREHS3vZRYS9cBAAMCAAN4AAM9BA",
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/sANVX",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/sANVX",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": null,
+        "promo_label": "3x2",
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6925
     }
   }
 }
