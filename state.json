@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335438,
+  "last_update_id": 83335439,
   "canal": {
     "enviadas": [
       238236,
@@ -328,7 +328,8 @@
       239548,
       239562,
       239563,
-      239564
+      239564,
+      239573
     ],
     "pendientes": [],
     "mensajes": {
@@ -643,7 +644,8 @@
       "239537": 373,
       "239548": 374,
       "239562": 375,
-      "239564": 376
+      "239564": 376,
+      "239573": 377
     },
     "urls": [
       {
@@ -653,6 +655,10 @@
       {
         "url": "https://link.bytelix.com/HpxvU",
         "t": 1798886567.1194293
+      },
+      {
+        "url": "https://s.click.aliexpress.com/e/_c37ESIy4",
+        "t": 1798887632.942422
       }
     ],
     "documentos": {}
@@ -9957,6 +9963,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6908
+    },
+    "239573": {
+      "offer": {
+        "message_id": 239573,
+        "title": "T-Lovendo Silla Gaming con Cojín Lumbar y Cervical, Ergonómica",
+        "discount_percent": 35,
+        "text": "💸 DESCUENTO: 35% + CODIGO\n✅ Precio: 55,99 €\n❌ Antes: 79,99€\n🍀 Código: ESTWM02\n\n🔥 T-Lovendo - Silla Gaming con Cojín Lumbar y Cervical, Ergonómica, Regulable en Altura y Reclinable\n\nENLACE --> https://s.click.aliexpress.com/e/_c37ESIy4",
+        "original_price": "79,99€",
+        "final_price": "55,99 €",
+        "photo_file_id": null,
+        "coupon_code": "ESTWM02",
+        "source_url": "https://s.click.aliexpress.com/e/_c37ESIy4",
+        "size": null,
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c37ESIy4",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/d180afb322db.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6910
     }
   }
 }
