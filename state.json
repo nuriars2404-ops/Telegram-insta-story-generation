@@ -1,5 +1,5 @@
 {
-  "last_update_id": 83335509,
+  "last_update_id": 83335510,
   "canal": {
     "enviadas": [
       238236,
@@ -344,7 +344,8 @@
       239627,
       239628,
       239632,
-      239633
+      239633,
+      239639
     ],
     "pendientes": [],
     "mensajes": {
@@ -675,7 +676,8 @@
       "239627": 389,
       "239628": 390,
       "239632": 391,
-      "239633": 392
+      "239633": 392,
+      "239639": 393
     },
     "urls": [
       {
@@ -749,6 +751,10 @@
       {
         "url": "https://link.bytelix.com/CcC5N",
         "t": 1798901331.5301883
+      },
+      {
+        "url": "https://link.bytelix.com/dLTzW",
+        "t": 1798902483.0005333
       }
     ],
     "documentos": {}
@@ -10478,6 +10484,31 @@
       "has_photo": true,
       "foto_manual": null,
       "msg_privado": 6927
+    },
+    "239639": {
+      "offer": {
+        "message_id": 239639,
+        "title": "Fretta Extractor de Zumos y Verduras, Fácil Montaje y Limpieza",
+        "discount_percent": 50,
+        "text": "💸 DESCUENTO: 50%\n✅ Precio: 79,99 €\n❌ Precio mediano: 159,99€\n\n🔥 Fretta Extractor de Zumos y Verduras, Apertura de 108MM y Capacidad de 1L, Licuadora Prensado en Frio para Verduras Frutas Enteras,200W Slow Juicer Machine,Fácil Montaje y Limpieza,Sin BPA(Negro Mate)\n\nENLACE --> https://link.bytelix.com/dLTzW\n\nNUEVA WEB, ENCUENTRA AÚN MÁS FÁCIL TU SUPERCHOLLAZO-->  https://superchollazosysorteos.es",
+        "original_price": "159,99€",
+        "final_price": "79,99 €",
+        "photo_file_id": null,
+        "coupon_code": null,
+        "source_url": "https://link.bytelix.com/dLTzW",
+        "size": null,
+        "affiliate_url": "https://link.bytelix.com/dLTzW",
+        "is_second_unit": false,
+        "personal_note": null,
+        "is_customer_review": false,
+        "review_quote": null,
+        "preview_image_url": "https://img.bytelix.com/images/2027/01/02/7565ccbdd9f7.jpg",
+        "promo_label": null,
+        "review_kind": null
+      },
+      "has_photo": true,
+      "foto_manual": null,
+      "msg_privado": 6928
     }
   }
 }
